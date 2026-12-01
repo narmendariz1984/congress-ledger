@@ -933,6 +933,12 @@
   "t": "This bill requires the U.S Postal Service to designate a single, unique ZIP Code for each of the following 74 communities: Canyon Lake, California Eastvale, California Hidden Hills, California Industry, California North Tustin, California Tehachapi, California Castle Pines, Colorado Centennial, Colorado Cherry Hills…",
   "v": "Introduced in House"
  },
+ "119-hr3100": {
+  "checked": "2026-12-01",
+  "d": "2026-11-05",
+  "t": "This bill restores the authority for businesses and organizations that provide care or care placement services for children, the elderly, or individuals with disabilities (care-providing businesses and organizations) to request national criminal history background checks for contractors and for individuals they…",
+  "v": "Reported to House"
+ },
  "119-hr3106": {
   "checked": "2026-11-17",
   "d": "2025-04-30",
@@ -1303,10 +1309,10 @@
   "v": "Reported to House"
  },
  "119-hr4624": {
-  "checked": "2026-11-20",
-  "d": "2026-02-25",
+  "checked": "2026-12-01",
+  "d": "2026-11-19",
   "t": "This bill authorizes the establishment of private-sector Unified Boxing Organizations (UBOs) and otherwise expands the regulatory framework for professional boxing.",
-  "v": "Reported to House"
+  "v": "Passed Senate"
  },
  "119-hr4626": {
   "checked": "2026-11-17",
@@ -2178,6 +2184,12 @@
   "t": "This bill sets forth policies and authorities for FY2026 for Department of Defense (DOD) programs and activities, military construction, and the national security programs of the Department of Energy (DOE).",
   "v": "Passed House"
  },
+ "119-s1157": {
+  "checked": "2026-12-01",
+  "d": "2026-06-08",
+  "t": "This bill requires the Department of Health and Human Services (HHS) to conduct an interagency review and, as necessary, update federal activities related to lung cancer research, prevention, diagnosis, and treatment with respect to women and certain other populations (e.g., individuals aged 50-80 with a history of…",
+  "v": "Passed Senate"
+ },
  "119-s1318": {
   "checked": "2026-11-17",
   "d": "2026-04-29",
@@ -2364,6 +2376,12 @@
   "t": "This act adds College Station to the list of places where court must be held in the Galveston Division of the Southern District of Texas. Additionally, the act adds El Centro to the list of places where court must be held in the Southern District of California.",
   "v": "Public Law"
  },
+ "119-s3296": {
+  "checked": "2026-12-01",
+  "d": "2026-09-14",
+  "t": "This bill expands the role of nurse practitioners and physician assistants in providing services to injured federal workers under the federal workers' compensation program.",
+  "v": "Reported to Senate"
+ },
  "119-s331": {
   "checked": "2026-11-17",
   "d": "2025-07-17",
@@ -2427,6 +2445,12 @@
  "119-s4344": {
   "checked": "2026-11-17"
  },
+ "119-s4394": {
+  "checked": "2026-12-01",
+  "d": "2026-06-10",
+  "t": "This bill directs the Department of Justice (DOJ) to develop training curricula or identify existing training curricula for command-level personnel related to leadership and strategic thinking, critical incident response and management, risk management, officer wellness, data analysis and data-driven policing tactics…",
+  "v": "Passed Senate"
+ },
  "119-s4465": {
   "checked": "2026-11-17",
   "d": "2026-04-30",
@@ -2450,6 +2474,12 @@
   "d": "2026-06-15",
   "t": "This bill sets forth policies and authorities for FY2027 for Department of Defense (DOD) programs, activities, and military construction as well as the national security programs of the Department of Energy (DOE).",
   "v": "Reported to Senate"
+ },
+ "119-s494": {
+  "checked": "2026-12-01",
+  "d": "2026-08-04",
+  "t": "This bill requires the Department of Health and Human Services (HHS) to review and update existing federal activities relating to epilepsy research, prevention, diagnosis, and treatment to address knowledge gaps and improve health outcomes.",
+  "v": "Passed Senate"
  },
  "119-s5": {
   "checked": "2026-11-18",
@@ -2528,6 +2558,12 @@
   "d": "2025-01-07",
   "t": "This bill generally prohibits school athletic programs from allowing individuals whose biological sex at birth was male to participate in programs that are for women or girls.",
   "v": "Introduced in Senate"
+ },
+ "119-s921": {
+  "checked": "2026-12-01",
+  "d": "2026-03-24",
+  "t": "This bill requires the Substance Abuse and Mental Health Services Administration (SAMHSA) to complete a study and issue guidance on hospital emergency departments testing for fentanyl or fentanyl-related substances when a patient is experiencing an overdose.",
+  "v": "Passed Senate"
  },
  "119-s98": {
   "checked": "2026-11-17",
