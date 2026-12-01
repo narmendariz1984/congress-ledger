@@ -489,7 +489,7 @@
   "119-hr4464",
   "119-hr10159"
  ],
- "lastDiscovery": "2026-11-30T14:27:11+00:00",
+ "lastDiscovery": "2026-12-01T02:16:50+00:00",
  "senateBackoff": {
   "failures": 0,
   "nextTry": null
@@ -503,7 +503,7 @@
  },
  "rule": "recorded-vote-v3",
  "schema": 3,
- "voteDiscovery": "2026-11-29T19:19:06+00:00",
+ "voteDiscovery": "2026-12-01T02:16:50+00:00",
  "houseVotes": {
   "119-2-74": {
    "q": "On Agreeing to the Resolution",
@@ -1481,32 +1481,6 @@
    "u": "https://clerk.house.gov/Votes/202679",
    "y": "213"
   },
-  "2026-78": {
-   "ch": "H",
-   "d": "2026-02-25",
-   "measure": "HR 4758",
-   "n": 78,
-   "n_": "199",
-   "q": "On Passage",
-   "result": "Passed",
-   "title": "Homeowner Energy Freedom Act",
-   "type": "Yea-and-Nay",
-   "u": "https://clerk.house.gov/Votes/202678",
-   "y": "210"
-  },
-  "2026-77": {
-   "ch": "H",
-   "d": "2026-02-25",
-   "measure": "HR 4758",
-   "n": 77,
-   "n_": "208",
-   "q": "On Motion to Recommit",
-   "result": "Failed",
-   "title": "Homeowner Energy Freedom Act",
-   "type": "Yea-and-Nay",
-   "u": "https://clerk.house.gov/Votes/202677",
-   "y": "198"
-  },
   "2026-307": {
    "ch": "H",
    "n": 307,
@@ -1999,6 +1973,72 @@
    "y": "401",
    "n_": "0",
    "u": "https://clerk.house.gov/Votes/2026327"
+  },
+  "2026-328": {
+   "ch": "H",
+   "n": 328,
+   "p": {
+    "R": [
+     154,
+     44,
+     0,
+     20
+    ],
+    "D": [
+     197,
+     0,
+     0,
+     17
+    ],
+    "I": [
+     1,
+     0,
+     0,
+     0
+    ]
+   },
+   "d": "2026-11-30",
+   "type": "2/3 Yea-And-Nay",
+   "q": "On Motion to Suspend the Rules and Pass",
+   "measure": "S 4394",
+   "title": "Promoting Police Leadership Act",
+   "result": "Passed",
+   "y": "352",
+   "n_": "44",
+   "u": "https://clerk.house.gov/Votes/2026328"
+  },
+  "2026-329": {
+   "ch": "H",
+   "n": 329,
+   "p": {
+    "R": [
+     196,
+     0,
+     0,
+     22
+    ],
+    "D": [
+     193,
+     1,
+     0,
+     20
+    ],
+    "I": [
+     1,
+     0,
+     0,
+     0
+    ]
+   },
+   "d": "2026-11-30",
+   "type": "2/3 Yea-And-Nay",
+   "q": "On Motion to Suspend the Rules and Pass, as Amended",
+   "measure": "HR 3100",
+   "title": "CHILD Act",
+   "result": "Passed",
+   "y": "390",
+   "n_": "1",
+   "u": "https://clerk.house.gov/Votes/2026329"
   }
  },
  "rcSeen": {}
