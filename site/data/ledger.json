@@ -3483,7 +3483,7 @@
      "who": "Susan Collins"
     }
    ],
-   "fetched": "2026-12-01T19:34:20+00:00",
+   "fetched": "2026-12-02T16:13:13+00:00",
    "fns": {
     "a": {
      "src": "House Budget Committee",
@@ -5031,6 +5031,121 @@
    "title": "Value Over Cost Act of 2026",
    "type": "hr",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/1118"
+  },
+  {
+   "area": "Taxation",
+   "auto": true,
+   "congress": 119,
+   "cosponsors": {
+    "d": 1,
+    "i": 0,
+    "r": 2,
+    "st": [
+     "AL",
+     "CA",
+     "TN"
+    ],
+    "t": 3
+   },
+   "fetched": "2026-12-02T16:13:13+00:00",
+   "fns": {
+    "cg": {
+     "src": "Congress.gov",
+     "t": "Bill text, actions and cosponsors.",
+     "u": "https://www.congress.gov/bill/119th-congress/house-bill/1155"
+    }
+   },
+   "id": "119-hr1155",
+   "introduced": "2025-02-10",
+   "latest": {
+    "actionDate": "2026-12-01",
+    "text": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S5896)"
+   },
+   "num": "H.R. 1155",
+   "number": 1155,
+   "passed": {
+    "H": {
+     "d": "2025-03-31",
+     "how": "voice"
+    },
+    "S": {
+     "d": "2026-12-01",
+     "how": "uc"
+    }
+   },
+   "reached": 4,
+   "sponsor": {
+    "n": "Nicole Malliotakis",
+    "p": "R",
+    "s": "NY-11"
+   },
+   "status": "passed1",
+   "sum": {
+    "d": "2025-02-10",
+    "t": "This bill requires the Department of the Treasury to establish procedures that allow an eligible taxpayer to elect to receive by direct deposit a replacement of a federal tax refund amount that was originally issued as a paper check and was lost or stolen.",
+    "v": "Introduced in House"
+   },
+   "timeline": [
+    {
+     "ch": "H",
+     "d": "2025-02-10",
+     "e": "Introduced in House",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2025-02-12",
+     "e": "Ordered to be Reported in the Nature of a Substitute (Amended) by the Yeas and Nays: 41 - 0.",
+     "fn": "cg",
+     "v": "41–0"
+    },
+    {
+     "ch": "H",
+     "d": "2025-03-27",
+     "e": "Reported (Amended) by the Committee on Ways and Means. H. Rept. 119-41.",
+     "fn": "cg",
+     "v": "119–41"
+    },
+    {
+     "ch": "H",
+     "d": "2025-03-31",
+     "e": "Motion to reconsider laid on the table Agreed to without objection.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2025-03-31",
+     "e": "On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H1351)",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2025-03-31",
+     "e": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-01",
+     "e": "Passed Senate without amendment by Unanimous Consent.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-01",
+     "e": "Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-01",
+     "e": "Senate Committee on Finance discharged by Unanimous Consent.",
+     "fn": "cg"
+    }
+   ],
+   "title": "Recovery of Stolen Checks Act",
+   "type": "hr",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/1155"
   },
   {
    "area": "Labor & wages",
@@ -9986,6 +10101,91 @@
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/1834"
   },
   {
+   "area": "Courts & justice",
+   "auto": true,
+   "congress": 119,
+   "cosponsors": {
+    "d": 0,
+    "i": 0,
+    "r": 0,
+    "st": [],
+    "t": 0
+   },
+   "fetched": "2026-12-02T16:13:13+00:00",
+   "fns": {
+    "cg": {
+     "src": "Congress.gov",
+     "t": "Bill text, actions and cosponsors.",
+     "u": "https://www.congress.gov/bill/119th-congress/house-bill/185"
+    }
+   },
+   "id": "119-hr185",
+   "introduced": "2025-01-03",
+   "latest": {
+    "actionDate": "2026-12-01",
+    "text": "Received in the Senate."
+   },
+   "num": "H.R. 185",
+   "number": 185,
+   "passed": {
+    "H": {
+     "d": "2026-12-01",
+     "how": "roll",
+     "roll": 333,
+     "v": "419–4"
+    }
+   },
+   "reached": 3,
+   "sponsor": {
+    "n": "James P. McGovern",
+    "p": "D",
+    "s": "MA-2"
+   },
+   "status": "passed1",
+   "sum": {
+    "d": "2025-01-03",
+    "t": "Two analyses are included below. The first, updated analysis below is based on draft bill text that was made available by the House of Representatives and differs from the bill text as introduced.",
+    "v": "Introduced in House"
+   },
+   "timeline": [
+    {
+     "ch": "H",
+     "d": "2025-01-03",
+     "e": "Introduced in House",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-12-01",
+     "e": "The title of the measure was amended. Agreed to without objection.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-12-01",
+     "e": "Motion to reconsider laid on the table Agreed to without objection.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-12-01",
+     "e": "On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 419 - 4 (Roll no. 333).",
+     "fn": "cg",
+     "v": "419–4"
+    },
+    {
+     "ch": "H",
+     "d": "2026-12-01",
+     "e": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 419 - 4 (Roll no. 333).",
+     "fn": "cg",
+     "v": "419–4"
+    }
+   ],
+   "title": "Epstein Files Transparency Act II",
+   "type": "hr",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/185"
+  },
+  {
    "area": "Public Lands and Natural Resources",
    "auto": true,
    "congress": 119,
@@ -14416,7 +14616,7 @@
     ],
     "t": 3
    },
-   "fetched": "2026-12-01T19:34:20+00:00",
+   "fetched": "2026-12-02T16:13:13+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -14432,12 +14632,19 @@
    "id": "119-hr2347",
    "introduced": "2026-09-30",
    "latest": {
-    "actionDate": "2026-11-24",
-    "text": "Message on Senate action sent to the House."
+    "actionDate": "2026-12-01",
+    "actionTime": "17:53:32",
+    "text": "Motion to reconsider laid on the table Agreed to without objection."
    },
    "num": "H.R. 2347",
    "number": 2347,
    "passed": {
+    "H": {
+     "d": "2026-12-01",
+     "how": "roll",
+     "roll": 332,
+     "v": "249–176"
+    },
     "S": {
      "d": "2026-11-19",
      "how": "roll",
@@ -14445,7 +14652,7 @@
      "v": "62–33"
     }
    },
-   "reached": 3,
+   "reached": 4,
    "sponsor": {
     "n": "Shelley Moore Capito",
     "p": "R",
@@ -14458,25 +14665,6 @@
     "v": "Introduced in Senate"
    },
    "timeline": [
-    {
-     "ch": "S",
-     "d": "2026-09-30",
-     "e": "Motion to proceed to consideration of measure made in Senate. (CR S5241)",
-     "fn": "cg"
-    },
-    {
-     "ch": "S",
-     "d": "2026-11-09",
-     "e": "Cloture on the motion to proceed to the measure invoked in Senate by Yea-Nay Vote. 73 - 25. Record Vote Number: 257. (CR S5343-5344)",
-     "fn": "cg",
-     "v": "73–25"
-    },
-    {
-     "ch": "S",
-     "d": "2026-11-09",
-     "e": "Motion to proceed to measure considered in Senate. (CR S5337)",
-     "fn": "cg"
-    },
     {
      "ch": "S",
      "d": "2026-11-10",
@@ -14523,6 +14711,26 @@
      "e": "Passed/agreed to in Senate: Passed Senate with an amendment by Yea-Nay Vote. 62 - 33. Record Vote Number: 270.",
      "fn": "cg",
      "v": "62–33"
+    },
+    {
+     "ch": "H",
+     "d": "2026-12-01",
+     "e": "Motion to reconsider laid on the table Agreed to without objection.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-12-01",
+     "e": "On motion that the House agree to the Senate amendment Agreed to by the Yeas and Nays: 249 - 176 (Roll no. 332).",
+     "fn": "cg",
+     "v": "249–176"
+    },
+    {
+     "ch": "H",
+     "d": "2026-12-01",
+     "e": "Resolving differences -- House actions: On motion that the House agree to the Senate amendment Agreed to by the Yeas and Nays: 249 - 176 (Roll no. 332).",
+     "fn": "cg",
+     "v": "249–176"
     }
    ],
    "title": "Bipartisan American Affordability and Jobs Act of 2026",
@@ -14839,7 +15047,7 @@
     ],
     "t": 11
    },
-   "fetched": "2026-11-24T21:16:23+00:00",
+   "fetched": "2026-12-02T16:13:13+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -14850,8 +15058,8 @@
    "id": "119-hr2478",
    "introduced": "2025-03-27",
    "latest": {
-    "actionDate": "2026-11-20",
-    "text": "Message on Senate action sent to the House."
+    "actionDate": "2026-12-01",
+    "text": "Presented to President."
    },
    "num": "H.R. 2478",
    "number": 2478,
@@ -14867,7 +15075,7 @@
      "how": "uc"
     }
    },
-   "reached": 4,
+   "reached": 5,
    "sponsor": {
     "n": "Ann Wagner",
     "p": "R",
@@ -14936,6 +15144,12 @@
      "ch": "S",
      "d": "2026-11-18",
      "e": "Senate Committee on Banking, Housing, and Urban Affairs discharged by Unanimous Consent.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-12-01",
+     "e": "Presented to President.",
      "fn": "cg"
     }
    ],
@@ -18525,7 +18739,7 @@
     ],
     "t": 4
    },
-   "fetched": "2026-12-01T19:34:20+00:00",
+   "fetched": "2026-12-02T16:13:13+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -18536,9 +18750,8 @@
    "id": "119-hr3100",
    "introduced": "2025-04-30",
    "latest": {
-    "actionDate": "2026-11-30",
-    "actionTime": "19:11:44",
-    "text": "Motion to reconsider laid on the table Agreed to without objection."
+    "actionDate": "2026-12-01",
+    "text": "Received in the Senate and Read twice and referred to the Committee on the Judiciary."
    },
    "num": "H.R. 3100",
    "number": 3100,
@@ -18599,7 +18812,7 @@
     {
      "ch": "H",
      "d": "2026-11-30",
-     "e": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 390 - 1 (Roll no. 329).",
+     "e": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 390 - 1 (Roll no. 329). ",
      "fn": "cg",
      "v": "390–1"
     }
@@ -20273,7 +20486,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-01T02:16:50+00:00",
+   "fetched": "2026-12-02T16:13:13+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -24154,7 +24367,7 @@
     ],
     "t": 3
    },
-   "fetched": "2026-11-17T06:26:39+00:00",
+   "fetched": "2026-12-02T16:13:13+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -24304,7 +24517,7 @@
     ],
     "t": 19
    },
-   "fetched": "2026-11-17T06:26:39+00:00",
+   "fetched": "2026-12-02T16:13:13+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -24441,7 +24654,7 @@
     ],
     "t": 2
    },
-   "fetched": "2026-11-17T06:26:39+00:00",
+   "fetched": "2026-12-02T16:13:13+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -24598,7 +24811,7 @@
      "who": "Clay Higgins"
     }
    ],
-   "fetched": "2026-12-01T19:34:20+00:00",
+   "fetched": "2026-12-02T16:13:13+00:00",
    "fns": {
     "a": {
      "src": "Wikipedia",
@@ -24750,7 +24963,7 @@
     ],
     "t": 3
    },
-   "fetched": "2026-11-17T06:26:39+00:00",
+   "fetched": "2026-12-02T16:13:13+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -24847,7 +25060,7 @@
     ],
     "t": 3
    },
-   "fetched": "2026-11-17T06:26:39+00:00",
+   "fetched": "2026-12-02T16:13:13+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -25095,7 +25308,7 @@
     ],
     "t": 3
    },
-   "fetched": "2026-11-17T06:26:39+00:00",
+   "fetched": "2026-12-02T16:13:13+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -25281,7 +25494,7 @@
     ],
     "t": 299
    },
-   "fetched": "2026-11-17T06:26:39+00:00",
+   "fetched": "2026-12-02T16:13:13+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -25521,7 +25734,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-11-17T06:26:39+00:00",
+   "fetched": "2026-12-02T16:13:13+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -25721,7 +25934,7 @@
     ],
     "t": 2
    },
-   "fetched": "2026-11-17T06:26:39+00:00",
+   "fetched": "2026-12-02T16:13:13+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -25836,7 +26049,7 @@
     ],
     "t": 13
    },
-   "fetched": "2026-12-01T19:34:20+00:00",
+   "fetched": "2026-12-02T16:13:13+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -25934,7 +26147,7 @@
     {
      "ch": "H",
      "d": "2026-11-30",
-     "e": "Resolving differences -- House actions: On motion that the House suspend the rules and agree to the Senate amendment Agreed to by voice vote.",
+     "e": "Resolving differences -- House actions: On motion that the House suspend the rules and agree to the Senate amendment Agreed to by voice vote. (text: CR H6353-63",
      "fn": "cg"
     }
    ],
@@ -25953,7 +26166,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-11-17T06:26:39+00:00",
+   "fetched": "2026-12-02T16:13:13+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -26074,7 +26287,7 @@
     ],
     "t": 19
    },
-   "fetched": "2026-11-17T06:26:39+00:00",
+   "fetched": "2026-12-02T16:13:13+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -26187,7 +26400,7 @@
     ],
     "t": 7
    },
-   "fetched": "2026-11-17T06:26:39+00:00",
+   "fetched": "2026-12-02T16:13:13+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -26292,7 +26505,7 @@
     ],
     "t": 7
    },
-   "fetched": "2026-11-17T06:26:39+00:00",
+   "fetched": "2026-12-02T16:13:13+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -26526,7 +26739,7 @@
     ],
     "t": 2
    },
-   "fetched": "2026-11-17T06:26:39+00:00",
+   "fetched": "2026-12-02T16:13:13+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -26650,7 +26863,7 @@
     ],
     "t": 14
    },
-   "fetched": "2026-11-17T06:26:39+00:00",
+   "fetched": "2026-12-02T16:13:13+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -26872,7 +27085,7 @@
     ],
     "t": 2
    },
-   "fetched": "2026-11-17T06:26:39+00:00",
+   "fetched": "2026-12-02T16:13:13+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -27179,7 +27392,7 @@
     ],
     "t": 8
    },
-   "fetched": "2026-11-17T06:26:39+00:00",
+   "fetched": "2026-12-02T16:13:13+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -27264,7 +27477,7 @@
     ],
     "t": 6
    },
-   "fetched": "2026-11-17T06:26:39+00:00",
+   "fetched": "2026-12-02T16:13:13+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -29818,7 +30031,7 @@
      "who": "Angus King"
     }
    ],
-   "fetched": "2026-12-01T19:34:20+00:00",
+   "fetched": "2026-12-02T16:13:13+00:00",
    "fns": {
     "a": {
      "src": "Washington Times",
@@ -41093,7 +41306,7 @@
     ],
     "t": 23
    },
-   "fetched": "2026-11-24T21:16:23+00:00",
+   "fetched": "2026-12-02T16:13:13+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -41104,8 +41317,8 @@
    "id": "119-hr973",
    "introduced": "2025-02-04",
    "latest": {
-    "actionDate": "2026-11-20",
-    "text": "Message on Senate action sent to the House."
+    "actionDate": "2026-12-01",
+    "text": "Presented to President."
    },
    "num": "H.R. 973",
    "number": 973,
@@ -41121,7 +41334,7 @@
      "how": "uc"
     }
    },
-   "reached": 4,
+   "reached": 5,
    "sponsor": {
     "n": "Ritchie Torres",
     "p": "D",
@@ -41183,6 +41396,12 @@
      "ch": "S",
      "d": "2026-11-19",
      "e": "Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-12-01",
+     "e": "Presented to President.",
      "fn": "cg"
     }
    ],
@@ -42300,7 +42519,7 @@
     ],
     "t": 7
    },
-   "fetched": "2026-12-01T19:34:20+00:00",
+   "fetched": "2026-12-02T16:13:13+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -42385,7 +42604,7 @@
     {
      "ch": "H",
      "d": "2026-11-30",
-     "e": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote.",
+     "e": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H6345)",
      "fn": "cg"
     }
    ],
@@ -46589,7 +46808,7 @@
     ],
     "t": 10
    },
-   "fetched": "2026-12-01T19:34:20+00:00",
+   "fetched": "2026-12-02T16:13:13+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -46674,7 +46893,7 @@
     {
      "ch": "H",
      "d": "2026-11-30",
-     "e": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote.",
+     "e": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H6351)",
      "fn": "cg"
     }
    ],
@@ -46901,7 +47120,7 @@
      "who": "Dan Sullivan"
     }
    ],
-   "fetched": "2026-12-01T19:34:20+00:00",
+   "fetched": "2026-12-02T16:13:13+00:00",
    "fns": {
     "a": {
      "src": "Senate Democrats floor wrap-up",
@@ -46997,7 +47216,7 @@
      "who": "Rand Paul"
     }
    ],
-   "fetched": "2026-12-01T19:34:20+00:00",
+   "fetched": "2026-12-02T16:13:13+00:00",
    "fns": {
     "a": {
      "src": "Senate Democrats floor wrap-up",
@@ -48051,7 +48270,7 @@
     ],
     "t": 14
    },
-   "fetched": "2026-12-01T19:34:20+00:00",
+   "fetched": "2026-12-02T16:13:13+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -48139,7 +48358,7 @@
     {
      "ch": "H",
      "d": "2026-11-30",
-     "e": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by the Yeas and Nays: (2/3 required): 352 - 44 (Roll no. 328).",
+     "e": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by the Yeas and Nays: (2/3 required): 352 - 44 (Roll no. 328). (text: CR H",
      "fn": "cg",
      "v": "352–44"
     }
@@ -48668,7 +48887,7 @@
     ],
     "t": 27
    },
-   "fetched": "2026-12-01T19:34:20+00:00",
+   "fetched": "2026-12-02T16:13:13+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -48753,7 +48972,7 @@
     {
      "ch": "H",
      "d": "2026-11-30",
-     "e": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote.",
+     "e": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H6345-6346)",
      "fn": "cg"
     }
    ],
@@ -50487,7 +50706,7 @@
     ],
     "t": 13
    },
-   "fetched": "2026-12-01T19:34:20+00:00",
+   "fetched": "2026-12-02T16:13:13+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -50572,7 +50791,7 @@
     {
      "ch": "H",
      "d": "2026-11-30",
-     "e": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote.",
+     "e": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H6343)",
      "fn": "cg"
     }
    ],
@@ -55758,7 +55977,7 @@
   },
   "senate": []
  },
- "generatedAt": "2026-12-02T00:21:34+00:00",
+ "generatedAt": "2026-12-02T16:13:13+00:00",
  "meta": {
   "calendar": {
    "after": "2027 schedule not posted",

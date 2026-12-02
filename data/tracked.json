@@ -493,9 +493,11 @@
   "119-s3296",
   "119-s494",
   "119-s1157",
-  "119-s921"
+  "119-s921",
+  "119-hr185",
+  "119-hr1155"
  ],
- "lastDiscovery": "2026-12-01T19:34:20+00:00",
+ "lastDiscovery": "2026-12-02T16:13:13+00:00",
  "senateBackoff": {
   "failures": 0,
   "nextTry": null
@@ -509,7 +511,7 @@
  },
  "rule": "recorded-vote-v3",
  "schema": 3,
- "voteDiscovery": "2026-12-01T02:16:50+00:00",
+ "voteDiscovery": "2026-12-02T16:13:13+00:00",
  "houseVotes": {
   "119-2-74": {
    "q": "On Agreeing to the Resolution",
@@ -1001,7 +1003,9 @@
   "119-hr1669",
   "119-hr2332",
   "119-hr6633",
-  "119-s825"
+  "119-s825",
+  "119-hr9503",
+  "119-s4600"
  ],
  "statusRule": "killed-v2",
  "outcomeRule": "outcome-v2",
