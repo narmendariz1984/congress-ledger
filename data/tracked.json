@@ -497,7 +497,7 @@
   "119-hr185",
   "119-hr1155"
  ],
- "lastDiscovery": "2026-12-02T16:13:13+00:00",
+ "lastDiscovery": "2026-12-02T22:02:23+00:00",
  "senateBackoff": {
   "failures": 0,
   "nextTry": null
@@ -1005,7 +1005,8 @@
   "119-hr6633",
   "119-s825",
   "119-hr9503",
-  "119-s4600"
+  "119-s4600",
+  "119-hr3535"
  ],
  "statusRule": "killed-v2",
  "outcomeRule": "outcome-v2",
@@ -1373,71 +1374,6 @@
    "type": "2/3 Yea-And-Nay",
    "u": "https://clerk.house.gov/Votes/2026109",
    "y": "395"
-  },
-  "2026-87": {
-   "ch": "H",
-   "d": "2026-03-05",
-   "measure": "HR 7744",
-   "n": 87,
-   "n_": "209",
-   "q": "On Passage",
-   "result": "Passed",
-   "title": "Department of Homeland Security Appropriations Act, 2026",
-   "type": "Yea-and-Nay",
-   "u": "https://clerk.house.gov/Votes/202687",
-   "y": "221"
-  },
-  "2026-86": {
-   "ch": "H",
-   "d": "2026-03-05",
-   "measure": "HR 7744",
-   "n": 86,
-   "n_": "217",
-   "q": "On Motion to Recommit",
-   "result": "Failed",
-   "title": "Department of Homeland Security Appropriations Act, 2026",
-   "type": "Yea-and-Nay",
-   "u": "https://clerk.house.gov/Votes/202686",
-   "y": "212"
-  },
-  "2026-85": {
-   "ch": "H",
-   "d": "2026-03-05",
-   "measure": "HCONRES 38",
-   "n": 85,
-   "n_": "219",
-   "q": "On Agreeing to the Resolution",
-   "result": "Failed",
-   "title": "Directing the President pursuant to section 5(c) of the War Powers Resolution to remove United States Armed Forces from unauthorized hostilities in the Islamic Republic of Iran.",
-   "type": "Yea-and-Nay",
-   "u": "https://clerk.house.gov/Votes/202685",
-   "y": "212"
-  },
-  "2026-84": {
-   "ch": "H",
-   "d": "2026-03-05",
-   "measure": "HRES 1099",
-   "n": 84,
-   "n_": "53",
-   "q": "On Motion to Suspend the Rules and Agree",
-   "result": "Passed",
-   "title": "Reaffirming Iran remains the largest state sponsor of terrorism.",
-   "type": "2/3 Yea-And-Nay",
-   "u": "https://clerk.house.gov/Votes/202684",
-   "y": "372"
-  },
-  "2026-83": {
-   "ch": "H",
-   "d": "2026-03-04",
-   "measure": "HRES 1100",
-   "n": 83,
-   "n_": "65",
-   "q": "On Motion to Refer",
-   "result": "Passed",
-   "title": "Directing the Committee on Ethics to preserve and publicly release records of the Committee's review of violations or alleged violations of clause 9 (as it pertains to acts of sexual harassment) and clause 18 of rule XXIII of the Rules of the House of Representatives.",
-   "type": "Yea-and-Nay",
-   "u": "https://clerk.house.gov/Votes/202683",
-   "y": "357"
   },
   "2026-307": {
    "ch": "H",
@@ -2129,6 +2065,171 @@
    "y": "419",
    "n_": "4",
    "u": "https://clerk.house.gov/Votes/2026333"
+  },
+  "2026-334": {
+   "ch": "H",
+   "n": 334,
+   "p": {
+    "R": [
+     172,
+     42,
+     0,
+     4
+    ],
+    "D": [
+     209,
+     0,
+     0,
+     5
+    ],
+    "I": [
+     1,
+     0,
+     0,
+     0
+    ]
+   },
+   "d": "2026-12-02",
+   "type": "2/3 Yea-And-Nay",
+   "q": "On Motion to Suspend the Rules and Pass",
+   "measure": "S 162",
+   "title": "Recruiting Families Using Data Act",
+   "result": "Passed",
+   "y": "382",
+   "n_": "42",
+   "u": "https://clerk.house.gov/Votes/2026334"
+  },
+  "2026-335": {
+   "ch": "H",
+   "n": 335,
+   "p": {
+    "R": [
+     209,
+     0,
+     0,
+     9
+    ],
+    "D": [
+     0,
+     207,
+     0,
+     7
+    ],
+    "I": [
+     1,
+     0,
+     0,
+     0
+    ]
+   },
+   "d": "2026-12-02",
+   "type": "Yea-And-Nay",
+   "q": "On Ordering the Previous Question",
+   "measure": "HRES 1679",
+   "title": "Providing for consideration of the bill (H.R. 11142) Stop Insider Trading Act; providing for consideration of the bill (H.R. 3495) Direct Seller and Real Estate Agent Harmonization Act; and providing for consideration of the bill (H.R. 5267) American Franchise Act",
+   "result": "Passed",
+   "y": "210",
+   "n_": "207",
+   "u": "https://clerk.house.gov/Votes/2026335"
+  },
+  "2026-336": {
+   "ch": "H",
+   "n": 336,
+   "p": {
+    "R": [
+     211,
+     0,
+     0,
+     7
+    ],
+    "D": [
+     0,
+     206,
+     0,
+     8
+    ],
+    "I": [
+     1,
+     0,
+     0,
+     0
+    ]
+   },
+   "d": "2026-12-02",
+   "type": "Recorded Vote",
+   "q": "On Agreeing to the Resolution",
+   "measure": "HRES 1679",
+   "title": "Providing for consideration of the bill (H.R. 11142) Stop Insider Trading Act; providing for consideration of the bill (H.R. 3495) Direct Seller and Real Estate Agent Harmonization Act; and providing for consideration of the bill (H.R. 5267) American Franchise Act",
+   "result": "Passed",
+   "y": "212",
+   "n_": "206",
+   "u": "https://clerk.house.gov/Votes/2026336"
+  },
+  "2026-337": {
+   "ch": "H",
+   "n": 337,
+   "p": {
+    "R": [
+     210,
+     0,
+     0,
+     8
+    ],
+    "D": [
+     20,
+     187,
+     0,
+     7
+    ],
+    "I": [
+     1,
+     0,
+     0,
+     0
+    ]
+   },
+   "d": "2026-12-02",
+   "type": "Yea-And-Nay",
+   "q": "On Passage",
+   "measure": "HR 5267",
+   "title": "American Franchise Act",
+   "result": "Passed",
+   "y": "231",
+   "n_": "187",
+   "u": "https://clerk.house.gov/Votes/2026337"
+  },
+  "2026-338": {
+   "ch": "H",
+   "n": 338,
+   "p": {
+    "R": [
+     202,
+     0,
+     0,
+     16
+    ],
+    "D": [
+     207,
+     0,
+     0,
+     7
+    ],
+    "I": [
+     1,
+     0,
+     0,
+     0
+    ]
+   },
+   "d": "2026-12-02",
+   "type": "2/3 Yea-And-Nay",
+   "q": "On Motion to Suspend the Rules and Pass",
+   "measure": "HR 4382",
+   "title": "America\u2019s Olympic and Paralympic Games Commemorative Coins Act",
+   "result": "Passed",
+   "y": "410",
+   "n_": "0",
+   "u": "https://clerk.house.gov/Votes/2026338"
   }
  },
  "rcSeen": {}

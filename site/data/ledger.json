@@ -3483,7 +3483,7 @@
      "who": "Susan Collins"
     }
    ],
-   "fetched": "2026-12-02T16:13:13+00:00",
+   "fetched": "2026-12-02T22:02:23+00:00",
    "fns": {
     "a": {
      "src": "House Budget Committee",
@@ -4053,7 +4053,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-01T19:34:20+00:00",
+   "fetched": "2026-12-02T22:02:23+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -5047,7 +5047,7 @@
     ],
     "t": 3
    },
-   "fetched": "2026-12-02T16:13:13+00:00",
+   "fetched": "2026-12-02T22:02:23+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -5127,7 +5127,7 @@
     {
      "ch": "S",
      "d": "2026-12-01",
-     "e": "Passed Senate without amendment by Unanimous Consent.",
+     "e": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S5896)",
      "fn": "cg"
     },
     {
@@ -10111,7 +10111,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-02T16:13:13+00:00",
+   "fetched": "2026-12-02T22:02:23+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -10169,7 +10169,7 @@
     {
      "ch": "H",
      "d": "2026-12-01",
-     "e": "On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 419 - 4 (Roll no. 333).",
+     "e": "On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 419 - 4 (Roll no. 333). (text: CR H6451-6452)",
      "fn": "cg",
      "v": "419–4"
     },
@@ -14616,7 +14616,7 @@
     ],
     "t": 3
    },
-   "fetched": "2026-12-02T16:13:13+00:00",
+   "fetched": "2026-12-02T22:02:23+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -14721,7 +14721,7 @@
     {
      "ch": "H",
      "d": "2026-12-01",
-     "e": "On motion that the House agree to the Senate amendment Agreed to by the Yeas and Nays: 249 - 176 (Roll no. 332).",
+     "e": "On motion that the House agree to the Senate amendment Agreed to by the Yeas and Nays: 249 - 176 (Roll no. 332). (text: CR H6379)",
      "fn": "cg",
      "v": "249–176"
     },
@@ -18739,7 +18739,7 @@
     ],
     "t": 4
    },
-   "fetched": "2026-12-02T16:13:13+00:00",
+   "fetched": "2026-12-02T22:02:23+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -24811,7 +24811,7 @@
      "who": "Clay Higgins"
     }
    ],
-   "fetched": "2026-12-02T16:13:13+00:00",
+   "fetched": "2026-12-02T22:02:23+00:00",
    "fns": {
     "a": {
      "src": "Wikipedia",
@@ -27852,7 +27852,7 @@
     ],
     "t": 29
    },
-   "fetched": "2026-11-17T06:26:39+00:00",
+   "fetched": "2026-12-02T22:02:23+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -27954,7 +27954,7 @@
     ],
     "t": 2
    },
-   "fetched": "2026-11-17T06:26:39+00:00",
+   "fetched": "2026-12-02T22:02:23+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -28053,7 +28053,7 @@
     ],
     "t": 6
    },
-   "fetched": "2026-11-17T06:26:39+00:00",
+   "fetched": "2026-12-02T22:02:23+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -28148,7 +28148,7 @@
     ],
     "t": 2
    },
-   "fetched": "2026-11-17T06:26:39+00:00",
+   "fetched": "2026-12-02T22:02:23+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -28242,7 +28242,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-11-17T06:26:39+00:00",
+   "fetched": "2026-12-02T22:02:23+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -28386,7 +28386,7 @@
     ],
     "t": 5
    },
-   "fetched": "2026-11-17T06:26:39+00:00",
+   "fetched": "2026-12-02T22:02:23+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -28494,7 +28494,7 @@
     ],
     "t": 2
    },
-   "fetched": "2026-11-17T06:26:39+00:00",
+   "fetched": "2026-12-02T22:02:23+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -28583,7 +28583,7 @@
     ],
     "t": 2
    },
-   "fetched": "2026-11-17T06:26:39+00:00",
+   "fetched": "2026-12-02T22:02:23+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -28673,7 +28673,7 @@
     ],
     "t": 3
    },
-   "fetched": "2026-11-17T06:26:39+00:00",
+   "fetched": "2026-12-02T22:02:23+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -29060,7 +29060,7 @@
     ],
     "t": 35
    },
-   "fetched": "2026-11-17T06:26:39+00:00",
+   "fetched": "2026-12-02T22:02:23+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -29139,7 +29139,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-11-17T06:26:39+00:00",
+   "fetched": "2026-12-02T22:02:23+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -29393,7 +29393,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-11-17T06:26:39+00:00",
+   "fetched": "2026-12-02T22:02:23+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -29530,7 +29530,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-11-17T06:26:39+00:00",
+   "fetched": "2026-12-02T22:02:23+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -29625,7 +29625,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-11-17T06:26:39+00:00",
+   "fetched": "2026-12-02T22:02:23+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -29738,7 +29738,7 @@
     ],
     "t": 13
    },
-   "fetched": "2026-11-17T06:26:39+00:00",
+   "fetched": "2026-12-02T22:02:23+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -29826,7 +29826,7 @@
     ],
     "t": 14
    },
-   "fetched": "2026-11-17T06:26:39+00:00",
+   "fetched": "2026-12-02T22:02:23+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -30031,7 +30031,7 @@
      "who": "Angus King"
     }
    ],
-   "fetched": "2026-12-02T16:13:13+00:00",
+   "fetched": "2026-12-02T22:02:23+00:00",
    "fns": {
     "a": {
      "src": "Washington Times",
@@ -30180,7 +30180,7 @@
     ],
     "t": 110
    },
-   "fetched": "2026-11-17T06:26:39+00:00",
+   "fetched": "2026-12-02T22:02:23+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -30291,7 +30291,7 @@
     ],
     "t": 83
    },
-   "fetched": "2026-11-17T06:26:39+00:00",
+   "fetched": "2026-12-02T22:02:23+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -30530,7 +30530,7 @@
     ],
     "t": 23
    },
-   "fetched": "2026-11-17T06:26:39+00:00",
+   "fetched": "2026-12-02T22:02:23+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -34752,7 +34752,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-11-20T02:36:04+00:00",
+   "fetched": "2026-12-02T22:02:23+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -38329,7 +38329,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-11-20T12:58:24+00:00",
+   "fetched": "2026-12-02T22:02:23+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -47120,7 +47120,7 @@
      "who": "Dan Sullivan"
     }
    ],
-   "fetched": "2026-12-02T16:13:13+00:00",
+   "fetched": "2026-12-02T22:02:23+00:00",
    "fns": {
     "a": {
      "src": "Senate Democrats floor wrap-up",
@@ -47216,7 +47216,7 @@
      "who": "Rand Paul"
     }
    ],
-   "fetched": "2026-12-02T16:13:13+00:00",
+   "fetched": "2026-12-02T22:02:23+00:00",
    "fns": {
     "a": {
      "src": "Senate Democrats floor wrap-up",
@@ -50706,7 +50706,7 @@
     ],
     "t": 13
    },
-   "fetched": "2026-12-02T16:13:13+00:00",
+   "fetched": "2026-12-02T22:02:23+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -55977,7 +55977,7 @@
   },
   "senate": []
  },
- "generatedAt": "2026-12-02T16:13:13+00:00",
+ "generatedAt": "2026-12-02T22:02:23+00:00",
  "meta": {
   "calendar": {
    "after": "2027 schedule not posted",
@@ -56283,6 +56283,171 @@
  "session": 2,
  "votes": {
   "house": [
+   {
+    "ch": "H",
+    "d": "2026-12-02",
+    "measure": "HR 4382",
+    "n": 338,
+    "n_": "0",
+    "p": {
+     "D": [
+      207,
+      0,
+      0,
+      7
+     ],
+     "I": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "R": [
+      202,
+      0,
+      0,
+      16
+     ]
+    },
+    "q": "On Motion to Suspend the Rules and Pass",
+    "result": "Passed",
+    "title": "America’s Olympic and Paralympic Games Commemorative Coins Act",
+    "type": "2/3 Yea-And-Nay",
+    "u": "https://clerk.house.gov/Votes/2026338",
+    "y": "410"
+   },
+   {
+    "ch": "H",
+    "d": "2026-12-02",
+    "measure": "HR 5267",
+    "n": 337,
+    "n_": "187",
+    "p": {
+     "D": [
+      20,
+      187,
+      0,
+      7
+     ],
+     "I": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "R": [
+      210,
+      0,
+      0,
+      8
+     ]
+    },
+    "q": "On Passage",
+    "result": "Passed",
+    "title": "American Franchise Act",
+    "type": "Yea-And-Nay",
+    "u": "https://clerk.house.gov/Votes/2026337",
+    "y": "231"
+   },
+   {
+    "ch": "H",
+    "d": "2026-12-02",
+    "measure": "HRES 1679",
+    "n": 336,
+    "n_": "206",
+    "p": {
+     "D": [
+      0,
+      206,
+      0,
+      8
+     ],
+     "I": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "R": [
+      211,
+      0,
+      0,
+      7
+     ]
+    },
+    "q": "On Agreeing to the Resolution",
+    "result": "Passed",
+    "title": "Providing for consideration of the bill (H.R. 11142) Stop Insider Trading Act; providing for consideration of the bill (H.R. 3495) Direct Seller and Real Estate Agent Harmonization Act; and providing for consideration of the bill (H.R. 5267) American Franchise Act",
+    "type": "Recorded Vote",
+    "u": "https://clerk.house.gov/Votes/2026336",
+    "y": "212"
+   },
+   {
+    "ch": "H",
+    "d": "2026-12-02",
+    "measure": "HRES 1679",
+    "n": 335,
+    "n_": "207",
+    "p": {
+     "D": [
+      0,
+      207,
+      0,
+      7
+     ],
+     "I": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "R": [
+      209,
+      0,
+      0,
+      9
+     ]
+    },
+    "q": "On Ordering the Previous Question",
+    "result": "Passed",
+    "title": "Providing for consideration of the bill (H.R. 11142) Stop Insider Trading Act; providing for consideration of the bill (H.R. 3495) Direct Seller and Real Estate Agent Harmonization Act; and providing for consideration of the bill (H.R. 5267) American Franchise Act",
+    "type": "Yea-And-Nay",
+    "u": "https://clerk.house.gov/Votes/2026335",
+    "y": "210"
+   },
+   {
+    "ch": "H",
+    "d": "2026-12-02",
+    "measure": "S 162",
+    "n": 334,
+    "n_": "42",
+    "p": {
+     "D": [
+      209,
+      0,
+      0,
+      5
+     ],
+     "I": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "R": [
+      172,
+      42,
+      0,
+      4
+     ]
+    },
+    "q": "On Motion to Suspend the Rules and Pass",
+    "result": "Passed",
+    "title": "Recruiting Families Using Data Act",
+    "type": "2/3 Yea-And-Nay",
+    "u": "https://clerk.house.gov/Votes/2026334",
+    "y": "382"
+   },
    {
     "ch": "H",
     "d": "2026-12-01",
@@ -57337,71 +57502,6 @@
     "type": "2/3 Yea-And-Nay",
     "u": "https://clerk.house.gov/Votes/2026109",
     "y": "395"
-   },
-   {
-    "ch": "H",
-    "d": "2026-03-05",
-    "measure": "HR 7744",
-    "n": 87,
-    "n_": "209",
-    "q": "On Passage",
-    "result": "Passed",
-    "title": "Department of Homeland Security Appropriations Act, 2026",
-    "type": "Yea-and-Nay",
-    "u": "https://clerk.house.gov/Votes/202687",
-    "y": "221"
-   },
-   {
-    "ch": "H",
-    "d": "2026-03-05",
-    "measure": "HR 7744",
-    "n": 86,
-    "n_": "217",
-    "q": "On Motion to Recommit",
-    "result": "Failed",
-    "title": "Department of Homeland Security Appropriations Act, 2026",
-    "type": "Yea-and-Nay",
-    "u": "https://clerk.house.gov/Votes/202686",
-    "y": "212"
-   },
-   {
-    "ch": "H",
-    "d": "2026-03-05",
-    "measure": "HCONRES 38",
-    "n": 85,
-    "n_": "219",
-    "q": "On Agreeing to the Resolution",
-    "result": "Failed",
-    "title": "Directing the President pursuant to section 5(c) of the War Powers Resolution to remove United States Armed Forces from unauthorized hostilities in the Islamic Republic of Iran.",
-    "type": "Yea-and-Nay",
-    "u": "https://clerk.house.gov/Votes/202685",
-    "y": "212"
-   },
-   {
-    "ch": "H",
-    "d": "2026-03-05",
-    "measure": "HRES 1099",
-    "n": 84,
-    "n_": "53",
-    "q": "On Motion to Suspend the Rules and Agree",
-    "result": "Passed",
-    "title": "Reaffirming Iran remains the largest state sponsor of terrorism.",
-    "type": "2/3 Yea-And-Nay",
-    "u": "https://clerk.house.gov/Votes/202684",
-    "y": "372"
-   },
-   {
-    "ch": "H",
-    "d": "2026-03-04",
-    "measure": "HRES 1100",
-    "n": 83,
-    "n_": "65",
-    "q": "On Motion to Refer",
-    "result": "Passed",
-    "title": "Directing the Committee on Ethics to preserve and publicly release records of the Committee's review of violations or alleged violations of clause 9 (as it pertains to acts of sexual harassment) and clause 18 of rule XXIII of the Rules of the House of Representatives.",
-    "type": "Yea-and-Nay",
-    "u": "https://clerk.house.gov/Votes/202683",
-    "y": "357"
    }
   ],
   "senate": [
