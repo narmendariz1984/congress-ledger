@@ -251,6 +251,12 @@
   "t": "This bill prohibits payment card networks from using merchant codes that distinguish firearms retailers from general-merchandise retailers or sporting-goods retailers. The Department of Justice must enforce this bill and report annually on the resulting investigations and cases.",
   "v": "Introduced in House"
  },
+ "119-hr1190": {
+  "checked": "2026-12-03",
+  "d": "2025-02-11",
+  "t": "This bill requires the Office of the Advocate for Small Business Capital Formation within the Securities and Exchange Commission to report on issues encountered by rural-area small businesses.",
+  "v": "Introduced in House"
+ },
  "119-hr1223": {
   "checked": "2026-11-17",
   "d": "2025-02-12",
@@ -717,7 +723,7 @@
   "v": "Introduced in House"
  },
  "119-hr2302": {
-  "checked": "2026-11-25",
+  "checked": "2026-12-03",
   "d": "2025-03-24",
   "t": "This bill takes approximately 204.14 acres of specified lands in El Dorado County, California, into trust for the benefit of the Shingle Springs Band of Miwok Indians. The bill revokes a specified public land order and administratively transfers the land from the Forest Service to the Department of the Interior.",
   "v": "Introduced in House"
@@ -748,7 +754,7 @@
   "v": "Introduced in House"
  },
  "119-hr2400": {
-  "checked": "2026-11-25",
+  "checked": "2026-12-03",
   "d": "2026-10-01",
   "t": "This bill takes approximately 557 acres of specified federal land in Shasta County, California, into trust for the benefit of the Pit River Tribe. The land, known as the Four Corners Property, is currently administered and managed by the Forest Service.",
   "v": "Passed Senate"
@@ -1260,6 +1266,12 @@
   "t": "This bill requires the Department of Health and Human Services (HHS) to consider additional information when it makes placement determinations for unaccompanied alien children in its custody.",
   "v": "Introduced in House"
  },
+ "119-hr4382": {
+  "checked": "2026-12-03",
+  "d": "2025-07-14",
+  "t": "This bill requires the Department of the Treasury to mint and issue coins in commemoration of the 2028 Olympic and Paralympic Games to be held in Los Angeles, California; and the 2034 Olympic and Paralympic Winter Games to be held in Salt Lake City, Utah.",
+  "v": "Introduced in House"
+ },
  "119-hr4405": {
   "checked": "2026-11-17",
   "d": "2025-11-19",
@@ -1470,10 +1482,22 @@
   "t": "This bill mandates, in the District of Columbia (DC), pretrial and post-conviction detention for crimes of violence and dangerous crimes and cash bail to obtain pretrial release for public safety or order crimes.",
   "v": "Reported to House"
  },
+ "119-hr5235": {
+  "checked": "2026-12-03",
+  "d": "2025-09-09",
+  "t": "This bill prohibits federal contract bid solicitations for contractor personnel from including minimum educational requirements unless the contracting officer justifies the requirements.",
+  "v": "Introduced in House"
+ },
  "119-hr5254": {
-  "checked": "2026-11-25",
+  "checked": "2026-12-03",
   "d": "2026-03-02",
   "t": "This bill authorizes the National Park Service (NPS) to enter into a one-time agreement with the Gateway Arch Park Foundation to host private events at the Gateway Arch National Park and its buildings for a period of up to five years. The NPS manages the park, located in St.",
+  "v": "Reported to House"
+ },
+ "119-hr5267": {
+  "checked": "2026-12-03",
+  "d": "2026-09-08",
+  "t": "This bill explicitly states that, for purposes of requirements under the National Labor Relations Act (NLRA) and the Fair Labor Standards Act of 1938 (FLSA), franchisors are only considered to be joint employers with their franchisees if they regularly exercise direct and immediate control over the terms and…",
   "v": "Reported to House"
  },
  "119-hr5284": {
@@ -1840,7 +1864,7 @@
   "v": "Public Law"
  },
  "119-hr7834": {
-  "checked": "2026-11-25",
+  "checked": "2026-12-03",
   "d": "2026-09-08",
   "t": "This bill limits the civil and criminal liability of vendors that contract with law enforcement agencies to provide digital storage services (e.g., cloud-based storage) for storing, maintaining, and processing child sexual abuse material (CSAM) in investigations of online child sexual exploitation.",
   "v": "Reported to House"
@@ -1945,7 +1969,7 @@
   "v": "Introduced in House"
  },
  "119-hr8454": {
-  "checked": "2026-11-25",
+  "checked": "2026-12-03",
   "d": "2026-04-22",
   "t": "This bill exchanges administrative jurisdiction over specified parcels of federal land between Yosemite National Park and Stanislaus National Forest in California. By way of background, cattle are grazing on the land currently managed by the National Park Service.",
   "v": "Introduced in House"
@@ -2080,6 +2104,12 @@
   "checked": "2026-11-17",
   "d": "2026-08-27",
   "t": "This bill extends the deadline from 2028 to 2035 for the National Marine Fisheries Service to issue new regulations that protect the endangered Atlantic large whale from certain lobster and crab fishing gear.",
+  "v": "Reported to House"
+ },
+ "119-hr9496": {
+  "checked": "2026-12-03",
+  "d": "2026-09-08",
+  "t": "This bill extends certain federal tax deadlines for U.S. nationals who are unlawfully or wrongfully detained abroad or held hostage abroad and their spouses.",
   "v": "Reported to House"
  },
  "119-hr9497": {
@@ -2237,6 +2267,12 @@
   "d": "2025-06-12",
   "t": "This act reauthorizes the Department of Defense to sell its excess aircraft and aircraft parts that are acceptable for commercial sale for wildfire suppression purposes. Such authority begins June 12, 2025, and ends October 1, 2035.",
   "v": "Public Law"
+ },
+ "119-s162": {
+  "checked": "2026-12-03",
+  "d": "2025-01-21",
+  "t": "This bill requires state plans for child welfare services to provide for the development and implementation of a family partnership plan to improve foster care placement stability, increase rates of kinship placements, and align the composition of foster and adoptive families with the needs of children in or entering…",
+  "v": "Introduced in Senate"
  },
  "119-s1884": {
   "checked": "2026-11-17",
@@ -2475,6 +2511,12 @@
   "t": "This act authorizes the Capitol Police Board to increase the mandatory retirement age for a member of the Capitol Police to up to age 62 when the board determines such waiver is in the public interest.",
   "v": "Public Law"
  },
+ "119-s4631": {
+  "checked": "2026-12-03",
+  "d": "2026-05-22",
+  "t": "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as passed by the Senate.",
+  "v": "Passed Senate"
+ },
  "119-s4668": {
   "checked": "2026-11-16",
   "d": "2026-06-24",
@@ -2486,6 +2528,12 @@
   "d": "2026-06-15",
   "t": "This bill sets forth policies and authorities for FY2027 for Department of Defense (DOD) programs, activities, and military construction as well as the national security programs of the Department of Energy (DOE).",
   "v": "Reported to Senate"
+ },
+ "119-s4850": {
+  "checked": "2026-12-03",
+  "d": "2026-08-07",
+  "t": "This bill raises the minimum amount in controversy for federal diversity jurisdiction.",
+  "v": "Passed Senate"
  },
  "119-s494": {
   "checked": "2026-12-01",
@@ -2534,6 +2582,12 @@
   "d": "2026-07-12",
   "t": "This act revises the Emergency Conservation Program (ECP) and the Emergency Forest Restoration Program (EFRP) to expand eligibility for payments to agricultural producers and owners of forest land impacted by natural disasters.",
   "v": "Public Law"
+ },
+ "119-s645": {
+  "checked": "2026-12-03",
+  "d": "2025-02-20",
+  "t": "This bill provides for the award of a Congressional Gold Medal to recognize the individuals and communities that provided financial and other support for the North Platte Canteen in North Platte, Nebraska, during World War II.",
+  "v": "Introduced in Senate"
  },
  "119-s723": {
   "checked": "2026-11-17",
