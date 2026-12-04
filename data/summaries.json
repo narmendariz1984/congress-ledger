@@ -69,13 +69,13 @@
   "v": "Public Law"
  },
  "119-hjres210": {
-  "checked": "2026-11-17",
+  "checked": "2026-12-04",
   "d": "2026-09-15",
   "t": "Specifically, the joint resolution nullifies the EPA authorization decision titled California State Nonroad Engine Pollution Control Standards; Ocean-Going Vessels At-Berth; Notice of Decision .",
   "v": "Passed House"
  },
  "119-hjres213": {
-  "checked": "2026-11-17",
+  "checked": "2026-12-04",
   "d": "2026-08-10",
   "t": "Specifically, the joint resolution nullifies the EPA authorization decision titled California State Nonroad Engine Pollution Control Standards; Commercial Harbor Craft Regulations; Notice of Decision .",
   "v": "Introduced in House"
@@ -353,6 +353,12 @@
   "t": "This act requires the Internal Revenue Service (IRS) to treat the postponement of the federal tax return deadline due to a federally declared disaster or certain other events as an extension of such deadline for purposes of calculating the limit on a tax refund.",
   "v": "Public Law"
  },
+ "119-hr1493": {
+  "checked": "2026-12-04",
+  "d": "2025-02-21",
+  "t": "This bill reauthorizes from FY2026-FY2030 and expands Department of Health and Human Services (HHS) programs relating to traumatic brain injuries. It also requires HHS to conduct a study and report to Congress on traumatic brain injuries.",
+  "v": "Introduced in House"
+ },
  "119-hr1501": {
   "checked": "2026-11-17",
   "d": "2025-02-21",
@@ -513,7 +519,7 @@
   "checked": "2026-11-17"
  },
  "119-hr185": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-04",
   "d": "2025-01-03",
   "t": "Two analyses are included below. The first, updated analysis below is based on draft bill text that was made available by the House of Representatives and differs from the bill text as introduced.",
   "v": "Introduced in House"
@@ -589,6 +595,12 @@
   "d": "2025-03-10",
   "t": "This bill requires the President to impose visa- and property-blocking sanctions on any foreign person (individual or entity) that the President determines knowingly engages in piracy.",
   "v": "Introduced in House"
+ },
+ "119-hr2001": {
+  "checked": "2026-12-04",
+  "d": "2026-12-04",
+  "t": "This bill reauthorizes through FY2031 grants to states for developing the dental workforce and increasing access to oral health services in designated dental health professional shortage areas. This program is administered by the Bureau of Health Workforce within the Health Resources and Services Administration.",
+  "v": "Passed Senate"
  },
  "119-hr2035": {
   "checked": "2026-11-17",
@@ -740,8 +752,14 @@
   "t": "This act extends until FY2033 a requirement for the interest earned on certain funds held in the Federal Aid to Wildlife Restoration Fund to be distributed to states for carrying out certain wildlife conservation and restoration programs.",
   "v": "Public Law"
  },
+ "119-hr2317": {
+  "checked": "2026-12-04",
+  "d": "2025-03-25",
+  "t": "This bill provides for the designation, conveyance, exchange, sale, or disposal of certain federal lands in Nevada.",
+  "v": "Introduced in House"
+ },
  "119-hr2347": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-04",
   "d": "2026-09-30",
   "of": "119-s5653",
   "t": "This bill modifies federal permitting processes, including environmental reviews, to expedite a wide range of projects.",
@@ -867,6 +885,12 @@
   "t": "This act waives a statutory core township selection requirement for the Cape Fox Corporation and allows Cape Fox to receive other lands to fulfill its remaining land entitlement. Cape Fox is an Alaska Native village corporation for the Alaska Native village of Saxman, Alaska.",
   "v": "Public Law"
  },
+ "119-hr2846": {
+  "checked": "2026-12-04",
+  "d": "2025-10-03",
+  "t": "This bill entitles officers of the U.S. Public Health Service (USPHS) Commissioned Corps to the same leave benefits provided to officers of the armed forces.",
+  "v": "Reported to House"
+ },
  "119-hr2853": {
   "checked": "2026-11-17",
   "d": "2026-01-30",
@@ -886,7 +910,7 @@
   "v": "Introduced in House"
  },
  "119-hr2913": {
-  "checked": "2026-11-17",
+  "checked": "2026-12-04",
   "d": "2025-04-14",
   "t": "This bill addresses the war between Russia and Ukraine by (1) providing assistance to Ukraine and certain European countries, and (2) establishing penalties for Russia and certain foreign persons (individuals and entities).",
   "v": "Introduced in House"
@@ -1056,11 +1080,23 @@
   "t": "This bill requires the Government Accountability Office to report to Congress on (1) the impact of esophageal cancer-related health care spending under the Federal Employees Health Benefits Program (FEHBP) for federal employees and retirees diagnosed with esophageal cancer, and (2) how often FEHBP participants with a…",
   "v": "Introduced in House"
  },
+ "119-hr3491": {
+  "checked": "2026-12-04",
+  "d": "2026-07-02",
+  "t": "This bill provides statutory authority for a program of the National Institutes of Health (NIH) that carries out research and training relating to Down syndrome, including with respect to co-occurring conditions and improving the quality of life of affected individuals.",
+  "v": "Reported to House"
+ },
  "119-hr3492": {
   "checked": "2026-11-17",
   "d": "2025-05-19",
   "t": "This bill establishes federal criminal offenses for providing gender-affirming care to minors. The bill also changes the existing federal criminal offense that prohibits female genital mutilation (FGM) and related conduct.",
   "v": "Introduced in House"
+ },
+ "119-hr3495": {
+  "checked": "2026-12-04",
+  "d": "2026-02-11",
+  "t": "This bill excludes a real estate agent or a direct seller of consumer products from the definition of an employee for the purpose of applying the Fair Labor Standards Act of 1938 (FLSA).",
+  "v": "Reported to House"
  },
  "119-hr3497": {
   "checked": "2026-11-17",
@@ -1333,7 +1369,7 @@
   "v": "Reported to House"
  },
  "119-hr4624": {
-  "checked": "2026-12-01",
+  "checked": "2026-12-04",
   "d": "2026-11-19",
   "t": "This bill authorizes the establishment of private-sector Unified Boxing Organizations (UBOs) and otherwise expands the regulatory framework for professional boxing.",
   "v": "Passed Senate"
@@ -1648,6 +1684,12 @@
   "checked": "2026-11-17",
   "d": "2026-04-09",
   "t": "This bill modifies the definition of exceptional events under the Clean Air Act and requires the Environmental Protection Agency (EPA) to revise its regulations regarding exceptional events or actions to mitigate wildfire risk.",
+  "v": "Reported to House"
+ },
+ "119-hr6392": {
+  "checked": "2026-12-04",
+  "d": "2026-02-10",
+  "t": "This bill clarifies that students who complete their secondary education in a home school setting recognized under state law are high school graduates for purposes of eligibility for federal student aid.",
   "v": "Reported to House"
  },
  "119-hr6398": {
@@ -1972,6 +2014,12 @@
   "checked": "2026-12-03",
   "d": "2026-04-22",
   "t": "This bill exchanges administrative jurisdiction over specified parcels of federal land between Yosemite National Park and Stanislaus National Forest in California. By way of background, cattle are grazing on the land currently managed by the National Park Service.",
+  "v": "Introduced in House"
+ },
+ "119-hr8463": {
+  "checked": "2026-12-04",
+  "d": "2026-04-23",
+  "t": "This bill expands efforts to identify, prevent, and recover improper payments of federal funds (e.g., overpayments, underpayments, payments to ineligible recipients).",
   "v": "Introduced in House"
  },
  "119-hr8464": {
