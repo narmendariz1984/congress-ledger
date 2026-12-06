@@ -512,23 +512,56 @@
   "119-hr1493",
   "119-hr2846",
   "119-hr6392",
-  "119-hr3495"
+  "119-hr3495",
+  "119-sjres204",
+  "119-sjres209",
+  "119-sjres210",
+  "119-sjres213"
  ],
- "lastDiscovery": "2026-12-05T01:51:44+00:00",
+ "lastDiscovery": "2026-12-06T01:14:47+00:00",
  "senateBackoff": {
   "failures": 0,
   "nextTry": null
  },
  "backfill": {
-  "queue": [],
+  "queue": [
+   "119-hr1",
+   "119-hr471",
+   "119-hr504",
+   "119-hr5103",
+   "119-hr5371",
+   "119-hr5587",
+   "119-hr7022",
+   "119-hr7084",
+   "119-hr7128",
+   "119-hr7211",
+   "119-hr7250",
+   "119-hr736",
+   "119-hr7401",
+   "119-hr747",
+   "119-hr758",
+   "119-hr7613",
+   "119-hr77",
+   "119-hr7726",
+   "119-hr7744",
+   "119-hr7757",
+   "119-hr776",
+   "119-hr8463",
+   "119-s3385",
+   "119-s3386",
+   "119-sjres204",
+   "119-sjres209",
+   "119-sjres210",
+   "119-sjres213"
+  ],
   "since": "2025-01-03",
   "queued": "2026-11-17T06:18:57+00:00",
   "reason": "re-download for cosponsor names",
-  "finished": "2026-11-20T02:36:04+00:00"
+  "pausedUntil": "2026-12-06T02:14:47+00:00"
  },
  "rule": "recorded-vote-v3",
  "schema": 3,
- "voteDiscovery": "2026-12-04T19:09:55+00:00",
+ "voteDiscovery": "2026-12-06T01:14:47+00:00",
  "houseVotes": {
   "119-2-74": {
    "q": "On Agreeing to the Resolution",
@@ -2289,5 +2322,8 @@
    "u": "https://clerk.house.gov/Votes/2026339"
   }
  },
- "rcSeen": {}
+ "rcSeen": {},
+ "down": {
+  "congress": "2026-12-06T01:14:47+00:00"
+ }
 }

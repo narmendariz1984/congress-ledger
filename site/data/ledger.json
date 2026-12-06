@@ -5086,7 +5086,7 @@
     ],
     "t": 3
    },
-   "fetched": "2026-12-04T19:09:55+00:00",
+   "fetched": "2026-12-06T01:14:47+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -5097,8 +5097,8 @@
    "id": "119-hr1155",
    "introduced": "2025-02-10",
    "latest": {
-    "actionDate": "2026-12-02",
-    "text": "Message on Senate action sent to the House."
+    "actionDate": "2026-12-04",
+    "text": "Presented to President."
    },
    "num": "H.R. 1155",
    "number": 1155,
@@ -5112,7 +5112,7 @@
      "how": "uc"
     }
    },
-   "reached": 4,
+   "reached": 5,
    "sponsor": {
     "n": "Nicole Malliotakis",
     "p": "R",
@@ -5160,7 +5160,7 @@
     {
      "ch": "H",
      "d": "2025-03-31",
-     "e": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote.",
+     "e": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H1351)",
      "fn": "cg"
     },
     {
@@ -5179,6 +5179,12 @@
      "ch": "S",
      "d": "2026-12-01",
      "e": "Senate Committee on Finance discharged by Unanimous Consent.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-12-04",
+     "e": "Presented to President.",
      "fn": "cg"
     }
    ],
@@ -7356,7 +7362,7 @@
     ],
     "t": 6
    },
-   "fetched": "2026-12-05T01:51:44+00:00",
+   "fetched": "2026-12-06T01:14:47+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -10391,7 +10397,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-04T19:09:55+00:00",
+   "fetched": "2026-12-06T01:14:47+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -10402,8 +10408,8 @@
    "id": "119-hr185",
    "introduced": "2025-01-03",
    "latest": {
-    "actionDate": "2026-12-03",
-    "text": "Message on Senate action sent to the House."
+    "actionDate": "2026-12-04",
+    "text": "Presented to President."
    },
    "num": "H.R. 185",
    "number": 185,
@@ -10419,7 +10425,7 @@
      "how": "uc"
     }
    },
-   "reached": 4,
+   "reached": 5,
    "sponsor": {
     "n": "James P. McGovern",
     "p": "D",
@@ -10474,6 +10480,12 @@
      "ch": "S",
      "d": "2026-12-02",
      "e": "Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-12-04",
+     "e": "Presented to President.",
      "fn": "cg"
     }
    ],
@@ -11916,7 +11928,7 @@
     ],
     "t": 9
    },
-   "fetched": "2026-12-05T01:51:44+00:00",
+   "fetched": "2026-12-06T01:14:47+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -15046,7 +15058,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-04T19:09:55+00:00",
+   "fetched": "2026-12-06T01:14:47+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -15167,7 +15179,7 @@
     ],
     "t": 3
    },
-   "fetched": "2026-12-05T01:51:44+00:00",
+   "fetched": "2026-12-06T01:14:47+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -21605,7 +21617,7 @@
     ],
     "t": 31
    },
-   "fetched": "2026-12-04T19:09:55+00:00",
+   "fetched": "2026-12-06T01:14:47+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -21690,7 +21702,7 @@
     {
      "ch": "H",
      "d": "2026-12-03",
-     "e": "Passed/agreed to in House: On passage Passed by the Yeas and Nays: 237 - 180 (Roll no. 339).",
+     "e": "Passed/agreed to in House: On passage Passed by the Yeas and Nays: 237 - 180 (Roll no. 339). (text: CR H6523)",
      "fn": "cg",
      "v": "237–180"
     }
@@ -22733,7 +22745,7 @@
     ],
     "t": 21
    },
-   "fetched": "2026-12-01T02:16:50+00:00",
+   "fetched": "2026-12-06T01:14:47+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -23540,7 +23552,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-11-29T19:19:06+00:00",
+   "fetched": "2026-12-06T01:14:47+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -23586,7 +23598,7 @@
     {
      "ch": "H",
      "d": "2025-06-25",
-     "e": "Ordered to be Reported in the Nature of a Substitute by Unanimous Consent.",
+     "e": "Ordered to be Reported (Amended) by Unanimous Consent.",
      "fn": "cg"
     },
     {
@@ -25891,7 +25903,7 @@
      "who": "Clay Higgins"
     }
    ],
-   "fetched": "2026-12-05T01:51:44+00:00",
+   "fetched": "2026-12-06T01:14:47+00:00",
    "fns": {
     "a": {
      "src": "Wikipedia",
@@ -26721,7 +26733,7 @@
     ],
     "t": 20
    },
-   "fetched": "2026-11-17T06:26:39+00:00",
+   "fetched": "2026-12-06T01:14:47+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -26907,7 +26919,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-11-17T06:26:39+00:00",
+   "fetched": "2026-12-06T01:14:47+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -58159,34 +58171,9 @@
  "congress": 119,
  "floor": {
   "house": {
-   "items": [
-    {
-     "how": "rule",
-     "id": "119-senateamendmenttohr2347",
-     "num": "Senate amendment to H.R. 2347",
-     "t": "Bipartisan American Affordability and Jobs Act of 2026"
-    },
-    {
-     "how": "rule",
-     "id": "119-hr11142",
-     "num": "H.R. 11142",
-     "t": "Stop Insider Trading Act"
-    },
-    {
-     "how": "rule",
-     "id": "119-hr3495",
-     "num": "H.R. 3495",
-     "t": "Direct Seller and Real Estate Agent Harmonization Act"
-    },
-    {
-     "how": "rule",
-     "id": "119-hr5267",
-     "num": "H.R. 5267",
-     "t": "American Franchise Act"
-    }
-   ],
-   "u": "https://docs.house.gov/floor/Default.aspx?date=2026-11-30",
-   "week": "2026-11-30"
+   "items": [],
+   "u": "https://docs.house.gov/floor/Default.aspx?date=2026-12-07",
+   "week": "2026-12-07"
   },
   "senate": [
    {
@@ -58198,7 +58185,7 @@
    }
   ]
  },
- "generatedAt": "2026-12-05T01:51:44+00:00",
+ "generatedAt": "2026-12-06T01:14:47+00:00",
  "meta": {
   "calendar": {
    "after": "2027 schedule not posted",
@@ -60528,5 +60515,9 @@
    }
   ]
  },
- "warnings": []
+ "warnings": [
+  "119-hr1: The read operation timed out",
+  "119-hr471: The read operation timed out",
+  "Congress.gov is slow; stopped bill downloads after 7 minutes, the rest wait for the next run"
+ ]
 }
