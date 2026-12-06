@@ -15179,7 +15179,7 @@
     ],
     "t": 3
    },
-   "fetched": "2026-12-06T01:14:47+00:00",
+   "fetched": "2026-12-06T01:44:13+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -25903,7 +25903,7 @@
      "who": "Clay Higgins"
     }
    ],
-   "fetched": "2026-12-06T01:14:47+00:00",
+   "fetched": "2026-12-06T01:44:13+00:00",
    "fns": {
     "a": {
      "src": "Wikipedia",
@@ -27736,7 +27736,7 @@
     ],
     "t": 56
    },
-   "fetched": "2026-11-17T06:26:39+00:00",
+   "fetched": "2026-12-06T01:44:13+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -28661,7 +28661,7 @@
     ],
     "t": 3
    },
-   "fetched": "2026-11-17T06:26:39+00:00",
+   "fetched": "2026-12-06T01:44:13+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -28804,7 +28804,7 @@
     ],
     "t": 4
    },
-   "fetched": "2026-11-17T06:26:39+00:00",
+   "fetched": "2026-12-06T01:44:13+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -31411,7 +31411,7 @@
      "who": "Angus King"
     }
    ],
-   "fetched": "2026-12-05T01:51:44+00:00",
+   "fetched": "2026-12-06T01:44:13+00:00",
    "fns": {
     "a": {
      "src": "Washington Times",
@@ -58185,7 +58185,7 @@
    }
   ]
  },
- "generatedAt": "2026-12-06T01:14:47+00:00",
+ "generatedAt": "2026-12-06T01:44:13+00:00",
  "meta": {
   "calendar": {
    "after": "2027 schedule not posted",
@@ -58487,6 +58487,12 @@
    }
   ],
   "watchUpdated": "2026-11-05"
+ },
+ "outage": {
+  "since": "2026-12-06T01:14:47+00:00",
+  "sources": {
+   "congress": "2026-12-06T01:14:47+00:00"
+  }
  },
  "session": 2,
  "votes": {
@@ -60516,8 +60522,9 @@
   ]
  },
  "warnings": [
+  "bill listing failed: The read operation timed out",
   "119-hr1: The read operation timed out",
-  "119-hr471: The read operation timed out",
+  "119-hr5587: The read operation timed out",
   "Congress.gov is slow; stopped bill downloads after 7 minutes, the rest wait for the next run"
  ]
 }
