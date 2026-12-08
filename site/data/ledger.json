@@ -3522,7 +3522,7 @@
      "who": "Susan Collins"
     }
    ],
-   "fetched": "2026-12-08T13:19:00+00:00",
+   "fetched": "2026-12-08T20:51:20+00:00",
    "fns": {
     "a": {
      "src": "House Budget Committee",
@@ -7865,7 +7865,7 @@
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/152"
   },
   {
-   "area": "Health care",
+   "area": "Budget & appropriations",
    "auto": true,
    "congress": 119,
    "cosponsors": {
@@ -7895,7 +7895,7 @@
     ],
     "t": 28
    },
-   "fetched": "2026-11-26T19:39:21+00:00",
+   "fetched": "2026-12-08T20:51:20+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -10397,7 +10397,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-06T01:14:47+00:00",
+   "fetched": "2026-12-08T20:51:20+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -15179,7 +15179,7 @@
     ],
     "t": 3
    },
-   "fetched": "2026-12-08T13:19:00+00:00",
+   "fetched": "2026-12-08T20:51:20+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -25903,7 +25903,7 @@
      "who": "Clay Higgins"
     }
    ],
-   "fetched": "2026-12-08T13:19:00+00:00",
+   "fetched": "2026-12-08T20:51:20+00:00",
    "fns": {
     "a": {
      "src": "Wikipedia",
@@ -28474,7 +28474,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-08T13:19:00+00:00",
+   "fetched": "2026-12-08T20:51:20+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -28486,7 +28486,7 @@
    "introduced": "2025-08-08",
    "latest": {
     "actionDate": "2026-12-07",
-    "text": "Passed Senate with an amendment by Unanimous Consent."
+    "text": "Passed Senate with an amendment by Unanimous Consent. (text of amendment in the nature of a substitute: CR S6015-6016)"
    },
    "num": "H.R. 4931",
    "number": 4931,
@@ -28559,7 +28559,7 @@
     {
      "ch": "S",
      "d": "2026-12-07",
-     "e": "Passed Senate with an amendment by Unanimous Consent.",
+     "e": "Passed Senate with an amendment by Unanimous Consent. (text of amendment in the nature of a substitute: CR S6015-6016)",
      "fn": "cg"
     },
     {
@@ -31521,7 +31521,7 @@
      "who": "Angus King"
     }
    ],
-   "fetched": "2026-12-08T13:19:00+00:00",
+   "fetched": "2026-12-08T20:51:20+00:00",
    "fns": {
     "a": {
      "src": "Washington Times",
@@ -44255,7 +44255,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-11-23T20:33:10+00:00",
+   "fetched": "2026-12-08T20:51:20+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -45216,7 +45216,7 @@
     ],
     "t": 8
    },
-   "fetched": "2026-11-17T06:30:16+00:00",
+   "fetched": "2026-12-08T20:51:20+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -45348,7 +45348,7 @@
     ],
     "t": 4
    },
-   "fetched": "2026-12-04T19:09:55+00:00",
+   "fetched": "2026-12-08T20:51:20+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -45471,7 +45471,7 @@
     ],
     "t": 21
    },
-   "fetched": "2026-11-17T06:30:16+00:00",
+   "fetched": "2026-12-08T20:51:20+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -45610,7 +45610,7 @@
     ],
     "t": 5
    },
-   "fetched": "2026-11-17T06:30:16+00:00",
+   "fetched": "2026-12-08T20:51:20+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -45744,7 +45744,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-11-17T06:30:16+00:00",
+   "fetched": "2026-12-08T20:51:20+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -45890,7 +45890,7 @@
     ],
     "t": 3
    },
-   "fetched": "2026-11-17T06:30:16+00:00",
+   "fetched": "2026-12-08T20:51:20+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -46019,7 +46019,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-11-17T06:30:16+00:00",
+   "fetched": "2026-12-08T20:51:20+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -46166,7 +46166,7 @@
     ],
     "t": 16
    },
-   "fetched": "2026-11-17T06:30:16+00:00",
+   "fetched": "2026-12-08T20:51:20+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -46301,7 +46301,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-11-17T06:30:16+00:00",
+   "fetched": "2026-12-08T20:51:20+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -46428,7 +46428,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-11-17T06:30:16+00:00",
+   "fetched": "2026-12-08T20:51:20+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -46703,7 +46703,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-11-17T06:30:16+00:00",
+   "fetched": "2026-12-08T20:51:20+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -46859,7 +46859,7 @@
     ],
     "t": 23
    },
-   "fetched": "2026-11-17T06:30:16+00:00",
+   "fetched": "2026-12-08T20:51:20+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -46994,7 +46994,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-11-17T06:30:16+00:00",
+   "fetched": "2026-12-08T20:51:20+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -47130,7 +47130,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-11-17T06:30:16+00:00",
+   "fetched": "2026-12-08T20:51:20+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -47287,7 +47287,7 @@
     ],
     "t": 21
    },
-   "fetched": "2026-11-17T06:30:16+00:00",
+   "fetched": "2026-12-08T20:51:20+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -47387,7 +47387,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-11-17T06:30:16+00:00",
+   "fetched": "2026-12-08T20:51:20+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -47529,7 +47529,7 @@
     ],
     "t": 3
    },
-   "fetched": "2026-11-17T06:30:16+00:00",
+   "fetched": "2026-12-08T20:51:20+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -47669,7 +47669,7 @@
     ],
     "t": 5
    },
-   "fetched": "2026-11-17T06:30:16+00:00",
+   "fetched": "2026-12-08T20:51:20+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -47805,7 +47805,7 @@
     ],
     "t": 3
    },
-   "fetched": "2026-11-17T06:30:16+00:00",
+   "fetched": "2026-12-08T20:51:20+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -47892,7 +47892,7 @@
     ],
     "t": 4
    },
-   "fetched": "2026-11-17T06:30:16+00:00",
+   "fetched": "2026-12-08T20:51:20+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -48030,7 +48030,7 @@
     ],
     "t": 3
    },
-   "fetched": "2026-11-17T06:30:16+00:00",
+   "fetched": "2026-12-08T20:51:20+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -48163,7 +48163,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-11-17T06:30:16+00:00",
+   "fetched": "2026-12-08T20:51:20+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -49113,7 +49113,7 @@
      "who": "Dan Sullivan"
     }
    ],
-   "fetched": "2026-12-08T13:19:00+00:00",
+   "fetched": "2026-12-08T20:51:20+00:00",
    "fns": {
     "a": {
      "src": "Senate Democrats floor wrap-up",
@@ -49209,7 +49209,7 @@
      "who": "Rand Paul"
     }
    ],
-   "fetched": "2026-12-08T13:19:00+00:00",
+   "fetched": "2026-12-08T20:51:20+00:00",
    "fns": {
     "a": {
      "src": "Senate Democrats floor wrap-up",
@@ -55638,7 +55638,7 @@
     ],
     "t": 2
    },
-   "fetched": "2026-12-06T09:28:07+00:00",
+   "fetched": "2026-12-08T20:51:20+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -58432,7 +58432,7 @@
   },
   "senate": []
  },
- "generatedAt": "2026-12-08T13:19:00+00:00",
+ "generatedAt": "2026-12-08T20:51:20+00:00",
  "meta": {
   "calendar": {
    "after": "2027 schedule not posted",
