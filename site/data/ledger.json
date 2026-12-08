@@ -58322,15 +58322,7 @@
    "u": "https://docs.house.gov/floor/Default.aspx?date=2026-12-07",
    "week": "2026-12-07"
   },
-  "senate": [
-   {
-    "expected": "2026-12-07",
-    "filed": "2026-12-03",
-    "id": "119-hr2913",
-    "num": "H.R. 2913",
-    "on": "motion to proceed"
-   }
-  ]
+  "senate": []
  },
  "generatedAt": "2026-12-07T23:16:44+00:00",
  "meta": {
