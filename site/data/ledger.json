@@ -1665,7 +1665,7 @@
     ],
     "t": 5
    },
-   "fetched": "2026-12-04T19:09:55+00:00",
+   "fetched": "2026-12-08T13:19:00+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -3522,7 +3522,7 @@
      "who": "Susan Collins"
     }
    ],
-   "fetched": "2026-12-07T23:16:44+00:00",
+   "fetched": "2026-12-08T13:19:00+00:00",
    "fns": {
     "a": {
      "src": "House Budget Committee",
@@ -15179,7 +15179,7 @@
     ],
     "t": 3
    },
-   "fetched": "2026-12-07T23:16:44+00:00",
+   "fetched": "2026-12-08T13:19:00+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -15499,7 +15499,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-07T23:16:44+00:00",
+   "fetched": "2026-12-08T13:19:00+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -22383,7 +22383,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-07T23:16:44+00:00",
+   "fetched": "2026-12-08T13:19:00+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -25903,7 +25903,7 @@
      "who": "Clay Higgins"
     }
    ],
-   "fetched": "2026-12-07T23:16:44+00:00",
+   "fetched": "2026-12-08T13:19:00+00:00",
    "fns": {
     "a": {
      "src": "Wikipedia",
@@ -28462,6 +28462,116 @@
    "title": "To expand the sharing of information with respect to suspected violations of intellectual property rights in trade.",
    "type": "hr",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/4930"
+  },
+  {
+   "area": "Public Lands and Natural Resources",
+   "auto": true,
+   "congress": 119,
+   "cosponsors": {
+    "d": 0,
+    "i": 0,
+    "r": 0,
+    "st": [],
+    "t": 0
+   },
+   "fetched": "2026-12-08T13:19:00+00:00",
+   "fns": {
+    "cg": {
+     "src": "Congress.gov",
+     "t": "Bill text, actions and cosponsors.",
+     "u": "https://www.congress.gov/bill/119th-congress/house-bill/4931"
+    }
+   },
+   "id": "119-hr4931",
+   "introduced": "2025-08-08",
+   "latest": {
+    "actionDate": "2026-12-07",
+    "text": "Passed Senate with an amendment by Unanimous Consent."
+   },
+   "num": "H.R. 4931",
+   "number": 4931,
+   "passed": {
+    "H": {
+     "d": "2026-09-14",
+     "how": "voice"
+    },
+    "S": {
+     "d": "2026-12-07",
+     "how": "uc"
+    }
+   },
+   "reached": 4,
+   "sponsor": {
+    "n": "Gregory F. Murphy",
+    "p": "R",
+    "s": "NC-3"
+   },
+   "status": "passed1",
+   "sum": {
+    "d": "2025-08-08",
+    "t": "This bill allows the National Park Service (NPS) to extend long-term leases of federal property within the national parks without complying with competitive bidding requirements if the lessee entered into the lease no less than five years before the date on which the extension takes effect and is in compliance with…",
+    "v": "Introduced in House"
+   },
+   "timeline": [
+    {
+     "ch": "H",
+     "d": "2025-08-08",
+     "e": "Introduced in House",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-07-22",
+     "e": "Ordered to be Reported in the Nature of a Substitute (Amended) by Unanimous Consent.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-07-22",
+     "e": "Subcommittee on Federal Lands Discharged",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-09-10",
+     "e": "Reported (Amended) by the Committee on Natural Resources. H. Rept. 119-810.",
+     "fn": "cg",
+     "v": "119–810"
+    },
+    {
+     "ch": "H",
+     "d": "2026-09-14",
+     "e": "Motion to reconsider laid on the table Agreed to without objection.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-09-14",
+     "e": "On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H5562)",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-09-14",
+     "e": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-07",
+     "e": "Passed Senate with an amendment by Unanimous Consent.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-07",
+     "e": "Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous Consent.",
+     "fn": "cg"
+    }
+   ],
+   "title": "National Park System Long-Term Lease Investment Act",
+   "type": "hr",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/4931"
   },
   {
    "area": "Immigration",
@@ -31411,7 +31521,7 @@
      "who": "Angus King"
     }
    ],
-   "fetched": "2026-12-07T23:16:44+00:00",
+   "fetched": "2026-12-08T13:19:00+00:00",
    "fns": {
     "a": {
      "src": "Washington Times",
@@ -37178,7 +37288,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-07T23:16:44+00:00",
+   "fetched": "2026-12-08T13:19:00+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -39567,7 +39677,7 @@
     ],
     "t": 3
    },
-   "fetched": "2026-12-07T23:16:44+00:00",
+   "fetched": "2026-12-08T13:19:00+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -41654,7 +41764,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-11-17T06:30:16+00:00",
+   "fetched": "2026-12-08T13:19:00+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -41862,7 +41972,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-11-17T06:30:16+00:00",
+   "fetched": "2026-12-08T13:19:00+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -42194,7 +42304,7 @@
     ],
     "t": 2
    },
-   "fetched": "2026-11-17T06:30:16+00:00",
+   "fetched": "2026-12-08T13:19:00+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -42280,7 +42390,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-11-17T06:30:16+00:00",
+   "fetched": "2026-12-08T13:19:00+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -42811,7 +42921,7 @@
     ],
     "t": 2
    },
-   "fetched": "2026-11-17T06:30:16+00:00",
+   "fetched": "2026-12-08T13:19:00+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -42938,7 +43048,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-11-17T06:30:16+00:00",
+   "fetched": "2026-12-08T13:19:00+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -43196,7 +43306,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-11-17T06:30:16+00:00",
+   "fetched": "2026-12-08T13:19:00+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -43287,7 +43397,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-11-17T06:30:16+00:00",
+   "fetched": "2026-12-08T13:19:00+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -43373,7 +43483,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-11-17T06:30:16+00:00",
+   "fetched": "2026-12-08T13:19:00+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -43503,7 +43613,7 @@
     ],
     "t": 2
    },
-   "fetched": "2026-11-17T06:30:16+00:00",
+   "fetched": "2026-12-08T13:19:00+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -43725,7 +43835,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-11-17T06:30:16+00:00",
+   "fetched": "2026-12-08T13:19:00+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -43869,7 +43979,7 @@
     ],
     "t": 9
    },
-   "fetched": "2026-11-17T06:30:16+00:00",
+   "fetched": "2026-12-08T13:19:00+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -44012,7 +44122,7 @@
     ],
     "t": 7
    },
-   "fetched": "2026-11-17T06:30:16+00:00",
+   "fetched": "2026-12-08T13:19:00+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -44687,7 +44797,7 @@
     ],
     "t": 21
    },
-   "fetched": "2026-11-17T06:30:16+00:00",
+   "fetched": "2026-12-08T13:19:00+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -44824,7 +44934,7 @@
     ],
     "t": 5
    },
-   "fetched": "2026-11-17T06:30:16+00:00",
+   "fetched": "2026-12-08T13:19:00+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -44968,7 +45078,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-11-17T06:30:16+00:00",
+   "fetched": "2026-12-08T13:19:00+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -49003,7 +49113,7 @@
      "who": "Dan Sullivan"
     }
    ],
-   "fetched": "2026-12-07T23:16:44+00:00",
+   "fetched": "2026-12-08T13:19:00+00:00",
    "fns": {
     "a": {
      "src": "Senate Democrats floor wrap-up",
@@ -49099,7 +49209,7 @@
      "who": "Rand Paul"
     }
    ],
-   "fetched": "2026-12-07T23:16:44+00:00",
+   "fetched": "2026-12-08T13:19:00+00:00",
    "fns": {
     "a": {
      "src": "Senate Democrats floor wrap-up",
@@ -50513,7 +50623,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-04T19:09:55+00:00",
+   "fetched": "2026-12-08T13:19:00+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -50524,9 +50634,8 @@
    "id": "119-s4631",
    "introduced": "2026-05-21",
    "latest": {
-    "actionDate": "2026-12-02",
-    "actionTime": "16:18:29",
-    "text": "Motion to reconsider laid on the table Agreed to without objection."
+    "actionDate": "2026-12-07",
+    "text": "Message on House action received in Senate and at desk: House amendment to Senate bill."
    },
    "num": "S. 4631",
    "number": 4631,
@@ -50734,7 +50843,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-11-18T13:26:18+00:00",
+   "fetched": "2026-12-08T13:19:00+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -52931,7 +53040,7 @@
     ],
     "t": 13
    },
-   "fetched": "2026-12-03T18:16:28+00:00",
+   "fetched": "2026-12-08T13:19:00+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -52942,9 +53051,8 @@
    "id": "119-s921",
    "introduced": "2025-03-10",
    "latest": {
-    "actionDate": "2026-11-30",
-    "actionTime": "15:17:25",
-    "text": "Motion to reconsider laid on the table Agreed to without objection."
+    "actionDate": "2026-12-07",
+    "text": "Message on House action received in Senate and at desk: House amendment to Senate bill."
    },
    "num": "S. 921",
    "number": 921,
@@ -58324,7 +58432,7 @@
   },
   "senate": []
  },
- "generatedAt": "2026-12-07T23:16:44+00:00",
+ "generatedAt": "2026-12-08T13:19:00+00:00",
  "meta": {
   "calendar": {
    "after": "2027 schedule not posted",

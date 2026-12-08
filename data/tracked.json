@@ -514,9 +514,10 @@
   "119-hr6392",
   "119-hr3495",
   "119-sjres204",
-  "119-sjres213"
+  "119-sjres213",
+  "119-hr4931"
  ],
- "lastDiscovery": "2026-12-07T23:16:44+00:00",
+ "lastDiscovery": "2026-12-08T13:19:00+00:00",
  "senateBackoff": {
   "failures": 0,
   "nextTry": null
@@ -526,7 +527,7 @@
   "since": "2025-01-03",
   "queued": "2026-11-17T06:18:57+00:00",
   "reason": "re-download for cosponsor names",
-  "finished": "2026-12-06T09:28:07+00:00"
+  "finished": "2026-12-08T13:19:00+00:00"
  },
  "rule": "recorded-vote-v3",
  "schema": 3,
@@ -1046,6 +1047,9 @@
   "119-s546",
   "119-s5848",
   "119-s900",
+  "119-s3175",
+  "119-s3885",
+  "119-s572",
   "119-sjres209",
   "119-sjres210"
  ],
@@ -2293,5 +2297,8 @@
    "u": "https://clerk.house.gov/Votes/2026339"
   }
  },
- "rcSeen": {}
+ "rcSeen": {
+  "119-sjres210": "2026-12-03",
+  "119-sjres209": "2026-12-02"
+ }
 }
