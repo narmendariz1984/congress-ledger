@@ -1555,7 +1555,7 @@
     ],
     "t": 7
    },
-   "fetched": "2026-12-04T19:09:55+00:00",
+   "fetched": "2026-12-09T12:51:17+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -1566,8 +1566,8 @@
    "id": "119-hjres210",
    "introduced": "2026-08-06",
    "latest": {
-    "actionDate": "2026-12-03",
-    "text": "Passed Senate without amendment by Yea-Nay Vote. 51 - 46. Record Vote Number: 288. (consideration: CR S5939)"
+    "actionDate": "2026-12-08",
+    "text": "Message on Senate action sent to the House."
    },
    "num": "H.J.Res. 210",
    "number": 210,
@@ -1665,7 +1665,7 @@
     ],
     "t": 5
    },
-   "fetched": "2026-12-08T13:19:00+00:00",
+   "fetched": "2026-12-09T12:51:17+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -1676,8 +1676,8 @@
    "id": "119-hjres213",
    "introduced": "2026-08-10",
    "latest": {
-    "actionDate": "2026-12-03",
-    "text": "Passed Senate without amendment by Yea-Nay Vote. 50 - 39. Record Vote Number: 291. (consideration: CR S5949)"
+    "actionDate": "2026-12-08",
+    "text": "Message on Senate action sent to the House."
    },
    "num": "H.J.Res. 213",
    "number": 213,
@@ -3522,7 +3522,7 @@
      "who": "Susan Collins"
     }
    ],
-   "fetched": "2026-12-08T20:51:20+00:00",
+   "fetched": "2026-12-09T12:51:17+00:00",
    "fns": {
     "a": {
      "src": "House Budget Committee",
@@ -3744,6 +3744,228 @@
    "title": "Combating the Lies of Authoritarians in School Systems Act",
    "type": "hr",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/1005"
+  },
+  {
+   "area": "Accountability & oversight",
+   "auto": true,
+   "congress": 119,
+   "cosponsors": {
+    "d": 18,
+    "i": 0,
+    "r": 6,
+    "st": [
+     "NY"
+    ],
+    "t": 24
+   },
+   "fetched": "2026-12-09T12:51:17+00:00",
+   "fns": {
+    "cg": {
+     "src": "Congress.gov",
+     "t": "Bill text, actions and cosponsors.",
+     "u": "https://www.congress.gov/bill/119th-congress/house-bill/1008"
+    }
+   },
+   "id": "119-hr1008",
+   "introduced": "2025-02-05",
+   "latest": {
+    "actionDate": "2026-12-08",
+    "text": "Passed Senate without amendment by Unanimous Consent."
+   },
+   "num": "H.R. 1008",
+   "number": 1008,
+   "passed": {
+    "H": {
+     "d": "2025-12-09",
+     "how": "voice"
+    },
+    "S": {
+     "d": "2026-12-08",
+     "how": "uc"
+    }
+   },
+   "reached": 4,
+   "sponsor": {
+    "n": "Michael Lawler",
+    "p": "R",
+    "s": "NY-17"
+   },
+   "status": "passed1",
+   "sum": {
+    "d": "2025-02-05",
+    "t": "This bill designates the facility of the U.S. Postal Service located at 298 Route 292 in Holmes, New York, as the Sheriff Adrian \"Butch\" Anderson Post Office Building.",
+    "v": "Introduced in House"
+   },
+   "timeline": [
+    {
+     "ch": "H",
+     "d": "2025-02-05",
+     "e": "Introduced in House",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2025-05-21",
+     "e": "Ordered to be Reported by Voice Vote.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2025-12-09",
+     "e": "Motion to reconsider laid on the table Agreed to without objection.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2025-12-09",
+     "e": "On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H5094)",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2025-12-09",
+     "e": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H5094)",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-08-06",
+     "e": "Committee on Homeland Security and Governmental Affairs. Ordered to be reported without amendment favorably.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-09-14",
+     "e": "Committee on Homeland Security and Governmental Affairs. Reported by Senator Paul without amendment. Without written report.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-08",
+     "e": "Passed Senate without amendment by Unanimous Consent.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-08",
+     "e": "Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.",
+     "fn": "cg"
+    }
+   ],
+   "title": "To designate the facility of the United States Postal Service located at 298 Route 292 in Holmes, New York, as the \"Sheriff Adrian 'Butch' Anderson Post Office Building\".",
+   "type": "hr",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/1008"
+  },
+  {
+   "area": "Accountability & oversight",
+   "auto": true,
+   "congress": 119,
+   "cosponsors": {
+    "d": 18,
+    "i": 0,
+    "r": 6,
+    "st": [
+     "NY"
+    ],
+    "t": 24
+   },
+   "fetched": "2026-12-09T12:51:17+00:00",
+   "fns": {
+    "cg": {
+     "src": "Congress.gov",
+     "t": "Bill text, actions and cosponsors.",
+     "u": "https://www.congress.gov/bill/119th-congress/house-bill/1009"
+    }
+   },
+   "id": "119-hr1009",
+   "introduced": "2025-02-05",
+   "latest": {
+    "actionDate": "2026-12-08",
+    "text": "Passed Senate without amendment by Unanimous Consent."
+   },
+   "num": "H.R. 1009",
+   "number": 1009,
+   "passed": {
+    "H": {
+     "d": "2025-12-09",
+     "how": "voice"
+    },
+    "S": {
+     "d": "2026-12-08",
+     "how": "uc"
+    }
+   },
+   "reached": 4,
+   "sponsor": {
+    "n": "Michael Lawler",
+    "p": "R",
+    "s": "NY-17"
+   },
+   "status": "passed1",
+   "sum": {
+    "d": "2025-02-05",
+    "t": "This bill designates the facility of the U.S. Postal Service located at 86 Main Street in Haverstraw, New York, as the Paul Piperato Post Office Building.",
+    "v": "Introduced in House"
+   },
+   "timeline": [
+    {
+     "ch": "H",
+     "d": "2025-02-05",
+     "e": "Introduced in House",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2025-05-21",
+     "e": "Ordered to be Reported by Voice Vote.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2025-12-09",
+     "e": "Motion to reconsider laid on the table Agreed to without objection.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2025-12-09",
+     "e": "On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H5095)",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2025-12-09",
+     "e": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H5095)",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-08-06",
+     "e": "Committee on Homeland Security and Governmental Affairs. Ordered to be reported without amendment favorably.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-09-14",
+     "e": "Committee on Homeland Security and Governmental Affairs. Reported by Senator Paul without amendment. Without written report.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-08",
+     "e": "Passed Senate without amendment by Unanimous Consent.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-08",
+     "e": "Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.",
+     "fn": "cg"
+    }
+   ],
+   "title": "To designate the facility of the United States Postal Service located at 86 Main Street in Haverstraw, New York, as the \"Paul Piperato Post Office Building\".",
+   "type": "hr",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/1009"
   },
   {
    "area": "Agriculture and Food",
@@ -6821,6 +7043,118 @@
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/1366"
   },
   {
+   "area": "Accountability & oversight",
+   "auto": true,
+   "congress": 119,
+   "cosponsors": {
+    "d": 1,
+    "i": 0,
+    "r": 7,
+    "st": [
+     "TN"
+    ],
+    "t": 8
+   },
+   "fetched": "2026-12-09T12:51:17+00:00",
+   "fns": {
+    "cg": {
+     "src": "Congress.gov",
+     "t": "Bill text, actions and cosponsors.",
+     "u": "https://www.congress.gov/bill/119th-congress/house-bill/1372"
+    }
+   },
+   "id": "119-hr1372",
+   "introduced": "2025-02-14",
+   "latest": {
+    "actionDate": "2026-12-08",
+    "text": "Passed Senate without amendment by Unanimous Consent."
+   },
+   "num": "H.R. 1372",
+   "number": 1372,
+   "passed": {
+    "H": {
+     "d": "2025-12-09",
+     "how": "voice"
+    },
+    "S": {
+     "d": "2026-12-08",
+     "how": "uc"
+    }
+   },
+   "reached": 4,
+   "sponsor": {
+    "n": "Tim Burchett",
+    "p": "R",
+    "s": "TN-2"
+   },
+   "status": "passed1",
+   "sum": {
+    "d": "2025-02-14",
+    "t": "This bill designates the facility of the United States Postal Service located at 300 Macedonia Lane in Knoxville, Tennessee, as the \"Reverend Harold Middlebrook Post Office Building\".",
+    "v": "Introduced in House"
+   },
+   "timeline": [
+    {
+     "ch": "H",
+     "d": "2025-02-14",
+     "e": "Introduced in House",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2025-04-30",
+     "e": "Ordered to be Reported by the Yeas and Nays: 23 - 15.",
+     "fn": "cg",
+     "v": "23–15"
+    },
+    {
+     "ch": "H",
+     "d": "2025-12-09",
+     "e": "Motion to reconsider laid on the table Agreed to without objection.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2025-12-09",
+     "e": "On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H5099)",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2025-12-09",
+     "e": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H5099)",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-08-06",
+     "e": "Committee on Homeland Security and Governmental Affairs. Ordered to be reported without amendment favorably.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-09-14",
+     "e": "Committee on Homeland Security and Governmental Affairs. Reported by Senator Paul without amendment. Without written report.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-08",
+     "e": "Passed Senate without amendment by Unanimous Consent.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-08",
+     "e": "Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.",
+     "fn": "cg"
+    }
+   ],
+   "title": "To designate the facility of the United States Postal Service located at 300 Macedonia Lane in Knoxville, Tennessee, as the \"Reverend Harold Middlebrook Post Office Building\".",
+   "type": "hr",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/1372"
+  },
+  {
    "area": "Science, Technology, Communications",
    "auto": true,
    "congress": 119,
@@ -7018,6 +7352,118 @@
    "title": "TICKET Act",
    "type": "hr",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/1402"
+  },
+  {
+   "area": "Accountability & oversight",
+   "auto": true,
+   "congress": 119,
+   "cosponsors": {
+    "d": 8,
+    "i": 0,
+    "r": 3,
+    "st": [
+     "NJ"
+    ],
+    "t": 11
+   },
+   "fetched": "2026-12-09T12:51:17+00:00",
+   "fns": {
+    "cg": {
+     "src": "Congress.gov",
+     "t": "Bill text, actions and cosponsors.",
+     "u": "https://www.congress.gov/bill/119th-congress/house-bill/1431"
+    }
+   },
+   "id": "119-hr1431",
+   "introduced": "2025-02-18",
+   "latest": {
+    "actionDate": "2026-12-08",
+    "text": "Passed Senate without amendment by Unanimous Consent."
+   },
+   "num": "H.R. 1431",
+   "number": 1431,
+   "passed": {
+    "H": {
+     "d": "2026-04-14",
+     "how": "voice"
+    },
+    "S": {
+     "d": "2026-12-08",
+     "how": "uc"
+    }
+   },
+   "reached": 4,
+   "sponsor": {
+    "n": "Frank Pallone",
+    "p": "D",
+    "s": "NJ-6"
+   },
+   "status": "passed1",
+   "sum": {
+    "d": "2025-02-18",
+    "t": "This bill designates the facility of the United States Postal Service located at 2407 State Route 71, Suite 1, in Spring Lake, New Jersey, as the \"James J. Howard Post Office\".",
+    "v": "Introduced in House"
+   },
+   "timeline": [
+    {
+     "ch": "H",
+     "d": "2025-02-18",
+     "e": "Introduced in House",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2025-12-02",
+     "e": "Ordered to be Reported by the Yeas and Nays: 38 - 2.",
+     "fn": "cg",
+     "v": "38–2"
+    },
+    {
+     "ch": "H",
+     "d": "2026-04-14",
+     "e": "Motion to reconsider laid on the table Agreed to without objection.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-04-14",
+     "e": "On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H2847)",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-04-14",
+     "e": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H2847)",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-08-06",
+     "e": "Committee on Homeland Security and Governmental Affairs. Ordered to be reported without amendment favorably.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-09-14",
+     "e": "Committee on Homeland Security and Governmental Affairs. Reported by Senator Paul without amendment. Without written report.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-08",
+     "e": "Passed Senate without amendment by Unanimous Consent.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-08",
+     "e": "Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.",
+     "fn": "cg"
+    }
+   ],
+   "title": "To designate the facility of the United States Postal Service located at 2407 State Route 71, Suite 1, in Spring Lake, New Jersey, as the \"James J. Howard Post Office\".",
+   "type": "hr",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/1431"
   },
   {
    "area": "Accountability & oversight",
@@ -7895,7 +8341,7 @@
     ],
     "t": 28
    },
-   "fetched": "2026-12-08T20:51:20+00:00",
+   "fetched": "2026-12-09T12:51:17+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -9381,6 +9827,119 @@
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/1703"
   },
   {
+   "area": "Accountability & oversight",
+   "auto": true,
+   "congress": 119,
+   "cosponsors": {
+    "d": 19,
+    "i": 0,
+    "r": 7,
+    "st": [
+     "NY",
+     "VA"
+    ],
+    "t": 26
+   },
+   "fetched": "2026-12-09T12:51:17+00:00",
+   "fns": {
+    "cg": {
+     "src": "Congress.gov",
+     "t": "Bill text, actions and cosponsors.",
+     "u": "https://www.congress.gov/bill/119th-congress/house-bill/1706"
+    }
+   },
+   "id": "119-hr1706",
+   "introduced": "2025-02-27",
+   "latest": {
+    "actionDate": "2026-12-08",
+    "text": "Passed Senate without amendment by Unanimous Consent."
+   },
+   "num": "H.R. 1706",
+   "number": 1706,
+   "passed": {
+    "H": {
+     "d": "2026-04-14",
+     "how": "voice"
+    },
+    "S": {
+     "d": "2026-12-08",
+     "how": "uc"
+    }
+   },
+   "reached": 4,
+   "sponsor": {
+    "n": "Timothy M. Kennedy",
+    "p": "D",
+    "s": "NY-26"
+   },
+   "status": "passed1",
+   "sum": {
+    "d": "2025-02-27",
+    "t": "This bill designates the facility of the United States Postal Service located at 1200 William Street, Room 200, in Buffalo, New York, as the \"William J. Donovan Post Office Building\".",
+    "v": "Introduced in House"
+   },
+   "timeline": [
+    {
+     "ch": "H",
+     "d": "2025-02-27",
+     "e": "Introduced in House",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2025-12-02",
+     "e": "Ordered to be Reported by the Yeas and Nays: 38 - 2.",
+     "fn": "cg",
+     "v": "38–2"
+    },
+    {
+     "ch": "H",
+     "d": "2026-04-14",
+     "e": "Motion to reconsider laid on the table Agreed to without objection.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-04-14",
+     "e": "On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H2848)",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-04-14",
+     "e": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H2848)",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-08-06",
+     "e": "Committee on Homeland Security and Governmental Affairs. Ordered to be reported without amendment favorably.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-09-14",
+     "e": "Committee on Homeland Security and Governmental Affairs. Reported by Senator Paul without amendment. Without written report.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-08",
+     "e": "Passed Senate without amendment by Unanimous Consent.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-08",
+     "e": "Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.",
+     "fn": "cg"
+    }
+   ],
+   "title": "To designate the facility of the United States Postal Service located at 1200 William Street, Room 200, in Buffalo, New York, as the \"William J. Donovan Post Office Building\".",
+   "type": "hr",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/1706"
+  },
+  {
    "area": "Science, Technology, Communications",
    "auto": true,
    "congress": 119,
@@ -10313,6 +10872,116 @@
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/1823"
   },
   {
+   "area": "Accountability & oversight",
+   "auto": true,
+   "congress": 119,
+   "cosponsors": {
+    "d": 0,
+    "i": 0,
+    "r": 0,
+    "st": [],
+    "t": 0
+   },
+   "fetched": "2026-12-09T12:51:17+00:00",
+   "fns": {
+    "cg": {
+     "src": "Congress.gov",
+     "t": "Bill text, actions and cosponsors.",
+     "u": "https://www.congress.gov/bill/119th-congress/house-bill/1830"
+    }
+   },
+   "id": "119-hr1830",
+   "introduced": "2025-03-04",
+   "latest": {
+    "actionDate": "2026-12-08",
+    "text": "Passed Senate without amendment by Unanimous Consent."
+   },
+   "num": "H.R. 1830",
+   "number": 1830,
+   "passed": {
+    "H": {
+     "d": "2025-12-09",
+     "how": "voice"
+    },
+    "S": {
+     "d": "2026-12-08",
+     "how": "uc"
+    }
+   },
+   "reached": 4,
+   "sponsor": {
+    "n": "Julie Fedorchak",
+    "p": "R",
+    "s": "ND"
+   },
+   "status": "passed1",
+   "sum": {
+    "d": "2025-03-04",
+    "t": "This bill designates the facility of the United States Postal Service located at 840 Front Street in Casselton, North Dakota, as the \"Commander Delbert Austin Olson Post Office\".",
+    "v": "Introduced in House"
+   },
+   "timeline": [
+    {
+     "ch": "H",
+     "d": "2025-03-04",
+     "e": "Introduced in House",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2025-04-30",
+     "e": "Ordered to be Reported by the Yeas and Nays: 23 - 15.",
+     "fn": "cg",
+     "v": "23–15"
+    },
+    {
+     "ch": "H",
+     "d": "2025-12-09",
+     "e": "Motion to reconsider laid on the table Agreed to without objection.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2025-12-09",
+     "e": "On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H5095-5096)",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2025-12-09",
+     "e": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H5095-5096)",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-08-06",
+     "e": "Committee on Homeland Security and Governmental Affairs. Ordered to be reported without amendment favorably.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-09-14",
+     "e": "Committee on Homeland Security and Governmental Affairs. Reported by Senator Paul without amendment. Without written report.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-08",
+     "e": "Passed Senate without amendment by Unanimous Consent.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-08",
+     "e": "Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.",
+     "fn": "cg"
+    }
+   ],
+   "title": "To designate the facility of the United States Postal Service located at 840 Front Street in Casselton, North Dakota, as the \"Commander Delbert Austin Olson Post Office\".",
+   "type": "hr",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/1830"
+  },
+  {
    "area": "Congress",
    "auto": true,
    "congress": 119,
@@ -10397,7 +11066,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-08T20:51:20+00:00",
+   "fetched": "2026-12-09T12:51:17+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -11752,7 +12421,7 @@
     ],
     "t": 302
    },
-   "fetched": "2026-11-28T20:57:44+00:00",
+   "fetched": "2026-12-09T12:51:17+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -11763,8 +12432,8 @@
    "id": "119-hr1993",
    "introduced": "2025-03-10",
    "latest": {
-    "actionDate": "2026-05-21",
-    "text": "Received in the Senate."
+    "actionDate": "2026-12-08",
+    "text": "Passed Senate without amendment by Unanimous Consent."
    },
    "num": "H.R. 1993",
    "number": 1993,
@@ -13211,6 +13880,118 @@
    "title": "To name the Department of Veterans Affairs community-based outpatient clinic in Toms River, New Jersey, the Leonard G. 'Bud' Lomell, VA Clinic, and for other purposes.",
    "type": "hr",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/2170"
+  },
+  {
+   "area": "Accountability & oversight",
+   "auto": true,
+   "congress": 119,
+   "cosponsors": {
+    "d": 42,
+    "i": 0,
+    "r": 9,
+    "st": [
+     "CA"
+    ],
+    "t": 51
+   },
+   "fetched": "2026-12-09T12:51:17+00:00",
+   "fns": {
+    "cg": {
+     "src": "Congress.gov",
+     "t": "Bill text, actions and cosponsors.",
+     "u": "https://www.congress.gov/bill/119th-congress/house-bill/2175"
+    }
+   },
+   "id": "119-hr2175",
+   "introduced": "2025-03-18",
+   "latest": {
+    "actionDate": "2026-12-08",
+    "text": "Passed Senate without amendment by Unanimous Consent."
+   },
+   "num": "H.R. 2175",
+   "number": 2175,
+   "passed": {
+    "H": {
+     "d": "2025-12-09",
+     "how": "voice"
+    },
+    "S": {
+     "d": "2026-12-08",
+     "how": "uc"
+    }
+   },
+   "reached": 4,
+   "sponsor": {
+    "n": "Salud O. Carbajal",
+    "p": "D",
+    "s": "CA-24"
+   },
+   "status": "passed1",
+   "sum": {
+    "d": "2025-03-18",
+    "t": "This bill designates the facility of the United States Postal Service located at 130 South Patterson Avenue in Santa Barbara, California, as the \"Brigadier General Frederick R. Lopez Post Office Building\".",
+    "v": "Introduced in House"
+   },
+   "timeline": [
+    {
+     "ch": "H",
+     "d": "2025-03-18",
+     "e": "Introduced in House",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2025-12-02",
+     "e": "Ordered to be Reported by the Yeas and Nays: 38 - 2.",
+     "fn": "cg",
+     "v": "38–2"
+    },
+    {
+     "ch": "H",
+     "d": "2025-12-09",
+     "e": "Motion to reconsider laid on the table Agreed to without objection.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2025-12-09",
+     "e": "On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H5098)",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2025-12-09",
+     "e": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H5098)",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-08-06",
+     "e": "Committee on Homeland Security and Governmental Affairs. Ordered to be reported without amendment favorably.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-09-14",
+     "e": "Committee on Homeland Security and Governmental Affairs. Reported by Senator Paul without amendment. Without written report.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-08",
+     "e": "Passed Senate without amendment by Unanimous Consent.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-08",
+     "e": "Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.",
+     "fn": "cg"
+    }
+   ],
+   "title": "To designate the facility of the United States Postal Service located at 130 South Patterson Avenue in Santa Barbara, California, as the \"Brigadier General Frederick R. Lopez Post Office Building\".",
+   "type": "hr",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/2175"
   },
   {
    "area": "Courts & justice",
@@ -15179,7 +15960,7 @@
     ],
     "t": 3
    },
-   "fetched": "2026-12-08T20:51:20+00:00",
+   "fetched": "2026-12-09T12:51:17+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -15621,6 +16402,118 @@
    "title": "Pit River Land Transfer Act of 2026",
    "type": "hr",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/2400"
+  },
+  {
+   "area": "Accountability & oversight",
+   "auto": true,
+   "congress": 119,
+   "cosponsors": {
+    "d": 13,
+    "i": 0,
+    "r": 3,
+    "st": [
+     "IL"
+    ],
+    "t": 16
+   },
+   "fetched": "2026-12-09T12:51:17+00:00",
+   "fns": {
+    "cg": {
+     "src": "Congress.gov",
+     "t": "Bill text, actions and cosponsors.",
+     "u": "https://www.congress.gov/bill/119th-congress/house-bill/2466"
+    }
+   },
+   "id": "119-hr2466",
+   "introduced": "2025-03-27",
+   "latest": {
+    "actionDate": "2026-12-08",
+    "text": "Passed Senate without amendment by Unanimous Consent."
+   },
+   "num": "H.R. 2466",
+   "number": 2466,
+   "passed": {
+    "H": {
+     "d": "2025-12-09",
+     "how": "voice"
+    },
+    "S": {
+     "d": "2026-12-08",
+     "how": "uc"
+    }
+   },
+   "reached": 4,
+   "sponsor": {
+    "n": "Eric Sorensen",
+    "p": "D",
+    "s": "IL-17"
+   },
+   "status": "passed1",
+   "sum": {
+    "d": "2025-03-27",
+    "t": "This bill designates the facility of the United States Postal Service located at 5225 Harrison Avenue in Rockford, Illinois, as the \"Jay P. Larson Post Office Building\".",
+    "v": "Introduced in House"
+   },
+   "timeline": [
+    {
+     "ch": "H",
+     "d": "2025-03-27",
+     "e": "Introduced in House",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2025-12-02",
+     "e": "Ordered to be Reported by the Yeas and Nays: 38 - 2.",
+     "fn": "cg",
+     "v": "38–2"
+    },
+    {
+     "ch": "H",
+     "d": "2025-12-09",
+     "e": "Motion to reconsider laid on the table Agreed to without objection.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2025-12-09",
+     "e": "On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H5097)",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2025-12-09",
+     "e": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H5097)",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-08-06",
+     "e": "Committee on Homeland Security and Governmental Affairs. Ordered to be reported without amendment favorably.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-09-14",
+     "e": "Committee on Homeland Security and Governmental Affairs. Reported by Senator Paul without amendment. Without written report.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-08",
+     "e": "Passed Senate without amendment by Unanimous Consent.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-08",
+     "e": "Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.",
+     "fn": "cg"
+    }
+   ],
+   "title": "To designate the facility of the United States Postal Service located at 5225 Harrison Avenue in Rockford, Illinois, as the \"Jay P. Larson Post Office Building\".",
+   "type": "hr",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/2466"
   },
   {
    "area": "Finance and Financial Sector",
@@ -17796,7 +18689,7 @@
     ],
     "t": 4
    },
-   "fetched": "2026-12-04T19:09:55+00:00",
+   "fetched": "2026-12-09T12:51:17+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -17807,8 +18700,8 @@
    "id": "119-hr2846",
    "introduced": "2025-04-10",
    "latest": {
-    "actionDate": "2026-12-03",
-    "text": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6002-6003)"
+    "actionDate": "2026-12-08",
+    "text": "Message on Senate action sent to the House."
    },
    "num": "H.R. 2846",
    "number": 2846,
@@ -19948,6 +20841,118 @@
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/3187"
   },
   {
+   "area": "Accountability & oversight",
+   "auto": true,
+   "congress": 119,
+   "cosponsors": {
+    "d": 18,
+    "i": 0,
+    "r": 6,
+    "st": [
+     "NY"
+    ],
+    "t": 24
+   },
+   "fetched": "2026-12-09T12:51:17+00:00",
+   "fns": {
+    "cg": {
+     "src": "Congress.gov",
+     "t": "Bill text, actions and cosponsors.",
+     "u": "https://www.congress.gov/bill/119th-congress/house-bill/323"
+    }
+   },
+   "id": "119-hr323",
+   "introduced": "2025-01-09",
+   "latest": {
+    "actionDate": "2026-12-08",
+    "text": "Passed Senate without amendment by Unanimous Consent."
+   },
+   "num": "H.R. 323",
+   "number": 323,
+   "passed": {
+    "H": {
+     "d": "2025-12-09",
+     "how": "voice"
+    },
+    "S": {
+     "d": "2026-12-08",
+     "how": "uc"
+    }
+   },
+   "reached": 4,
+   "sponsor": {
+    "n": "Claudia Tenney",
+    "p": "R",
+    "s": "NY-24"
+   },
+   "status": "passed1",
+   "sum": {
+    "d": "2025-01-09",
+    "t": "This bill designates the facility of the United States Postal Service located at 80 Prospect Street in Avon, New York, as the \"Officer Anthony Mazurkiewicz Memorial Post Office Building\".",
+    "v": "Introduced in House"
+   },
+   "timeline": [
+    {
+     "ch": "H",
+     "d": "2025-01-09",
+     "e": "Introduced in House",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2025-04-30",
+     "e": "Ordered to be Reported by the Yeas and Nays: 23 - 15.",
+     "fn": "cg",
+     "v": "23–15"
+    },
+    {
+     "ch": "H",
+     "d": "2025-12-09",
+     "e": "Motion to reconsider laid on the table Agreed to without objection.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2025-12-09",
+     "e": "On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H5093)",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2025-12-09",
+     "e": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H5093)",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-08-06",
+     "e": "Committee on Homeland Security and Governmental Affairs. Ordered to be reported without amendment favorably.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-09-14",
+     "e": "Committee on Homeland Security and Governmental Affairs. Reported by Senator Paul without amendment. Without written report.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-08",
+     "e": "Passed Senate without amendment by Unanimous Consent.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-08",
+     "e": "Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.",
+     "fn": "cg"
+    }
+   ],
+   "title": "To designate the facility of the United States Postal Service located at 80 Prospect Street in Avon, New York, as the \"Officer Anthony Mazurkiewicz Memorial Post Office Building\".",
+   "type": "hr",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/323"
+  },
+  {
    "area": "Finance and Financial Sector",
    "auto": true,
    "congress": 119,
@@ -20269,6 +21274,118 @@
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/33"
   },
   {
+   "area": "Accountability & oversight",
+   "auto": true,
+   "congress": 119,
+   "cosponsors": {
+    "d": 7,
+    "i": 0,
+    "r": 5,
+    "st": [
+     "CA",
+     "MI"
+    ],
+    "t": 12
+   },
+   "fetched": "2026-12-09T12:51:17+00:00",
+   "fns": {
+    "cg": {
+     "src": "Congress.gov",
+     "t": "Bill text, actions and cosponsors.",
+     "u": "https://www.congress.gov/bill/119th-congress/house-bill/3350"
+    }
+   },
+   "id": "119-hr3350",
+   "introduced": "2025-05-13",
+   "latest": {
+    "actionDate": "2026-12-08",
+    "text": "Passed Senate without amendment by Unanimous Consent."
+   },
+   "num": "H.R. 3350",
+   "number": 3350,
+   "passed": {
+    "H": {
+     "d": "2026-06-29",
+     "how": "voice"
+    },
+    "S": {
+     "d": "2026-12-08",
+     "how": "uc"
+    }
+   },
+   "reached": 4,
+   "sponsor": {
+    "n": "Young Kim",
+    "p": "R",
+    "s": "CA-40"
+   },
+   "status": "passed1",
+   "sum": {
+    "d": "2025-05-13",
+    "t": "This bill designates the facility of the United States Postal Service located at 340 East 1st Street in Tustin, California, as the \"Ursula Ellen Kennedy Post Office Building\".",
+    "v": "Introduced in House"
+   },
+   "timeline": [
+    {
+     "ch": "H",
+     "d": "2025-05-13",
+     "e": "Introduced in House",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-05-20",
+     "e": "Ordered to be Reported by Voice Vote.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-06-29",
+     "e": "Motion to reconsider laid on the table Agreed to without objection.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-06-29",
+     "e": "On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H4280)",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-06-29",
+     "e": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H4280)",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-08-06",
+     "e": "Committee on Homeland Security and Governmental Affairs. Ordered to be reported without amendment favorably.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-09-14",
+     "e": "Committee on Homeland Security and Governmental Affairs. Reported by Senator Paul without amendment. Without written report.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-08",
+     "e": "Passed Senate without amendment by Unanimous Consent.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-08",
+     "e": "Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.",
+     "fn": "cg"
+    }
+   ],
+   "title": "To designate the facility of the United States Postal Service located at 340 East 1st Street in Tustin, California, as the \"Ursula Ellen Kennedy Post Office Building\".",
+   "type": "hr",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/3350"
+  },
+  {
    "area": "Finance and Financial Sector",
    "auto": true,
    "congress": 119,
@@ -20578,6 +21695,118 @@
    "title": "Incentivizing New Ventures and Economic Strength Through Capital Formation Act of 2025",
    "type": "hr",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/3383"
+  },
+  {
+   "area": "Accountability & oversight",
+   "auto": true,
+   "congress": 119,
+   "cosponsors": {
+    "d": 2,
+    "i": 0,
+    "r": 5,
+    "st": [
+     "AZ"
+    ],
+    "t": 7
+   },
+   "fetched": "2026-12-09T12:51:17+00:00",
+   "fns": {
+    "cg": {
+     "src": "Congress.gov",
+     "t": "Bill text, actions and cosponsors.",
+     "u": "https://www.congress.gov/bill/119th-congress/house-bill/3393"
+    }
+   },
+   "id": "119-hr3393",
+   "introduced": "2025-05-14",
+   "latest": {
+    "actionDate": "2026-12-08",
+    "text": "Passed Senate without amendment by Unanimous Consent."
+   },
+   "num": "H.R. 3393",
+   "number": 3393,
+   "passed": {
+    "H": {
+     "d": "2026-04-14",
+     "how": "voice"
+    },
+    "S": {
+     "d": "2026-12-08",
+     "how": "uc"
+    }
+   },
+   "reached": 4,
+   "sponsor": {
+    "n": "Abraham J. Hamadeh",
+    "p": "R",
+    "s": "AZ-8"
+   },
+   "status": "passed1",
+   "sum": {
+    "d": "2025-05-14",
+    "t": "This bill designates the facility of the United States Postal Service located at 12208 North 19th Avenue in Phoenix, Arizona, as the \"Officer Zane T. Coolidge Post Office\".",
+    "v": "Introduced in House"
+   },
+   "timeline": [
+    {
+     "ch": "H",
+     "d": "2025-05-14",
+     "e": "Introduced in House",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2025-12-02",
+     "e": "Ordered to be Reported by the Yeas and Nays: 38 - 2.",
+     "fn": "cg",
+     "v": "38–2"
+    },
+    {
+     "ch": "H",
+     "d": "2026-04-14",
+     "e": "Motion to reconsider laid on the table Agreed to without objection.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-04-14",
+     "e": "On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H2849)",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-04-14",
+     "e": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H2849)",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-08-06",
+     "e": "Committee on Homeland Security and Governmental Affairs. Ordered to be reported without amendment favorably.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-09-14",
+     "e": "Committee on Homeland Security and Governmental Affairs. Reported by Senator Paul without amendment. Without written report.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-08",
+     "e": "Passed Senate without amendment by Unanimous Consent.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-08",
+     "e": "Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.",
+     "fn": "cg"
+    }
+   ],
+   "title": "To designate the facility of the United States Postal Service located at 12208 North 19th Avenue in Phoenix, Arizona, as the \"Officer Zane T. Coolidge Post Office\".",
+   "type": "hr",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/3393"
   },
   {
    "area": "Finance and Financial Sector",
@@ -21351,7 +22580,7 @@
     ],
     "t": 18
    },
-   "fetched": "2026-12-04T19:09:55+00:00",
+   "fetched": "2026-12-09T12:51:17+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -21362,8 +22591,8 @@
    "id": "119-hr3491",
    "introduced": "2025-05-19",
    "latest": {
-    "actionDate": "2026-12-03",
-    "text": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6004)"
+    "actionDate": "2026-12-08",
+    "text": "Message on Senate action sent to the House."
    },
    "num": "H.R. 3491",
    "number": 3491,
@@ -21617,7 +22846,7 @@
     ],
     "t": 31
    },
-   "fetched": "2026-12-06T01:14:47+00:00",
+   "fetched": "2026-12-09T12:51:17+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -25903,7 +27132,7 @@
      "who": "Clay Higgins"
     }
    ],
-   "fetched": "2026-12-08T20:51:20+00:00",
+   "fetched": "2026-12-09T12:51:17+00:00",
    "fns": {
     "a": {
      "src": "Wikipedia",
@@ -27352,6 +28581,122 @@
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/4626"
   },
   {
+   "area": "Accountability & oversight",
+   "auto": true,
+   "congress": 119,
+   "cosponsors": {
+    "d": 8,
+    "i": 0,
+    "r": 9,
+    "st": [
+     "AL",
+     "IN",
+     "NC",
+     "OH",
+     "WI"
+    ],
+    "t": 17
+   },
+   "fetched": "2026-12-09T12:51:17+00:00",
+   "fns": {
+    "cg": {
+     "src": "Congress.gov",
+     "t": "Bill text, actions and cosponsors.",
+     "u": "https://www.congress.gov/bill/119th-congress/house-bill/4635"
+    }
+   },
+   "id": "119-hr4635",
+   "introduced": "2025-07-23",
+   "latest": {
+    "actionDate": "2026-12-08",
+    "text": "Passed Senate without amendment by Unanimous Consent."
+   },
+   "num": "H.R. 4635",
+   "number": 4635,
+   "passed": {
+    "H": {
+     "d": "2026-04-14",
+     "how": "voice"
+    },
+    "S": {
+     "d": "2026-12-08",
+     "how": "uc"
+    }
+   },
+   "reached": 4,
+   "sponsor": {
+    "n": "Shontel M. Brown",
+    "p": "D",
+    "s": "OH-11"
+   },
+   "status": "passed1",
+   "sum": {
+    "d": "2025-07-23",
+    "t": "This bill designates the facility of the United States Postal Service located at 890 East 152nd Street in Cleveland, Ohio, as the \"Technical Sergeant Alma Gladys Minter Post Office Building\".",
+    "v": "Introduced in House"
+   },
+   "timeline": [
+    {
+     "ch": "H",
+     "d": "2025-07-23",
+     "e": "Introduced in House",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2025-12-02",
+     "e": "Ordered to be Reported by the Yeas and Nays: 38 - 2.",
+     "fn": "cg",
+     "v": "38–2"
+    },
+    {
+     "ch": "H",
+     "d": "2026-04-14",
+     "e": "Motion to reconsider laid on the table Agreed to without objection.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-04-14",
+     "e": "On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H2849-2850)",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-04-14",
+     "e": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H2849-2850)",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-08-06",
+     "e": "Committee on Homeland Security and Governmental Affairs. Ordered to be reported without amendment favorably.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-09-14",
+     "e": "Committee on Homeland Security and Governmental Affairs. Reported by Senator Paul without amendment. Without written report.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-08",
+     "e": "Passed Senate without amendment by Unanimous Consent.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-08",
+     "e": "Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.",
+     "fn": "cg"
+    }
+   ],
+   "title": "To designate the facility of the United States Postal Service located at 890 East 152nd Street in Cleveland, Ohio, as the \"Technical Sergeant Alma Gladys Minter Post Office Building\".",
+   "type": "hr",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/4635"
+  },
+  {
    "area": "Immigration",
    "auto": true,
    "congress": 119,
@@ -27579,6 +28924,119 @@
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/4646"
   },
   {
+   "area": "Accountability & oversight",
+   "auto": true,
+   "congress": 119,
+   "cosponsors": {
+    "d": 42,
+    "i": 0,
+    "r": 6,
+    "st": [
+     "CA",
+     "MI"
+    ],
+    "t": 48
+   },
+   "fetched": "2026-12-09T12:51:17+00:00",
+   "fns": {
+    "cg": {
+     "src": "Congress.gov",
+     "t": "Bill text, actions and cosponsors.",
+     "u": "https://www.congress.gov/bill/119th-congress/house-bill/4662"
+    }
+   },
+   "id": "119-hr4662",
+   "introduced": "2025-07-23",
+   "latest": {
+    "actionDate": "2026-12-08",
+    "text": "Passed Senate without amendment by Unanimous Consent."
+   },
+   "num": "H.R. 4662",
+   "number": 4662,
+   "passed": {
+    "H": {
+     "d": "2026-06-29",
+     "how": "voice"
+    },
+    "S": {
+     "d": "2026-12-08",
+     "how": "uc"
+    }
+   },
+   "reached": 4,
+   "sponsor": {
+    "n": "Laura Friedman",
+    "p": "D",
+    "s": "CA-30"
+   },
+   "status": "passed1",
+   "sum": {
+    "d": "2025-07-23",
+    "t": "This bill designates the facility of the United States Postal Service located at 6444 San Fernando Road in Glendale, California, as the \"Paul Ignatius Post Office\".",
+    "v": "Introduced in House"
+   },
+   "timeline": [
+    {
+     "ch": "H",
+     "d": "2025-07-23",
+     "e": "Introduced in House",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-05-20",
+     "e": "Ordered to be Reported by the Yeas and Nays: 41 - 0.",
+     "fn": "cg",
+     "v": "41–0"
+    },
+    {
+     "ch": "H",
+     "d": "2026-06-29",
+     "e": "Motion to reconsider laid on the table Agreed to without objection.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-06-29",
+     "e": "On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H4279)",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-06-29",
+     "e": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H4279)",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-08-06",
+     "e": "Committee on Homeland Security and Governmental Affairs. Ordered to be reported without amendment favorably.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-09-14",
+     "e": "Committee on Homeland Security and Governmental Affairs. Reported by Senator Paul without amendment. Without written report.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-08",
+     "e": "Passed Senate without amendment by Unanimous Consent.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-08",
+     "e": "Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.",
+     "fn": "cg"
+    }
+   ],
+   "title": "To designate the facility of the United States Postal Service located at 6444 San Fernando Road in Glendale, California, as the \"Paul Ignatius Post Office\".",
+   "type": "hr",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/4662"
+  },
+  {
    "area": "Climate & energy",
    "auto": true,
    "congress": 119,
@@ -27695,6 +29153,118 @@
    "title": "Reliable Federal Infrastructure Act",
    "type": "hr",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/4690"
+  },
+  {
+   "area": "Accountability & oversight",
+   "auto": true,
+   "congress": 119,
+   "cosponsors": {
+    "d": 0,
+    "i": 0,
+    "r": 3,
+    "st": [
+     "IA"
+    ],
+    "t": 3
+   },
+   "fetched": "2026-12-09T12:51:17+00:00",
+   "fns": {
+    "cg": {
+     "src": "Congress.gov",
+     "t": "Bill text, actions and cosponsors.",
+     "u": "https://www.congress.gov/bill/119th-congress/house-bill/4707"
+    }
+   },
+   "id": "119-hr4707",
+   "introduced": "2025-07-23",
+   "latest": {
+    "actionDate": "2026-12-08",
+    "text": "Passed Senate without amendment by Unanimous Consent."
+   },
+   "num": "H.R. 4707",
+   "number": 4707,
+   "passed": {
+    "H": {
+     "d": "2026-04-14",
+     "how": "voice"
+    },
+    "S": {
+     "d": "2026-12-08",
+     "how": "uc"
+    }
+   },
+   "reached": 4,
+   "sponsor": {
+    "n": "Mariannette Miller-Meeks",
+    "p": "R",
+    "s": "IA-1"
+   },
+   "status": "passed1",
+   "sum": {
+    "d": "2025-07-23",
+    "t": "This bill designates the facility of the United States Postal Service located at 1019 Avenue H in Fort Madison, Iowa, as the \"Martin L. Graber Post Office\".",
+    "v": "Introduced in House"
+   },
+   "timeline": [
+    {
+     "ch": "H",
+     "d": "2025-07-22",
+     "e": "Introduced in House",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2025-12-02",
+     "e": "Ordered to be Reported by the Yeas and Nays: 38 - 2.",
+     "fn": "cg",
+     "v": "38–2"
+    },
+    {
+     "ch": "H",
+     "d": "2026-04-14",
+     "e": "Motion to reconsider laid on the table Agreed to without objection.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-04-14",
+     "e": "On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H2850)",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-04-14",
+     "e": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H2850)",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-08-06",
+     "e": "Committee on Homeland Security and Governmental Affairs. Ordered to be reported without amendment favorably.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-09-14",
+     "e": "Committee on Homeland Security and Governmental Affairs. Reported by Senator Paul without amendment. Without written report.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-08",
+     "e": "Passed Senate without amendment by Unanimous Consent.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-08",
+     "e": "Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.",
+     "fn": "cg"
+    }
+   ],
+   "title": "To designate the facility of the United States Postal Service located at 1019 Avenue H in Fort Madison, Iowa, as the \"Martin L. Graber Post Office\".",
+   "type": "hr",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/4707"
   },
   {
    "area": "Public Lands and Natural Resources",
@@ -28474,7 +30044,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-08T20:51:20+00:00",
+   "fetched": "2026-12-09T12:51:17+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -28897,6 +30467,118 @@
    "title": "Miccosukee Reserved Area Amendments Act",
    "type": "hr",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/504"
+  },
+  {
+   "area": "Accountability & oversight",
+   "auto": true,
+   "congress": 119,
+   "cosponsors": {
+    "d": 5,
+    "i": 0,
+    "r": 5,
+    "st": [
+     "VA"
+    ],
+    "t": 10
+   },
+   "fetched": "2026-12-09T12:51:17+00:00",
+   "fns": {
+    "cg": {
+     "src": "Congress.gov",
+     "t": "Bill text, actions and cosponsors.",
+     "u": "https://www.congress.gov/bill/119th-congress/house-bill/5058"
+    }
+   },
+   "id": "119-hr5058",
+   "introduced": "2025-08-26",
+   "latest": {
+    "actionDate": "2026-12-08",
+    "text": "Passed Senate without amendment by Unanimous Consent."
+   },
+   "num": "H.R. 5058",
+   "number": 5058,
+   "passed": {
+    "H": {
+     "d": "2026-04-14",
+     "how": "voice"
+    },
+    "S": {
+     "d": "2026-12-08",
+     "how": "uc"
+    }
+   },
+   "reached": 4,
+   "sponsor": {
+    "n": "Suhas Subramanyam",
+    "p": "D",
+    "s": "VA-10"
+   },
+   "status": "passed1",
+   "sum": {
+    "d": "2025-08-26",
+    "t": "This bill designates the facility of the United States Postal Service located at 46164 Westlake Drive in Sterling, Virginia, as the \"Firefighter Trevor Brown Post Office Building\".",
+    "v": "Introduced in House"
+   },
+   "timeline": [
+    {
+     "ch": "H",
+     "d": "2025-08-26",
+     "e": "Introduced in House",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2025-12-02",
+     "e": "Ordered to be Reported by the Yeas and Nays: 38 - 2.",
+     "fn": "cg",
+     "v": "38–2"
+    },
+    {
+     "ch": "H",
+     "d": "2026-04-14",
+     "e": "Motion to reconsider laid on the table Agreed to without objection.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-04-14",
+     "e": "On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H2851)",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-04-14",
+     "e": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H2851)",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-08-06",
+     "e": "Committee on Homeland Security and Governmental Affairs. Ordered to be reported without amendment favorably.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-09-14",
+     "e": "Committee on Homeland Security and Governmental Affairs. Reported by Senator Paul without amendment. Without written report.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-08",
+     "e": "Passed Senate without amendment by Unanimous Consent.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-08",
+     "e": "Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.",
+     "fn": "cg"
+    }
+   ],
+   "title": "To designate the facility of the United States Postal Service located at 46164 Westlake Drive in Sterling, Virginia, as the \"Firefighter Trevor Brown Post Office Building\".",
+   "type": "hr",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/5058"
   },
   {
    "area": "Public Lands and Natural Resources",
@@ -30276,7 +31958,7 @@
     ],
     "t": 158
    },
-   "fetched": "2026-12-04T19:09:55+00:00",
+   "fetched": "2026-12-09T12:51:17+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -31521,7 +33203,7 @@
      "who": "Angus King"
     }
    ],
-   "fetched": "2026-12-08T20:51:20+00:00",
+   "fetched": "2026-12-09T12:51:17+00:00",
    "fns": {
     "a": {
      "src": "Washington Times",
@@ -31737,6 +33419,135 @@
    "title": "Faster Labor Contracts Act",
    "type": "hr",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/5408"
+  },
+  {
+   "area": "Immigration",
+   "auto": true,
+   "congress": 119,
+   "cosponsors": {
+    "d": 1,
+    "i": 0,
+    "r": 26,
+    "st": [
+     "AK",
+     "FL",
+     "ID",
+     "MI",
+     "MN",
+     "MO",
+     "MT",
+     "ND",
+     "NH",
+     "NJ",
+     "NY",
+     "PA",
+     "SC",
+     "TN",
+     "TX",
+     "WA",
+     "WI"
+    ],
+    "t": 27
+   },
+   "fetched": "2026-12-09T12:51:17+00:00",
+   "fns": {
+    "cg": {
+     "src": "Congress.gov",
+     "t": "Bill text, actions and cosponsors.",
+     "u": "https://www.congress.gov/bill/119th-congress/house-bill/5517"
+    }
+   },
+   "id": "119-hr5517",
+   "introduced": "2025-09-19",
+   "latest": {
+    "actionDate": "2026-12-08",
+    "text": "Passed Senate without amendment by Unanimous Consent."
+   },
+   "num": "H.R. 5517",
+   "number": 5517,
+   "passed": {
+    "H": {
+     "d": "2026-09-16",
+     "how": "voice"
+    },
+    "S": {
+     "d": "2026-12-08",
+     "how": "uc"
+    }
+   },
+   "reached": 4,
+   "sponsor": {
+    "n": "Nicholas A. Langworthy",
+    "p": "R",
+    "s": "NY-23"
+   },
+   "status": "passed1",
+   "sum": {
+    "d": "2025-09-19",
+    "t": "This bill requires the Department of Homeland Security (DHS) to regularly perform a threat analysis of the northern U.S. border.",
+    "v": "Introduced in House"
+   },
+   "timeline": [
+    {
+     "ch": "H",
+     "d": "2025-09-19",
+     "e": "Introduced in House",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-06-24",
+     "e": "Ordered to be Reported by the Yeas and Nays: 28 - 2.",
+     "fn": "cg",
+     "v": "28–2"
+    },
+    {
+     "ch": "H",
+     "d": "2026-06-24",
+     "e": "Subcommittee on Border Security and Enforcement Discharged",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-09-15",
+     "e": "Reported by the Committee on Homeland Security. H. Rept. 119-830.",
+     "fn": "cg",
+     "v": "119–830"
+    },
+    {
+     "ch": "H",
+     "d": "2026-09-16",
+     "e": "Motion to reconsider laid on the table Agreed to without objection.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-09-16",
+     "e": "On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H5898)",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-09-16",
+     "e": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-08",
+     "e": "Passed Senate without amendment by Unanimous Consent.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-08",
+     "e": "Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.",
+     "fn": "cg"
+    }
+   ],
+   "title": "Northern Border Security Enhancement and Review Act",
+   "type": "hr",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/5517"
   },
   {
    "area": "Public Lands and Natural Resources",
@@ -32302,6 +34113,230 @@
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/5764"
   },
   {
+   "area": "Accountability & oversight",
+   "auto": true,
+   "congress": 119,
+   "cosponsors": {
+    "d": 13,
+    "i": 0,
+    "r": 3,
+    "st": [
+     "IL"
+    ],
+    "t": 16
+   },
+   "fetched": "2026-12-09T12:51:17+00:00",
+   "fns": {
+    "cg": {
+     "src": "Congress.gov",
+     "t": "Bill text, actions and cosponsors.",
+     "u": "https://www.congress.gov/bill/119th-congress/house-bill/5773"
+    }
+   },
+   "id": "119-hr5773",
+   "introduced": "2025-10-17",
+   "latest": {
+    "actionDate": "2026-12-08",
+    "text": "Passed Senate without amendment by Unanimous Consent."
+   },
+   "num": "H.R. 5773",
+   "number": 5773,
+   "passed": {
+    "H": {
+     "d": "2026-04-14",
+     "how": "voice"
+    },
+    "S": {
+     "d": "2026-12-08",
+     "how": "uc"
+    }
+   },
+   "reached": 4,
+   "sponsor": {
+    "n": "Raja Krishnamoorthi",
+    "p": "D",
+    "s": "IL-8"
+   },
+   "status": "passed1",
+   "sum": {
+    "d": "2025-10-17",
+    "t": "This bill designates the facility of the United States Postal Service at 1300 East Northwest Highway in Palatine, Illinois, as the \"Bernie Bluestein Post Office Building\".",
+    "v": "Introduced in House"
+   },
+   "timeline": [
+    {
+     "ch": "H",
+     "d": "2025-10-17",
+     "e": "Introduced in House",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2025-12-02",
+     "e": "Ordered to be Reported by the Yeas and Nays: 38 - 2.",
+     "fn": "cg",
+     "v": "38–2"
+    },
+    {
+     "ch": "H",
+     "d": "2026-04-14",
+     "e": "Motion to reconsider laid on the table Agreed to without objection.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-04-14",
+     "e": "On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H2851)",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-04-14",
+     "e": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H2851)",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-08-06",
+     "e": "Committee on Homeland Security and Governmental Affairs. Ordered to be reported without amendment favorably.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-09-14",
+     "e": "Committee on Homeland Security and Governmental Affairs. Reported by Senator Paul without amendment. Without written report.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-08",
+     "e": "Passed Senate without amendment by Unanimous Consent.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-08",
+     "e": "Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.",
+     "fn": "cg"
+    }
+   ],
+   "title": "To designate the facility of the United States Postal Service at 1300 East Northwest Highway in Palatine, Illinois, as the \"Bernie Bluestein Post Office Building\".",
+   "type": "hr",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/5773"
+  },
+  {
+   "area": "Accountability & oversight",
+   "auto": true,
+   "congress": 119,
+   "cosponsors": {
+    "d": 2,
+    "i": 0,
+    "r": 5,
+    "st": [
+     "WI"
+    ],
+    "t": 7
+   },
+   "fetched": "2026-12-09T12:51:17+00:00",
+   "fns": {
+    "cg": {
+     "src": "Congress.gov",
+     "t": "Bill text, actions and cosponsors.",
+     "u": "https://www.congress.gov/bill/119th-congress/house-bill/5831"
+    }
+   },
+   "id": "119-hr5831",
+   "introduced": "2025-10-24",
+   "latest": {
+    "actionDate": "2026-12-08",
+    "text": "Passed Senate without amendment by Unanimous Consent."
+   },
+   "num": "H.R. 5831",
+   "number": 5831,
+   "passed": {
+    "H": {
+     "d": "2026-04-14",
+     "how": "voice"
+    },
+    "S": {
+     "d": "2026-12-08",
+     "how": "uc"
+    }
+   },
+   "reached": 4,
+   "sponsor": {
+    "n": "Tony Wied",
+    "p": "R",
+    "s": "WI-8"
+   },
+   "status": "passed1",
+   "sum": {
+    "d": "2025-10-24",
+    "t": "This bill designates the facility of the United States Postal Service located at 306 South Main Street in Waupaca, Wisconsin, as the \"Master Sergeant Melvin O. Handrich Post Office Building\".",
+    "v": "Introduced in House"
+   },
+   "timeline": [
+    {
+     "ch": "H",
+     "d": "2025-10-24",
+     "e": "Introduced in House",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2025-12-02",
+     "e": "Ordered to be Reported by the Yeas and Nays: 38 - 2.",
+     "fn": "cg",
+     "v": "38–2"
+    },
+    {
+     "ch": "H",
+     "d": "2026-04-14",
+     "e": "Motion to reconsider laid on the table Agreed to without objection.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-04-14",
+     "e": "On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H2855)",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-04-14",
+     "e": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H2855)",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-08-06",
+     "e": "Committee on Homeland Security and Governmental Affairs. Ordered to be reported without amendment favorably.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-09-14",
+     "e": "Committee on Homeland Security and Governmental Affairs. Reported by Senator Paul without amendment. Without written report.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-08",
+     "e": "Passed Senate without amendment by Unanimous Consent.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-08",
+     "e": "Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.",
+     "fn": "cg"
+    }
+   ],
+   "title": "To designate the facility of the United States Postal Service located at 306 South Main Street in Waupaca, Wisconsin, as the \"Master Sergeant Melvin O. Handrich Post Office Building\".",
+   "type": "hr",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/5831"
+  },
+  {
    "area": "Armed Forces and National Security",
    "auto": true,
    "congress": 119,
@@ -32486,6 +34521,117 @@
    "title": "To repeal certain provisions relating to notification to Senate offices regarding legal process on disclosure of Senate data, and for other purposes.",
    "type": "hr",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/6019"
+  },
+  {
+   "area": "Accountability & oversight",
+   "auto": true,
+   "congress": 119,
+   "cosponsors": {
+    "d": 13,
+    "i": 0,
+    "r": 3,
+    "st": [
+     "IL"
+    ],
+    "t": 16
+   },
+   "fetched": "2026-12-09T12:51:17+00:00",
+   "fns": {
+    "cg": {
+     "src": "Congress.gov",
+     "t": "Bill text, actions and cosponsors.",
+     "u": "https://www.congress.gov/bill/119th-congress/house-bill/6020"
+    }
+   },
+   "id": "119-hr6020",
+   "introduced": "2025-11-12",
+   "latest": {
+    "actionDate": "2026-12-08",
+    "text": "Passed Senate without amendment by Unanimous Consent."
+   },
+   "num": "H.R. 6020",
+   "number": 6020,
+   "passed": {
+    "H": {
+     "d": "2026-04-14",
+     "how": "voice"
+    },
+    "S": {
+     "d": "2026-12-08",
+     "how": "uc"
+    }
+   },
+   "reached": 4,
+   "sponsor": {
+    "n": "Lauren Underwood",
+    "p": "D",
+    "s": "IL-14"
+   },
+   "status": "passed1",
+   "sum": {
+    "d": "2025-11-12",
+    "t": "This bill designates the facility of the United States Postal Service located at 14855 South Van Dyke Road in Plainfield, Illinois, as the \"Staff Sergeant Jose Dueñez Jr. Post Office Building\".",
+    "v": "Introduced in House"
+   },
+   "timeline": [
+    {
+     "ch": "H",
+     "d": "2025-11-12",
+     "e": "Introduced in House",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-02-04",
+     "e": "Ordered to be Reported by Voice Vote.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-04-14",
+     "e": "Motion to reconsider laid on the table Agreed to without objection.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-04-14",
+     "e": "On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H2852)",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-04-14",
+     "e": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H2852)",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-08-06",
+     "e": "Committee on Homeland Security and Governmental Affairs. Ordered to be reported without amendment favorably.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-09-14",
+     "e": "Committee on Homeland Security and Governmental Affairs. Reported by Senator Paul without amendment. Without written report.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-08",
+     "e": "Passed Senate without amendment by Unanimous Consent.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-08",
+     "e": "Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.",
+     "fn": "cg"
+    }
+   ],
+   "title": "To designate the facility of the United States Postal Service located at 14855 South Van Dyke Road in Plainfield, Illinois, as the \"Staff Sergeant Jose Dueñez Jr. Post Office Building\".",
+   "type": "hr",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/6020"
   },
   {
    "area": "Armed Forces and National Security",
@@ -32736,6 +34882,117 @@
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/618"
   },
   {
+   "area": "Accountability & oversight",
+   "auto": true,
+   "congress": 119,
+   "cosponsors": {
+    "d": 3,
+    "i": 0,
+    "r": 5,
+    "st": [
+     "AZ"
+    ],
+    "t": 8
+   },
+   "fetched": "2026-12-09T12:51:17+00:00",
+   "fns": {
+    "cg": {
+     "src": "Congress.gov",
+     "t": "Bill text, actions and cosponsors.",
+     "u": "https://www.congress.gov/bill/119th-congress/house-bill/6247"
+    }
+   },
+   "id": "119-hr6247",
+   "introduced": "2025-11-21",
+   "latest": {
+    "actionDate": "2026-12-08",
+    "text": "Passed Senate without amendment by Unanimous Consent."
+   },
+   "num": "H.R. 6247",
+   "number": 6247,
+   "passed": {
+    "H": {
+     "d": "2026-04-14",
+     "how": "voice"
+    },
+    "S": {
+     "d": "2026-12-08",
+     "how": "uc"
+    }
+   },
+   "reached": 4,
+   "sponsor": {
+    "n": "Juan Ciscomani",
+    "p": "R",
+    "s": "AZ-6"
+   },
+   "status": "passed1",
+   "sum": {
+    "d": "2025-11-21",
+    "t": "This bill designates the facility of the United States Postal Service located at 13355 North Lon Adams Road in Marana, Arizona, as the \"Mayor Ed Honea Memorial Post Office\".",
+    "v": "Introduced in House"
+   },
+   "timeline": [
+    {
+     "ch": "H",
+     "d": "2025-11-21",
+     "e": "Introduced in House",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-03-18",
+     "e": "Ordered to be Reported by Voice Vote.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-04-14",
+     "e": "Motion to reconsider laid on the table Agreed to without objection.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-04-14",
+     "e": "On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H2855)",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-04-14",
+     "e": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H2855)",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-08-06",
+     "e": "Committee on Homeland Security and Governmental Affairs. Ordered to be reported without amendment favorably.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-09-14",
+     "e": "Committee on Homeland Security and Governmental Affairs. Reported by Senator Paul without amendment. Without written report.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-08",
+     "e": "Passed Senate without amendment by Unanimous Consent.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-08",
+     "e": "Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.",
+     "fn": "cg"
+    }
+   ],
+   "title": "To designate the facility of the United States Postal Service located at 13355 North Lon Adams Road in Marana, Arizona, as the \"Mayor Ed Honea Memorial Post Office\".",
+   "type": "hr",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/6247"
+  },
+  {
    "area": "Courts & justice",
    "auto": true,
    "congress": 119,
@@ -32850,6 +35107,230 @@
    "auto": true,
    "congress": 119,
    "cosponsors": {
+    "d": 6,
+    "i": 0,
+    "r": 1,
+    "st": [
+     "MD"
+    ],
+    "t": 7
+   },
+   "fetched": "2026-12-09T12:51:17+00:00",
+   "fns": {
+    "cg": {
+     "src": "Congress.gov",
+     "t": "Bill text, actions and cosponsors.",
+     "u": "https://www.congress.gov/bill/119th-congress/house-bill/6310"
+    }
+   },
+   "id": "119-hr6310",
+   "introduced": "2025-11-25",
+   "latest": {
+    "actionDate": "2026-12-08",
+    "text": "Passed Senate without amendment by Unanimous Consent."
+   },
+   "num": "H.R. 6310",
+   "number": 6310,
+   "passed": {
+    "H": {
+     "d": "2026-04-14",
+     "how": "voice"
+    },
+    "S": {
+     "d": "2026-12-08",
+     "how": "uc"
+    }
+   },
+   "reached": 4,
+   "sponsor": {
+    "n": "Jamie Raskin",
+    "p": "D",
+    "s": "MD-8"
+   },
+   "status": "passed1",
+   "sum": {
+    "d": "2025-11-25",
+    "t": "This bill designates the facility of the United States Postal Service located at 3570 Olney Laytonsville Road in Olney, Maryland, as the \"Edward L. Ramsey Olney Post Office Building\".",
+    "v": "Introduced in House"
+   },
+   "timeline": [
+    {
+     "ch": "H",
+     "d": "2025-11-25",
+     "e": "Introduced in House",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2025-12-02",
+     "e": "Ordered to be Reported by the Yeas and Nays: 38 - 2.",
+     "fn": "cg",
+     "v": "38–2"
+    },
+    {
+     "ch": "H",
+     "d": "2026-04-14",
+     "e": "Motion to reconsider laid on the table Agreed to without objection.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-04-14",
+     "e": "On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H2846)",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-04-14",
+     "e": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H2846)",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-08-06",
+     "e": "Committee on Homeland Security and Governmental Affairs. Ordered to be reported without amendment favorably.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-09-14",
+     "e": "Committee on Homeland Security and Governmental Affairs. Reported by Senator Paul without amendment. Without written report.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-08",
+     "e": "Passed Senate without amendment by Unanimous Consent.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-08",
+     "e": "Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.",
+     "fn": "cg"
+    }
+   ],
+   "title": "To designate the facility of the United States Postal Service located at 3570 Olney Laytonsville Road in Olney, Maryland, as the \"Edward L. Ramsey Olney Post Office Building\".",
+   "type": "hr",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/6310"
+  },
+  {
+   "area": "Accountability & oversight",
+   "auto": true,
+   "congress": 119,
+   "cosponsors": {
+    "d": 6,
+    "i": 0,
+    "r": 4,
+    "st": [
+     "VA"
+    ],
+    "t": 10
+   },
+   "fetched": "2026-12-09T12:51:17+00:00",
+   "fns": {
+    "cg": {
+     "src": "Congress.gov",
+     "t": "Bill text, actions and cosponsors.",
+     "u": "https://www.congress.gov/bill/119th-congress/house-bill/6317"
+    }
+   },
+   "id": "119-hr6317",
+   "introduced": "2025-11-25",
+   "latest": {
+    "actionDate": "2026-12-08",
+    "text": "Passed Senate without amendment by Unanimous Consent."
+   },
+   "num": "H.R. 6317",
+   "number": 6317,
+   "passed": {
+    "H": {
+     "d": "2026-04-14",
+     "how": "voice"
+    },
+    "S": {
+     "d": "2026-12-08",
+     "how": "uc"
+    }
+   },
+   "reached": 4,
+   "sponsor": {
+    "n": "Robert J. Wittman",
+    "p": "R",
+    "s": "VA-1"
+   },
+   "status": "passed1",
+   "sum": {
+    "d": "2025-11-25",
+    "t": "This bill designates the facility of the United States Postal Service located at 12109 New Kent Highway in New Kent, Virginia, as the \"Patricia Paige Post Office\".",
+    "v": "Introduced in House"
+   },
+   "timeline": [
+    {
+     "ch": "H",
+     "d": "2025-11-25",
+     "e": "Introduced in House",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2025-12-02",
+     "e": "Ordered to be Reported by the Yeas and Nays: 38 - 2.",
+     "fn": "cg",
+     "v": "38–2"
+    },
+    {
+     "ch": "H",
+     "d": "2026-04-14",
+     "e": "Motion to reconsider laid on the table Agreed to without objection.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-04-14",
+     "e": "On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H2853)",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-04-14",
+     "e": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H2853)",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-08-06",
+     "e": "Committee on Homeland Security and Governmental Affairs. Ordered to be reported without amendment favorably.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-09-14",
+     "e": "Committee on Homeland Security and Governmental Affairs. Reported by Senator Paul without amendment. Without written report.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-08",
+     "e": "Passed Senate without amendment by Unanimous Consent.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-08",
+     "e": "Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.",
+     "fn": "cg"
+    }
+   ],
+   "title": "To designate the facility of the United States Postal Service located at 12109 New Kent Highway in New Kent, Virginia, as the \"Patricia Paige Post Office\".",
+   "type": "hr",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/6317"
+  },
+  {
+   "area": "Accountability & oversight",
+   "auto": true,
+   "congress": 119,
+   "cosponsors": {
     "d": 1,
     "i": 0,
     "r": 0,
@@ -32932,6 +35413,120 @@
    "title": "Information Quality Assurance Act of 2025",
    "type": "hr",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/6329"
+  },
+  {
+   "area": "Accountability & oversight",
+   "auto": true,
+   "congress": 119,
+   "cosponsors": {
+    "d": 5,
+    "i": 0,
+    "r": 6,
+    "st": [
+     "KY",
+     "OH",
+     "VA"
+    ],
+    "t": 11
+   },
+   "fetched": "2026-12-09T12:51:17+00:00",
+   "fns": {
+    "cg": {
+     "src": "Congress.gov",
+     "t": "Bill text, actions and cosponsors.",
+     "u": "https://www.congress.gov/bill/119th-congress/house-bill/6332"
+    }
+   },
+   "id": "119-hr6332",
+   "introduced": "2025-12-01",
+   "latest": {
+    "actionDate": "2026-12-08",
+    "text": "Passed Senate without amendment by Unanimous Consent."
+   },
+   "num": "H.R. 6332",
+   "number": 6332,
+   "passed": {
+    "H": {
+     "d": "2026-07-13",
+     "how": "voice"
+    },
+    "S": {
+     "d": "2026-12-08",
+     "how": "uc"
+    }
+   },
+   "reached": 4,
+   "sponsor": {
+    "n": "James R. Walkinshaw",
+    "p": "D",
+    "s": "VA-11"
+   },
+   "status": "passed1",
+   "sum": {
+    "d": "2025-12-01",
+    "t": "This bill designates the facility of the United States Postal Service located at 10660 Page Avenue in Fairfax, Virginia, as the \"Congressman Gerald E. Connolly Post Office Building\".",
+    "v": "Introduced in House"
+   },
+   "timeline": [
+    {
+     "ch": "H",
+     "d": "2025-12-01",
+     "e": "Introduced in House",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2025-12-02",
+     "e": "Ordered to be Reported by the Yeas and Nays: 38 - 2.",
+     "fn": "cg",
+     "v": "38–2"
+    },
+    {
+     "ch": "H",
+     "d": "2026-07-13",
+     "e": "Motion to reconsider laid on the table Agreed to without objection.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-07-13",
+     "e": "On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H4386)",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-07-13",
+     "e": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H4386)",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-08-06",
+     "e": "Committee on Homeland Security and Governmental Affairs. Ordered to be reported without amendment favorably.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-09-14",
+     "e": "Committee on Homeland Security and Governmental Affairs. Reported by Senator Paul without amendment. Without written report.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-08",
+     "e": "Passed Senate without amendment by Unanimous Consent.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-08",
+     "e": "Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.",
+     "fn": "cg"
+    }
+   ],
+   "title": "To designate the facility of the United States Postal Service located at 10660 Page Avenue in Fairfax, Virginia, as the \"Congressman Gerald E. Connolly Post Office Building\".",
+   "type": "hr",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/6332"
   },
   {
    "area": "Education",
@@ -33308,7 +35903,7 @@
     ],
     "t": 9
    },
-   "fetched": "2026-12-04T19:09:55+00:00",
+   "fetched": "2026-12-09T12:51:17+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -33319,8 +35914,8 @@
    "id": "119-hr6392",
    "introduced": "2025-12-03",
    "latest": {
-    "actionDate": "2026-12-03",
-    "text": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S5944)"
+    "actionDate": "2026-12-08",
+    "text": "Message on Senate action sent to the House."
    },
    "num": "H.R. 6392",
    "number": 6392,
@@ -34914,6 +37509,117 @@
    "title": "Main Street Capital Access Act",
    "type": "hr",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/6955"
+  },
+  {
+   "area": "Accountability & oversight",
+   "auto": true,
+   "congress": 119,
+   "cosponsors": {
+    "d": 1,
+    "i": 0,
+    "r": 2,
+    "st": [
+     "MS"
+    ],
+    "t": 3
+   },
+   "fetched": "2026-12-09T12:51:17+00:00",
+   "fns": {
+    "cg": {
+     "src": "Congress.gov",
+     "t": "Bill text, actions and cosponsors.",
+     "u": "https://www.congress.gov/bill/119th-congress/house-bill/6995"
+    }
+   },
+   "id": "119-hr6995",
+   "introduced": "2026-01-09",
+   "latest": {
+    "actionDate": "2026-12-08",
+    "text": "Passed Senate without amendment by Unanimous Consent."
+   },
+   "num": "H.R. 6995",
+   "number": 6995,
+   "passed": {
+    "H": {
+     "d": "2026-04-14",
+     "how": "voice"
+    },
+    "S": {
+     "d": "2026-12-08",
+     "how": "uc"
+    }
+   },
+   "reached": 4,
+   "sponsor": {
+    "n": "Mike Ezell",
+    "p": "R",
+    "s": "MS-4"
+   },
+   "status": "passed1",
+   "sum": {
+    "d": "2026-01-09",
+    "t": "This bill designates the facility of the United States Postal Service located at 825 Highway 198 in Beaumont, Mississippi, as the \"Jeremy Malone Post Office\".",
+    "v": "Introduced in House"
+   },
+   "timeline": [
+    {
+     "ch": "H",
+     "d": "2026-01-09",
+     "e": "Introduced in House",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-02-04",
+     "e": "Ordered to be Reported by Voice Vote.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-04-14",
+     "e": "Motion to reconsider laid on the table Agreed to without objection.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-04-14",
+     "e": "On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H2854)",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-04-14",
+     "e": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H2854)",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-08-06",
+     "e": "Committee on Homeland Security and Governmental Affairs. Ordered to be reported without amendment favorably.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-09-14",
+     "e": "Committee on Homeland Security and Governmental Affairs. Reported by Senator Paul without amendment. Without written report.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-08",
+     "e": "Passed Senate without amendment by Unanimous Consent.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-08",
+     "e": "Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.",
+     "fn": "cg"
+    }
+   ],
+   "title": "To designate the facility of the United States Postal Service located at 825 Highway 198 in Beaumont, Mississippi, as the \"Jeremy Malone Post Office\".",
+   "type": "hr",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/6995"
   },
   {
    "area": "Budget & appropriations",
@@ -37438,6 +40144,117 @@
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/776"
   },
   {
+   "area": "Accountability & oversight",
+   "auto": true,
+   "congress": 119,
+   "cosponsors": {
+    "d": 5,
+    "i": 0,
+    "r": 9,
+    "st": [
+     "OH"
+    ],
+    "t": 14
+   },
+   "fetched": "2026-12-09T12:51:17+00:00",
+   "fns": {
+    "cg": {
+     "src": "Congress.gov",
+     "t": "Bill text, actions and cosponsors.",
+     "u": "https://www.congress.gov/bill/119th-congress/house-bill/7809"
+    }
+   },
+   "id": "119-hr7809",
+   "introduced": "2026-03-04",
+   "latest": {
+    "actionDate": "2026-12-08",
+    "text": "Passed Senate without amendment by Unanimous Consent."
+   },
+   "num": "H.R. 7809",
+   "number": 7809,
+   "passed": {
+    "H": {
+     "d": "2026-07-13",
+     "how": "voice"
+    },
+    "S": {
+     "d": "2026-12-08",
+     "how": "uc"
+    }
+   },
+   "reached": 4,
+   "sponsor": {
+    "n": "David J. Taylor",
+    "p": "R",
+    "s": "OH-2"
+   },
+   "status": "passed1",
+   "sum": {
+    "d": "2026-03-04",
+    "t": "This bill designates the facility of the United States Postal Service located at 201 East Grant Avenue in Georgetown, Ohio, as the \"Ulysses S. Grant Post Office Building\".",
+    "v": "Introduced in House"
+   },
+   "timeline": [
+    {
+     "ch": "H",
+     "d": "2026-03-04",
+     "e": "Introduced in House",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-04-29",
+     "e": "Ordered to be Reported by Voice Vote.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-07-13",
+     "e": "Motion to reconsider laid on the table Agreed to without objection.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-07-13",
+     "e": "On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H4387)",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-07-13",
+     "e": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H4387)",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-08-06",
+     "e": "Committee on Homeland Security and Governmental Affairs. Ordered to be reported without amendment favorably.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-09-14",
+     "e": "Committee on Homeland Security and Governmental Affairs. Reported by Senator Paul without amendment. Without written report.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-08",
+     "e": "Passed Senate without amendment by Unanimous Consent.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-08",
+     "e": "Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.",
+     "fn": "cg"
+    }
+   ],
+   "title": "To designate the facility of the United States Postal Service located at 201 East Grant Avenue in Georgetown, Ohio, as the \"Ulysses S. Grant Post Office Building\".",
+   "type": "hr",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/7809"
+  },
+  {
    "area": "Climate & energy",
    "auto": true,
    "congress": 119,
@@ -38449,7 +41266,7 @@
     ],
     "t": 3
    },
-   "fetched": "2026-11-20T18:49:10+00:00",
+   "fetched": "2026-12-09T12:51:17+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -44243,6 +47060,125 @@
    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1020"
   },
   {
+   "area": "Public Lands and Natural Resources",
+   "auto": true,
+   "congress": 119,
+   "cosponsors": {
+    "d": 1,
+    "i": 0,
+    "r": 0,
+    "st": [
+     "NJ"
+    ],
+    "t": 1
+   },
+   "fetched": "2026-12-09T12:51:17+00:00",
+   "fns": {
+    "cg": {
+     "src": "Congress.gov",
+     "t": "Bill text, actions and cosponsors.",
+     "u": "https://www.congress.gov/bill/119th-congress/senate-bill/1051"
+    }
+   },
+   "id": "119-s1051",
+   "introduced": "2025-03-13",
+   "latest": {
+    "actionDate": "2026-12-08",
+    "actionTime": "17:14:11",
+    "text": "Motion to reconsider laid on the table Agreed to without objection."
+   },
+   "num": "S. 1051",
+   "number": 1051,
+   "passed": {
+    "H": {
+     "d": "2026-12-08",
+     "how": "voice"
+    },
+    "S": {
+     "d": "2025-05-22",
+     "how": "uc"
+    }
+   },
+   "reached": 4,
+   "sponsor": {
+    "n": "James Lankford",
+    "p": "R",
+    "s": "OK"
+   },
+   "status": "passed1",
+   "sum": {
+    "d": "2025-05-22",
+    "t": "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as passed by the Senate.",
+    "v": "Passed Senate"
+   },
+   "timeline": [
+    {
+     "ch": "S",
+     "d": "2025-03-13",
+     "e": "Introduced in Senate",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2025-05-22",
+     "e": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S3137-3138; text: CR S3137-3138)",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2025-05-22",
+     "e": "Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2025-05-22",
+     "e": "Senate Committee on Energy and Natural Resources discharged by Unanimous Consent.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-11-18",
+     "e": "Ordered to be Reported in the Nature of a Substitute by Unanimous Consent.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-11-18",
+     "e": "Subcommittee on Federal Lands Discharged",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-12-08",
+     "e": "Motion to reconsider laid on the table Agreed to without objection.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-12-08",
+     "e": "On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-12-08",
+     "e": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-12-08",
+     "e": "Reported (Amended) by the Committee on Natural Resources. H. Rept. 119-923.",
+     "fn": "cg",
+     "v": "119–923"
+    }
+   ],
+   "title": "Historic Greenwood District—Black Wall Street National Monument Establishment Act",
+   "type": "s",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1051"
+  },
+  {
    "area": "Armed Forces and National Security",
    "auto": true,
    "congress": 119,
@@ -44255,7 +47191,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-08T20:51:20+00:00",
+   "fetched": "2026-12-09T12:51:17+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -44405,7 +47341,7 @@
     ],
     "t": 7
    },
-   "fetched": "2026-12-02T16:13:13+00:00",
+   "fetched": "2026-12-09T12:51:17+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -45348,7 +48284,7 @@
     ],
     "t": 4
    },
-   "fetched": "2026-12-08T20:51:20+00:00",
+   "fetched": "2026-12-09T12:51:17+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -47653,6 +50589,100 @@
    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/260"
   },
   {
+   "area": "Armed Forces and National Security",
+   "auto": true,
+   "congress": 119,
+   "cosponsors": {
+    "d": 1,
+    "i": 0,
+    "r": 0,
+    "st": [
+     "CT"
+    ],
+    "t": 1
+   },
+   "fetched": "2026-12-09T12:51:17+00:00",
+   "fns": {
+    "cg": {
+     "src": "Congress.gov",
+     "t": "Bill text, actions and cosponsors.",
+     "u": "https://www.congress.gov/bill/119th-congress/senate-bill/2682"
+    }
+   },
+   "id": "119-s2682",
+   "introduced": "2025-08-02",
+   "latest": {
+    "actionDate": "2026-12-08",
+    "actionTime": "16:38:15",
+    "text": "Motion to reconsider laid on the table Agreed to without objection."
+   },
+   "num": "S. 2682",
+   "number": 2682,
+   "passed": {
+    "H": {
+     "d": "2026-12-08",
+     "how": "voice"
+    },
+    "S": {
+     "d": "2025-08-02",
+     "how": "uc"
+    }
+   },
+   "reached": 4,
+   "sponsor": {
+    "n": "Richard Blumenthal",
+    "p": "D",
+    "s": "CT"
+   },
+   "status": "passed1",
+   "sum": {
+    "d": "2025-08-02",
+    "t": "This bill designates the medical center of the Department of Veterans Affairs in West Haven, Connecticut, as the Captain Paul W. “Bud” Bucha Department of Veterans Affairs Medical Center or the Captain Paul W. “Bud” Bucha VA Medical Center.",
+    "v": "Introduced in Senate"
+   },
+   "timeline": [
+    {
+     "ch": "S",
+     "d": "2025-08-02",
+     "e": "Introduced in the Senate, read twice, considered, read the third time, and passed without amendment by Unanimous Consent. (consideration: CR S5520-5521; text: C",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2025-08-02",
+     "e": "Passed/agreed to in Senate: Introduced in the Senate, read twice, considered, read the third time, and passed without amendment by Unanimous Consent.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2025-08-02",
+     "e": "Introduced in Senate",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-12-08",
+     "e": "Motion to reconsider laid on the table Agreed to without objection.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-12-08",
+     "e": "On motion to suspend the rules and pass the bill Agreed to by voice vote.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-12-08",
+     "e": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote.",
+     "fn": "cg"
+    }
+   ],
+   "title": "Captain Paul W. 'Bud' Bucha VA Medical Center Act of 2025",
+   "type": "s",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2682"
+  },
+  {
    "area": "Child care",
    "auto": true,
    "congress": 119,
@@ -48397,6 +51427,222 @@
    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2882"
   },
   {
+   "area": "Public Lands and Natural Resources",
+   "auto": true,
+   "congress": 119,
+   "cosponsors": {
+    "d": 4,
+    "i": 0,
+    "r": 1,
+    "st": [
+     "AZ",
+     "CA",
+     "IL",
+     "MO",
+     "NM"
+    ],
+    "t": 5
+   },
+   "fetched": "2026-12-09T12:51:17+00:00",
+   "fns": {
+    "cg": {
+     "src": "Congress.gov",
+     "t": "Bill text, actions and cosponsors.",
+     "u": "https://www.congress.gov/bill/119th-congress/senate-bill/2887"
+    }
+   },
+   "id": "119-s2887",
+   "introduced": "2025-09-18",
+   "latest": {
+    "actionDate": "2026-12-08",
+    "actionTime": "17:24:36",
+    "text": "Motion to reconsider laid on the table Agreed to without objection."
+   },
+   "num": "S. 2887",
+   "number": 2887,
+   "passed": {
+    "H": {
+     "d": "2026-12-08",
+     "how": "voice"
+    },
+    "S": {
+     "d": "2026-11-12",
+     "how": "uc"
+    }
+   },
+   "reached": 4,
+   "sponsor": {
+    "n": "Ted Cruz",
+    "p": "R",
+    "s": "TX"
+   },
+   "status": "passed1",
+   "sum": {
+    "d": "2026-11-12",
+    "t": "This bill designates a trail of approximately 2,400 miles extending from Chicago, Illinois, to Santa Monica, California, as the Route 66 National Historic Trail. The trail must be administered by the Department of the Interior in a manner that respects and maintains its idiosyncratic nature.",
+    "v": "Passed Senate"
+   },
+   "timeline": [
+    {
+     "ch": "S",
+     "d": "2025-09-18",
+     "e": "Introduced in Senate",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-07-29",
+     "e": "Committee on Energy and Natural Resources. Ordered to be reported without amendment favorably.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-09-17",
+     "e": "Committee on Energy and Natural Resources. Reported by Senator Lee without amendment. Without written report.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-11-12",
+     "e": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S5668; text: CR S5668-5669)",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-11-12",
+     "e": "Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-12-08",
+     "e": "Motion to reconsider laid on the table Agreed to without objection.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-12-08",
+     "e": "On motion to suspend the rules and pass the bill Agreed to by voice vote.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-12-08",
+     "e": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote.",
+     "fn": "cg"
+    }
+   ],
+   "title": "Route 66 National Historic Trail Designation Act",
+   "type": "s",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2887"
+  },
+  {
+   "area": "Courts & justice",
+   "auto": true,
+   "congress": 119,
+   "cosponsors": {
+    "d": 1,
+    "i": 0,
+    "r": 0,
+    "st": [
+     "CA"
+    ],
+    "t": 1
+   },
+   "fetched": "2026-12-09T12:51:17+00:00",
+   "fns": {
+    "cg": {
+     "src": "Congress.gov",
+     "t": "Bill text, actions and cosponsors.",
+     "u": "https://www.congress.gov/bill/119th-congress/senate-bill/2934"
+    }
+   },
+   "id": "119-s2934",
+   "introduced": "2025-09-29",
+   "latest": {
+    "actionDate": "2026-12-08",
+    "actionTime": "15:53:41",
+    "text": "Motion to reconsider laid on the table Agreed to without objection."
+   },
+   "num": "S. 2934",
+   "number": 2934,
+   "passed": {
+    "H": {
+     "d": "2026-12-08",
+     "how": "voice"
+    },
+    "S": {
+     "d": "2026-04-28",
+     "how": "uc"
+    }
+   },
+   "reached": 4,
+   "sponsor": {
+    "n": "John Cornyn",
+    "p": "R",
+    "s": "TX"
+   },
+   "status": "passed1",
+   "sum": {
+    "d": "2026-04-28",
+    "t": "This bill generally prohibits private parties from filing civil claims in federal or state court to enforce certain judgments or arbitration awards issued by foreign courts.",
+    "v": "Passed Senate"
+   },
+   "timeline": [
+    {
+     "ch": "S",
+     "d": "2025-09-29",
+     "e": "Introduced in Senate",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-03-26",
+     "e": "Committee on the Judiciary. Reported by Senator Grassley without amendment. Without written report.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-03-26",
+     "e": "Committee on the Judiciary. Ordered to be reported without amendment favorably.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-04-28",
+     "e": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S2073-2074; text: CR S2073-2074)",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-04-28",
+     "e": "Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-12-08",
+     "e": "Motion to reconsider laid on the table Agreed to without objection.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-12-08",
+     "e": "On motion to suspend the rules and pass the bill Agreed to by voice vote.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-12-08",
+     "e": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote.",
+     "fn": "cg"
+    }
+   ],
+   "title": "Protecting Americans from Russian Litigation Act of 2025",
+   "type": "s",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2934"
+  },
+  {
    "area": "Accountability & oversight",
    "auto": true,
    "congress": 119,
@@ -48801,7 +52047,7 @@
     ],
     "t": 10
    },
-   "fetched": "2026-12-02T16:13:13+00:00",
+   "fetched": "2026-12-09T12:51:17+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -49113,7 +52359,7 @@
      "who": "Dan Sullivan"
     }
    ],
-   "fetched": "2026-12-08T20:51:20+00:00",
+   "fetched": "2026-12-09T12:51:17+00:00",
    "fns": {
     "a": {
      "src": "Senate Democrats floor wrap-up",
@@ -49209,7 +52455,7 @@
      "who": "Rand Paul"
     }
    ],
-   "fetched": "2026-12-08T20:51:20+00:00",
+   "fetched": "2026-12-09T12:51:17+00:00",
    "fns": {
     "a": {
      "src": "Senate Democrats floor wrap-up",
@@ -49776,6 +53022,129 @@
    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3705"
   },
   {
+   "area": "Courts & justice",
+   "auto": true,
+   "congress": 119,
+   "cosponsors": {
+    "d": 10,
+    "i": 0,
+    "r": 4,
+    "st": [
+     "CA",
+     "CT",
+     "DE",
+     "HI",
+     "IL",
+     "ME",
+     "MN",
+     "NC",
+     "NH",
+     "NJ",
+     "OR",
+     "SC",
+     "TX",
+     "VT"
+    ],
+    "t": 14
+   },
+   "fetched": "2026-12-09T12:51:17+00:00",
+   "fns": {
+    "cg": {
+     "src": "Congress.gov",
+     "t": "Bill text, actions and cosponsors.",
+     "u": "https://www.congress.gov/bill/119th-congress/senate-bill/3897"
+    }
+   },
+   "id": "119-s3897",
+   "introduced": "2026-02-24",
+   "latest": {
+    "actionDate": "2026-12-08",
+    "actionTime": "18:59:20",
+    "text": "Motion to reconsider laid on the table Agreed to without objection."
+   },
+   "num": "S. 3897",
+   "number": 3897,
+   "passed": {
+    "H": {
+     "d": "2026-12-08",
+     "how": "roll",
+     "roll": 340,
+     "v": "392–8"
+    },
+    "S": {
+     "d": "2026-08-07",
+     "how": "uc"
+    }
+   },
+   "reached": 4,
+   "sponsor": {
+    "n": "Kirsten E. Gillibrand",
+    "p": "D",
+    "s": "NY"
+   },
+   "status": "passed1",
+   "sum": {
+    "d": "2026-08-07",
+    "t": "This bill establishes processing timelines and expands claims assistance, outreach, and reporting requirements pertaining to claims for benefits under the Public Safety Officers' Benefits (PSOB) program.",
+    "v": "Passed Senate"
+   },
+   "timeline": [
+    {
+     "ch": "S",
+     "d": "2026-02-24",
+     "e": "Introduced in Senate",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-05-14",
+     "e": "Committee on the Judiciary. Ordered to be reported with an amendment in the nature of a substitute favorably.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-05-19",
+     "e": "Committee on the Judiciary. Reported by Senator Grassley with an amendment in the nature of a substitute. Without written report.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-08-07",
+     "e": "Passed Senate with an amendment by Unanimous Consent. (text of amendment in the nature of a substitute: CR S4550)",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-08-07",
+     "e": "Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous Consent.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-12-08",
+     "e": "Motion to reconsider laid on the table Agreed to without objection.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-12-08",
+     "e": "On motion to suspend the rules and pass the bill Agreed to by the Yeas and Nays: (2/3 required): 392 - 8 (Roll no. 340).",
+     "fn": "cg",
+     "v": "392–8"
+    },
+    {
+     "ch": "H",
+     "d": "2026-12-08",
+     "e": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by the Yeas and Nays: (2/3 required): 392 - 8 (Roll no. 340).",
+     "fn": "cg",
+     "v": "392–8"
+    }
+   ],
+   "title": "Officer John Barnes and Chief Michael Ansbro Public Safety Officers' Benefit Program Expansion Act of 2026",
+   "type": "s",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3897"
+  },
+  {
    "area": "Commerce",
    "auto": true,
    "congress": 119,
@@ -50263,7 +53632,7 @@
     ],
     "t": 14
    },
-   "fetched": "2026-12-02T16:13:13+00:00",
+   "fetched": "2026-12-09T12:51:17+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -50359,6 +53728,257 @@
    "title": "Promoting Police Leadership Act",
    "type": "s",
    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4394"
+  },
+  {
+   "area": "Finance and Financial Sector",
+   "auto": true,
+   "congress": 119,
+   "cosponsors": {
+    "d": 20,
+    "i": 1,
+    "r": 21,
+    "st": [
+     "AL",
+     "AR",
+     "AZ",
+     "CA",
+     "CT",
+     "DE",
+     "GA",
+     "HI",
+     "ID",
+     "IN",
+     "KS",
+     "LA",
+     "MD",
+     "ME",
+     "MN",
+     "MT",
+     "NC",
+     "ND",
+     "NE",
+     "NH",
+     "NJ",
+     "NM",
+     "NV",
+     "NY",
+     "OH",
+     "SC",
+     "SD",
+     "TN",
+     "VA",
+     "WI",
+     "WV",
+     "WY"
+    ],
+    "t": 42
+   },
+   "fetched": "2026-12-09T12:51:17+00:00",
+   "fns": {
+    "cg": {
+     "src": "Congress.gov",
+     "t": "Bill text, actions and cosponsors.",
+     "u": "https://www.congress.gov/bill/119th-congress/senate-bill/4395"
+    }
+   },
+   "id": "119-s4395",
+   "introduced": "2026-04-27",
+   "latest": {
+    "actionDate": "2026-12-08",
+    "actionTime": "19:09:42",
+    "text": "Motion to reconsider laid on the table Agreed to without objection."
+   },
+   "num": "S. 4395",
+   "number": 4395,
+   "passed": {
+    "H": {
+     "d": "2026-12-08",
+     "how": "roll",
+     "roll": 341,
+     "v": "379–23"
+    },
+    "S": {
+     "d": "2026-09-28",
+     "how": "uc"
+    }
+   },
+   "reached": 4,
+   "sponsor": {
+    "n": "David McCormick",
+    "p": "R",
+    "s": "PA"
+   },
+   "status": "passed1",
+   "sum": {
+    "d": "2026-09-28",
+    "t": "This bill reauthorizes the Terrorism Risk Insurance Program through 2034. The program covers a portion of the losses incurred by private insurers for property and casualty insurance coverage for terrorism risk.",
+    "v": "Passed Senate"
+   },
+   "timeline": [
+    {
+     "ch": "S",
+     "d": "2026-04-27",
+     "e": "Introduced in Senate",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-09-17",
+     "e": "Committee on Banking, Housing, and Urban Affairs. Ordered to be reported without amendment favorably.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-09-22",
+     "e": "Committee on Banking, Housing, and Urban Affairs. Reported by Senator Scott SC, without amendment. Without written report.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-09-28",
+     "e": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S5122-5123; text: CR S5123)",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-09-28",
+     "e": "Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent. (consideration: CR S5122-5123; text: CR S5123)",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-12-08",
+     "e": "Motion to reconsider laid on the table Agreed to without objection.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-12-08",
+     "e": "On motion to suspend the rules and pass the bill Agreed to by the Yeas and Nays: (2/3 required): 379 - 23 (Roll no. 341).",
+     "fn": "cg",
+     "v": "379–23"
+    },
+    {
+     "ch": "H",
+     "d": "2026-12-08",
+     "e": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by the Yeas and Nays: (2/3 required): 379 - 23 (Roll no. 341).",
+     "fn": "cg",
+     "v": "379–23"
+    }
+   ],
+   "title": "Terrorism Risk Insurance Program Reauthorization Act of 2026",
+   "type": "s",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4395"
+  },
+  {
+   "area": "Health care",
+   "auto": true,
+   "congress": 119,
+   "cosponsors": {
+    "d": 7,
+    "i": 1,
+    "r": 8,
+    "st": [
+     "AK",
+     "CO",
+     "ID",
+     "KS",
+     "ME",
+     "MS",
+     "NE",
+     "NM",
+     "OK",
+     "OR",
+     "VT"
+    ],
+    "t": 16
+   },
+   "fetched": "2026-12-09T12:51:17+00:00",
+   "fns": {
+    "cg": {
+     "src": "Congress.gov",
+     "t": "Bill text, actions and cosponsors.",
+     "u": "https://www.congress.gov/bill/119th-congress/senate-bill/4460"
+    }
+   },
+   "id": "119-s4460",
+   "introduced": "2026-04-30",
+   "latest": {
+    "actionDate": "2026-12-08",
+    "actionTime": "17:33:03",
+    "text": "Motion to reconsider laid on the table Agreed to without objection."
+   },
+   "num": "S. 4460",
+   "number": 4460,
+   "passed": {
+    "H": {
+     "d": "2026-12-08",
+     "how": "voice"
+    },
+    "S": {
+     "d": "2026-05-20",
+     "how": "uc"
+    }
+   },
+   "reached": 4,
+   "sponsor": {
+    "n": "Chuck Grassley",
+    "p": "R",
+    "s": "IA"
+   },
+   "status": "passed1",
+   "sum": {
+    "d": "2026-04-30",
+    "t": "This bill extends the Rural Community Hospital Demonstration Program for an additional five years. The program tests the feasibility of cost-based reimbursement under Medicare for small rural hospitals that are too large to qualify for special payment as critical access hospitals.",
+    "v": "Introduced in Senate"
+   },
+   "timeline": [
+    {
+     "ch": "S",
+     "d": "2026-04-30",
+     "e": "Introduced in Senate",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-05-20",
+     "e": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S2428; text: CR S2428)",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-05-20",
+     "e": "Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-05-20",
+     "e": "Senate Committee on Finance discharged by Unanimous Consent.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-12-08",
+     "e": "Motion to reconsider laid on the table Agreed to without objection.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-12-08",
+     "e": "On motion to suspend the rules and pass the bill Agreed to by voice vote.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-12-08",
+     "e": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote.",
+     "fn": "cg"
+    }
+   ],
+   "title": "Rural Community Hospital Demonstration Program Reauthorization",
+   "type": "s",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4460"
   },
   {
    "area": "Armed Forces and National Security",
@@ -50623,7 +54243,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-08T13:19:00+00:00",
+   "fetched": "2026-12-09T12:51:17+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -50843,7 +54463,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-08T13:19:00+00:00",
+   "fetched": "2026-12-09T12:51:17+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -50956,7 +54576,7 @@
     ],
     "t": 4
    },
-   "fetched": "2026-12-03T18:16:28+00:00",
+   "fetched": "2026-12-09T12:51:17+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -51076,7 +54696,7 @@
     ],
     "t": 27
    },
-   "fetched": "2026-12-02T16:13:13+00:00",
+   "fetched": "2026-12-09T12:51:17+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -51420,6 +55040,114 @@
    "title": "A bill to amend the Help America Vote Act of 2002 to require voters to provide photo identification.",
    "type": "s",
    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5271"
+  },
+  {
+   "area": "Native Americans",
+   "auto": true,
+   "congress": 119,
+   "cosponsors": {
+    "d": 1,
+    "i": 0,
+    "r": 2,
+    "st": [
+     "ID",
+     "NV"
+    ],
+    "t": 3
+   },
+   "fetched": "2026-12-09T12:51:17+00:00",
+   "fns": {
+    "cg": {
+     "src": "Congress.gov",
+     "t": "Bill text, actions and cosponsors.",
+     "u": "https://www.congress.gov/bill/119th-congress/senate-bill/546"
+    }
+   },
+   "id": "119-s546",
+   "introduced": "2025-02-12",
+   "latest": {
+    "actionDate": "2026-12-08",
+    "actionTime": "17:00:52",
+    "text": "Motion to reconsider laid on the table Agreed to without objection."
+   },
+   "num": "S. 546",
+   "number": 546,
+   "passed": {
+    "H": {
+     "d": "2026-12-08",
+     "how": "voice"
+    },
+    "S": {
+     "d": "2025-12-11",
+     "how": "uc"
+    }
+   },
+   "reached": 4,
+   "sponsor": {
+    "n": "Catherine Cortez Masto",
+    "p": "D",
+    "s": "NV"
+   },
+   "status": "passed1",
+   "sum": {
+    "d": "2025-12-11",
+    "t": "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as introduced.",
+    "v": "Passed Senate"
+   },
+   "timeline": [
+    {
+     "ch": "S",
+     "d": "2025-02-12",
+     "e": "Introduced in Senate",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2025-03-05",
+     "e": "Committee on Indian Affairs. Ordered to be reported without amendment favorably.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2025-11-04",
+     "e": "Committee on Indian Affairs. Reported by Senator Murkowski without amendment. With written report No. 119-94.",
+     "fn": "cg",
+     "v": "119–94"
+    },
+    {
+     "ch": "S",
+     "d": "2025-12-11",
+     "e": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S8691; text: CR S8691)",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2025-12-11",
+     "e": "Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-12-08",
+     "e": "Motion to reconsider laid on the table Agreed to without objection.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-12-08",
+     "e": "On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-12-08",
+     "e": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote.",
+     "fn": "cg"
+    }
+   ],
+   "title": "Technical Correction to the Shoshone-Paiute Tribes of the Duck Valley Reservation Water Rights Settlement Act of 2025",
+   "type": "s",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/546"
   },
   {
    "area": "Native Americans",
@@ -52124,7 +55852,7 @@
     ],
     "t": 76
    },
-   "fetched": "2026-12-04T19:09:55+00:00",
+   "fetched": "2026-12-09T12:51:17+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -58444,7 +62172,7 @@
   },
   "senate": []
  },
- "generatedAt": "2026-12-09T00:46:28+00:00",
+ "generatedAt": "2026-12-09T12:51:17+00:00",
  "meta": {
   "calendar": {
    "after": "2027 schedule not posted",
