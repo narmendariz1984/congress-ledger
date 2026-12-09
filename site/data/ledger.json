@@ -1555,7 +1555,7 @@
     ],
     "t": 7
    },
-   "fetched": "2026-12-09T12:51:17+00:00",
+   "fetched": "2026-12-09T21:43:05+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -1665,7 +1665,7 @@
     ],
     "t": 5
    },
-   "fetched": "2026-12-09T12:51:17+00:00",
+   "fetched": "2026-12-09T21:43:05+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -3522,7 +3522,7 @@
      "who": "Susan Collins"
     }
    ],
-   "fetched": "2026-12-09T12:51:17+00:00",
+   "fetched": "2026-12-09T21:43:05+00:00",
    "fns": {
     "a": {
      "src": "House Budget Committee",
@@ -3758,7 +3758,7 @@
     ],
     "t": 24
    },
-   "fetched": "2026-12-09T12:51:17+00:00",
+   "fetched": "2026-12-09T21:43:05+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -3770,7 +3770,7 @@
    "introduced": "2025-02-05",
    "latest": {
     "actionDate": "2026-12-08",
-    "text": "Passed Senate without amendment by Unanimous Consent."
+    "text": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6051)"
    },
    "num": "H.R. 1008",
    "number": 1008,
@@ -3842,7 +3842,7 @@
     {
      "ch": "S",
      "d": "2026-12-08",
-     "e": "Passed Senate without amendment by Unanimous Consent.",
+     "e": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6051)",
      "fn": "cg"
     },
     {
@@ -3869,7 +3869,7 @@
     ],
     "t": 24
    },
-   "fetched": "2026-12-09T12:51:17+00:00",
+   "fetched": "2026-12-09T21:43:05+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -3881,7 +3881,7 @@
    "introduced": "2025-02-05",
    "latest": {
     "actionDate": "2026-12-08",
-    "text": "Passed Senate without amendment by Unanimous Consent."
+    "text": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6051)"
    },
    "num": "H.R. 1009",
    "number": 1009,
@@ -3953,7 +3953,7 @@
     {
      "ch": "S",
      "d": "2026-12-08",
-     "e": "Passed Senate without amendment by Unanimous Consent.",
+     "e": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6051)",
      "fn": "cg"
     },
     {
@@ -4314,7 +4314,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-02T22:02:23+00:00",
+   "fetched": "2026-12-09T21:43:05+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -7055,7 +7055,7 @@
     ],
     "t": 8
    },
-   "fetched": "2026-12-09T12:51:17+00:00",
+   "fetched": "2026-12-09T21:43:05+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -7067,7 +7067,7 @@
    "introduced": "2025-02-14",
    "latest": {
     "actionDate": "2026-12-08",
-    "text": "Passed Senate without amendment by Unanimous Consent."
+    "text": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6051)"
    },
    "num": "H.R. 1372",
    "number": 1372,
@@ -7140,7 +7140,7 @@
     {
      "ch": "S",
      "d": "2026-12-08",
-     "e": "Passed Senate without amendment by Unanimous Consent.",
+     "e": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6051)",
      "fn": "cg"
     },
     {
@@ -7366,7 +7366,7 @@
     ],
     "t": 11
    },
-   "fetched": "2026-12-09T12:51:17+00:00",
+   "fetched": "2026-12-09T21:43:05+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -7378,7 +7378,7 @@
    "introduced": "2025-02-18",
    "latest": {
     "actionDate": "2026-12-08",
-    "text": "Passed Senate without amendment by Unanimous Consent."
+    "text": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6051)"
    },
    "num": "H.R. 1431",
    "number": 1431,
@@ -7451,7 +7451,7 @@
     {
      "ch": "S",
      "d": "2026-12-08",
-     "e": "Passed Senate without amendment by Unanimous Consent.",
+     "e": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6051)",
      "fn": "cg"
     },
     {
@@ -8341,7 +8341,7 @@
     ],
     "t": 28
    },
-   "fetched": "2026-12-09T12:51:17+00:00",
+   "fetched": "2026-12-09T21:43:05+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -9840,7 +9840,7 @@
     ],
     "t": 26
    },
-   "fetched": "2026-12-09T12:51:17+00:00",
+   "fetched": "2026-12-09T21:43:05+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -9852,7 +9852,7 @@
    "introduced": "2025-02-27",
    "latest": {
     "actionDate": "2026-12-08",
-    "text": "Passed Senate without amendment by Unanimous Consent."
+    "text": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6051)"
    },
    "num": "H.R. 1706",
    "number": 1706,
@@ -9925,7 +9925,7 @@
     {
      "ch": "S",
      "d": "2026-12-08",
-     "e": "Passed Senate without amendment by Unanimous Consent.",
+     "e": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6051)",
      "fn": "cg"
     },
     {
@@ -10882,7 +10882,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-09T12:51:17+00:00",
+   "fetched": "2026-12-09T21:43:05+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -10894,7 +10894,7 @@
    "introduced": "2025-03-04",
    "latest": {
     "actionDate": "2026-12-08",
-    "text": "Passed Senate without amendment by Unanimous Consent."
+    "text": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6051)"
    },
    "num": "H.R. 1830",
    "number": 1830,
@@ -10967,7 +10967,7 @@
     {
      "ch": "S",
      "d": "2026-12-08",
-     "e": "Passed Senate without amendment by Unanimous Consent.",
+     "e": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6051)",
      "fn": "cg"
     },
     {
@@ -12421,7 +12421,7 @@
     ],
     "t": 302
    },
-   "fetched": "2026-12-09T12:51:17+00:00",
+   "fetched": "2026-12-09T21:43:05+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -12443,9 +12443,13 @@
      "how": "roll",
      "roll": 182,
      "v": "415–0"
+    },
+    "S": {
+     "d": "2026-12-08",
+     "how": "uc"
     }
    },
-   "reached": 3,
+   "reached": 4,
    "sponsor": {
     "n": "Daniel S. Goldman",
     "p": "D",
@@ -12483,6 +12487,18 @@
      "e": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 415 - 0 (Roll no. 182).",
      "fn": "cg",
      "v": "415–0"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-08",
+     "e": "Passed Senate without amendment by Unanimous Consent.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-08",
+     "e": "Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.",
+     "fn": "cg"
     }
    ],
    "title": "25th Anniversary of 9/11 Commemorative Coin Act",
@@ -13894,7 +13910,7 @@
     ],
     "t": 51
    },
-   "fetched": "2026-12-09T12:51:17+00:00",
+   "fetched": "2026-12-09T21:43:05+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -13906,7 +13922,7 @@
    "introduced": "2025-03-18",
    "latest": {
     "actionDate": "2026-12-08",
-    "text": "Passed Senate without amendment by Unanimous Consent."
+    "text": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6051-6052)"
    },
    "num": "H.R. 2175",
    "number": 2175,
@@ -13979,7 +13995,7 @@
     {
      "ch": "S",
      "d": "2026-12-08",
-     "e": "Passed Senate without amendment by Unanimous Consent.",
+     "e": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6051-6052)",
      "fn": "cg"
     },
     {
@@ -15480,7 +15496,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-04T19:09:55+00:00",
+   "fetched": "2026-12-09T21:43:05+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -15960,7 +15976,7 @@
     ],
     "t": 3
    },
-   "fetched": "2026-12-09T12:51:17+00:00",
+   "fetched": "2026-12-09T21:43:05+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -16416,7 +16432,7 @@
     ],
     "t": 16
    },
-   "fetched": "2026-12-09T12:51:17+00:00",
+   "fetched": "2026-12-09T21:43:05+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -16428,7 +16444,7 @@
    "introduced": "2025-03-27",
    "latest": {
     "actionDate": "2026-12-08",
-    "text": "Passed Senate without amendment by Unanimous Consent."
+    "text": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6052)"
    },
    "num": "H.R. 2466",
    "number": 2466,
@@ -16501,7 +16517,7 @@
     {
      "ch": "S",
      "d": "2026-12-08",
-     "e": "Passed Senate without amendment by Unanimous Consent.",
+     "e": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6052)",
      "fn": "cg"
     },
     {
@@ -18689,7 +18705,7 @@
     ],
     "t": 4
    },
-   "fetched": "2026-12-09T12:51:17+00:00",
+   "fetched": "2026-12-09T21:43:05+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -19057,7 +19073,7 @@
     ],
     "t": 54
    },
-   "fetched": "2026-12-01T19:34:20+00:00",
+   "fetched": "2026-12-09T21:43:05+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -20853,7 +20869,7 @@
     ],
     "t": 24
    },
-   "fetched": "2026-12-09T12:51:17+00:00",
+   "fetched": "2026-12-09T21:43:05+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -20865,7 +20881,7 @@
    "introduced": "2025-01-09",
    "latest": {
     "actionDate": "2026-12-08",
-    "text": "Passed Senate without amendment by Unanimous Consent."
+    "text": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6051)"
    },
    "num": "H.R. 323",
    "number": 323,
@@ -20938,7 +20954,7 @@
     {
      "ch": "S",
      "d": "2026-12-08",
-     "e": "Passed Senate without amendment by Unanimous Consent.",
+     "e": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6051)",
      "fn": "cg"
     },
     {
@@ -21287,7 +21303,7 @@
     ],
     "t": 12
    },
-   "fetched": "2026-12-09T12:51:17+00:00",
+   "fetched": "2026-12-09T21:43:05+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -21299,7 +21315,7 @@
    "introduced": "2025-05-13",
    "latest": {
     "actionDate": "2026-12-08",
-    "text": "Passed Senate without amendment by Unanimous Consent."
+    "text": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6052)"
    },
    "num": "H.R. 3350",
    "number": 3350,
@@ -21371,7 +21387,7 @@
     {
      "ch": "S",
      "d": "2026-12-08",
-     "e": "Passed Senate without amendment by Unanimous Consent.",
+     "e": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6052)",
      "fn": "cg"
     },
     {
@@ -21709,7 +21725,7 @@
     ],
     "t": 7
    },
-   "fetched": "2026-12-09T12:51:17+00:00",
+   "fetched": "2026-12-09T21:43:05+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -21721,7 +21737,7 @@
    "introduced": "2025-05-14",
    "latest": {
     "actionDate": "2026-12-08",
-    "text": "Passed Senate without amendment by Unanimous Consent."
+    "text": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6052)"
    },
    "num": "H.R. 3393",
    "number": 3393,
@@ -21794,7 +21810,7 @@
     {
      "ch": "S",
      "d": "2026-12-08",
-     "e": "Passed Senate without amendment by Unanimous Consent.",
+     "e": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6052)",
      "fn": "cg"
     },
     {
@@ -22580,7 +22596,7 @@
     ],
     "t": 18
    },
-   "fetched": "2026-12-09T12:51:17+00:00",
+   "fetched": "2026-12-09T21:43:05+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -23612,7 +23628,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-08T13:19:00+00:00",
+   "fetched": "2026-12-09T21:43:05+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -27132,7 +27148,7 @@
      "who": "Clay Higgins"
     }
    ],
-   "fetched": "2026-12-09T12:51:17+00:00",
+   "fetched": "2026-12-09T21:43:05+00:00",
    "fns": {
     "a": {
      "src": "Wikipedia",
@@ -28597,7 +28613,7 @@
     ],
     "t": 17
    },
-   "fetched": "2026-12-09T12:51:17+00:00",
+   "fetched": "2026-12-09T21:43:05+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -28609,7 +28625,7 @@
    "introduced": "2025-07-23",
    "latest": {
     "actionDate": "2026-12-08",
-    "text": "Passed Senate without amendment by Unanimous Consent."
+    "text": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6052)"
    },
    "num": "H.R. 4635",
    "number": 4635,
@@ -28682,7 +28698,7 @@
     {
      "ch": "S",
      "d": "2026-12-08",
-     "e": "Passed Senate without amendment by Unanimous Consent.",
+     "e": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6052)",
      "fn": "cg"
     },
     {
@@ -28937,7 +28953,7 @@
     ],
     "t": 48
    },
-   "fetched": "2026-12-09T12:51:17+00:00",
+   "fetched": "2026-12-09T21:43:05+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -28949,7 +28965,7 @@
    "introduced": "2025-07-23",
    "latest": {
     "actionDate": "2026-12-08",
-    "text": "Passed Senate without amendment by Unanimous Consent."
+    "text": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6052)"
    },
    "num": "H.R. 4662",
    "number": 4662,
@@ -29022,7 +29038,7 @@
     {
      "ch": "S",
      "d": "2026-12-08",
-     "e": "Passed Senate without amendment by Unanimous Consent.",
+     "e": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6052)",
      "fn": "cg"
     },
     {
@@ -29167,7 +29183,7 @@
     ],
     "t": 3
    },
-   "fetched": "2026-12-09T12:51:17+00:00",
+   "fetched": "2026-12-09T21:43:05+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -29179,7 +29195,7 @@
    "introduced": "2025-07-23",
    "latest": {
     "actionDate": "2026-12-08",
-    "text": "Passed Senate without amendment by Unanimous Consent."
+    "text": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6052)"
    },
    "num": "H.R. 4707",
    "number": 4707,
@@ -29252,7 +29268,7 @@
     {
      "ch": "S",
      "d": "2026-12-08",
-     "e": "Passed Senate without amendment by Unanimous Consent.",
+     "e": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6052)",
      "fn": "cg"
     },
     {
@@ -29909,7 +29925,7 @@
     ],
     "t": 6
    },
-   "fetched": "2026-12-03T18:16:28+00:00",
+   "fetched": "2026-12-09T21:43:05+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -30044,7 +30060,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-09T12:51:17+00:00",
+   "fetched": "2026-12-09T21:43:05+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -30481,7 +30497,7 @@
     ],
     "t": 10
    },
-   "fetched": "2026-12-09T12:51:17+00:00",
+   "fetched": "2026-12-09T21:43:05+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -30493,7 +30509,7 @@
    "introduced": "2025-08-26",
    "latest": {
     "actionDate": "2026-12-08",
-    "text": "Passed Senate without amendment by Unanimous Consent."
+    "text": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6052)"
    },
    "num": "H.R. 5058",
    "number": 5058,
@@ -30566,7 +30582,7 @@
     {
      "ch": "S",
      "d": "2026-12-08",
-     "e": "Passed Senate without amendment by Unanimous Consent.",
+     "e": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6052)",
      "fn": "cg"
     },
     {
@@ -33203,7 +33219,7 @@
      "who": "Angus King"
     }
    ],
-   "fetched": "2026-12-09T12:51:17+00:00",
+   "fetched": "2026-12-09T21:43:05+00:00",
    "fns": {
     "a": {
      "src": "Washington Times",
@@ -33449,7 +33465,7 @@
     ],
     "t": 27
    },
-   "fetched": "2026-12-09T12:51:17+00:00",
+   "fetched": "2026-12-09T21:43:05+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -33461,7 +33477,7 @@
    "introduced": "2025-09-19",
    "latest": {
     "actionDate": "2026-12-08",
-    "text": "Passed Senate without amendment by Unanimous Consent."
+    "text": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6054)"
    },
    "num": "H.R. 5517",
    "number": 5517,
@@ -34125,7 +34141,7 @@
     ],
     "t": 16
    },
-   "fetched": "2026-12-09T12:51:17+00:00",
+   "fetched": "2026-12-09T21:43:05+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -34137,7 +34153,7 @@
    "introduced": "2025-10-17",
    "latest": {
     "actionDate": "2026-12-08",
-    "text": "Passed Senate without amendment by Unanimous Consent."
+    "text": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6052)"
    },
    "num": "H.R. 5773",
    "number": 5773,
@@ -34237,7 +34253,7 @@
     ],
     "t": 7
    },
-   "fetched": "2026-12-09T12:51:17+00:00",
+   "fetched": "2026-12-09T21:43:05+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -34249,7 +34265,7 @@
    "introduced": "2025-10-24",
    "latest": {
     "actionDate": "2026-12-08",
-    "text": "Passed Senate without amendment by Unanimous Consent."
+    "text": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6052)"
    },
    "num": "H.R. 5831",
    "number": 5831,
@@ -34322,7 +34338,7 @@
     {
      "ch": "S",
      "d": "2026-12-08",
-     "e": "Passed Senate without amendment by Unanimous Consent.",
+     "e": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6052)",
      "fn": "cg"
     },
     {
@@ -34535,7 +34551,7 @@
     ],
     "t": 16
    },
-   "fetched": "2026-12-09T12:51:17+00:00",
+   "fetched": "2026-12-09T21:43:05+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -34547,7 +34563,7 @@
    "introduced": "2025-11-12",
    "latest": {
     "actionDate": "2026-12-08",
-    "text": "Passed Senate without amendment by Unanimous Consent."
+    "text": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6052)"
    },
    "num": "H.R. 6020",
    "number": 6020,
@@ -34894,7 +34910,7 @@
     ],
     "t": 8
    },
-   "fetched": "2026-12-09T12:51:17+00:00",
+   "fetched": "2026-12-09T21:43:05+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -34906,7 +34922,7 @@
    "introduced": "2025-11-21",
    "latest": {
     "actionDate": "2026-12-08",
-    "text": "Passed Senate without amendment by Unanimous Consent."
+    "text": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6052)"
    },
    "num": "H.R. 6247",
    "number": 6247,
@@ -34978,7 +34994,7 @@
     {
      "ch": "S",
      "d": "2026-12-08",
-     "e": "Passed Senate without amendment by Unanimous Consent.",
+     "e": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6052)",
      "fn": "cg"
     },
     {
@@ -35115,7 +35131,7 @@
     ],
     "t": 7
    },
-   "fetched": "2026-12-09T12:51:17+00:00",
+   "fetched": "2026-12-09T21:43:05+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -35127,7 +35143,7 @@
    "introduced": "2025-11-25",
    "latest": {
     "actionDate": "2026-12-08",
-    "text": "Passed Senate without amendment by Unanimous Consent."
+    "text": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6052)"
    },
    "num": "H.R. 6310",
    "number": 6310,
@@ -35200,7 +35216,7 @@
     {
      "ch": "S",
      "d": "2026-12-08",
-     "e": "Passed Senate without amendment by Unanimous Consent.",
+     "e": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6052)",
      "fn": "cg"
     },
     {
@@ -35227,7 +35243,7 @@
     ],
     "t": 10
    },
-   "fetched": "2026-12-09T12:51:17+00:00",
+   "fetched": "2026-12-09T21:43:05+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -35239,7 +35255,7 @@
    "introduced": "2025-11-25",
    "latest": {
     "actionDate": "2026-12-08",
-    "text": "Passed Senate without amendment by Unanimous Consent."
+    "text": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6052)"
    },
    "num": "H.R. 6317",
    "number": 6317,
@@ -35429,7 +35445,7 @@
     ],
     "t": 11
    },
-   "fetched": "2026-12-09T12:51:17+00:00",
+   "fetched": "2026-12-09T21:43:05+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -35441,7 +35457,7 @@
    "introduced": "2025-12-01",
    "latest": {
     "actionDate": "2026-12-08",
-    "text": "Passed Senate without amendment by Unanimous Consent."
+    "text": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6052)"
    },
    "num": "H.R. 6332",
    "number": 6332,
@@ -35514,7 +35530,7 @@
     {
      "ch": "S",
      "d": "2026-12-08",
-     "e": "Passed Senate without amendment by Unanimous Consent.",
+     "e": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6052)",
      "fn": "cg"
     },
     {
@@ -35651,7 +35667,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-05T01:51:44+00:00",
+   "fetched": "2026-12-09T21:43:05+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -35903,7 +35919,7 @@
     ],
     "t": 9
    },
-   "fetched": "2026-12-09T12:51:17+00:00",
+   "fetched": "2026-12-09T21:43:05+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -36904,6 +36920,117 @@
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/6703"
   },
   {
+   "area": "Accountability & oversight",
+   "auto": true,
+   "congress": 119,
+   "cosponsors": {
+    "d": 1,
+    "i": 0,
+    "r": 7,
+    "st": [
+     "TN"
+    ],
+    "t": 8
+   },
+   "fetched": "2026-12-09T21:43:05+00:00",
+   "fns": {
+    "cg": {
+     "src": "Congress.gov",
+     "t": "Bill text, actions and cosponsors.",
+     "u": "https://www.congress.gov/bill/119th-congress/house-bill/6808"
+    }
+   },
+   "id": "119-hr6808",
+   "introduced": "2025-12-17",
+   "latest": {
+    "actionDate": "2026-12-08",
+    "text": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6052)"
+   },
+   "num": "H.R. 6808",
+   "number": 6808,
+   "passed": {
+    "H": {
+     "d": "2026-04-14",
+     "how": "voice"
+    },
+    "S": {
+     "d": "2026-12-08",
+     "how": "uc"
+    }
+   },
+   "reached": 4,
+   "sponsor": {
+    "n": "Andrew Ogles",
+    "p": "R",
+    "s": "TN-5"
+   },
+   "status": "passed1",
+   "sum": {
+    "d": "2025-12-17",
+    "t": "This bill designates the facility of the United States Postal Service located at 417 West 7th Street in Columbia, Tennessee, as the \"Pharmacist's Mate First Class John Harlan Willis Post Office Building\".",
+    "v": "Introduced in House"
+   },
+   "timeline": [
+    {
+     "ch": "H",
+     "d": "2025-12-17",
+     "e": "Introduced in House",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-02-04",
+     "e": "Ordered to be Reported by Voice Vote.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-04-14",
+     "e": "Motion to reconsider laid on the table Agreed to without objection.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-04-14",
+     "e": "On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H2853)",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-04-14",
+     "e": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H2853)",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-08-06",
+     "e": "Committee on Homeland Security and Governmental Affairs. Ordered to be reported without amendment favorably.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-09-14",
+     "e": "Committee on Homeland Security and Governmental Affairs. Reported by Senator Paul without amendment. Without written report.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-08",
+     "e": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6052)",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-08",
+     "e": "Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.",
+     "fn": "cg"
+    }
+   ],
+   "title": "To designate the facility of the United States Postal Service located at 417 West 7th Street in Columbia, Tennessee, as the \"Pharmacist’s Mate First Class John Harlan Willis Post Office Building\".",
+   "type": "hr",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/6808"
+  },
+  {
    "area": "International Affairs",
    "auto": true,
    "congress": 119,
@@ -37523,7 +37650,7 @@
     ],
     "t": 3
    },
-   "fetched": "2026-12-09T12:51:17+00:00",
+   "fetched": "2026-12-09T21:43:05+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -37535,7 +37662,7 @@
    "introduced": "2026-01-09",
    "latest": {
     "actionDate": "2026-12-08",
-    "text": "Passed Senate without amendment by Unanimous Consent."
+    "text": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6052)"
    },
    "num": "H.R. 6995",
    "number": 6995,
@@ -39760,7 +39887,7 @@
     ],
     "t": 6
    },
-   "fetched": "2026-11-18T21:35:47+00:00",
+   "fetched": "2026-12-09T21:43:05+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -40156,7 +40283,7 @@
     ],
     "t": 14
    },
-   "fetched": "2026-12-09T12:51:17+00:00",
+   "fetched": "2026-12-09T21:43:05+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -40168,7 +40295,7 @@
    "introduced": "2026-03-04",
    "latest": {
     "actionDate": "2026-12-08",
-    "text": "Passed Senate without amendment by Unanimous Consent."
+    "text": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6052)"
    },
    "num": "H.R. 7809",
    "number": 7809,
@@ -40240,7 +40367,7 @@
     {
      "ch": "S",
      "d": "2026-12-08",
-     "e": "Passed Senate without amendment by Unanimous Consent.",
+     "e": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6052)",
      "fn": "cg"
     },
     {
@@ -41127,7 +41254,7 @@
     ],
     "t": 103
    },
-   "fetched": "2026-12-06T09:28:07+00:00",
+   "fetched": "2026-12-09T21:43:05+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -43646,7 +43773,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-11-18T21:35:47+00:00",
+   "fetched": "2026-12-09T21:43:05+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -47072,7 +47199,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-09T12:51:17+00:00",
+   "fetched": "2026-12-09T21:43:05+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -47157,7 +47284,7 @@
     {
      "ch": "H",
      "d": "2026-12-08",
-     "e": "On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote.",
+     "e": "On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H6585-6586)",
      "fn": "cg"
     },
     {
@@ -49504,7 +49631,7 @@
     ],
     "t": 22
    },
-   "fetched": "2026-11-17T13:53:04+00:00",
+   "fetched": "2026-12-09T21:43:05+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -49795,7 +49922,7 @@
     ],
     "t": 23
    },
-   "fetched": "2026-12-08T20:51:20+00:00",
+   "fetched": "2026-12-09T21:43:05+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -49930,7 +50057,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-08T20:51:20+00:00",
+   "fetched": "2026-12-09T21:43:05+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -50066,7 +50193,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-08T20:51:20+00:00",
+   "fetched": "2026-12-09T21:43:05+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -50601,7 +50728,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-09T12:51:17+00:00",
+   "fetched": "2026-12-09T21:43:05+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -50668,7 +50795,7 @@
     {
      "ch": "H",
      "d": "2026-12-08",
-     "e": "On motion to suspend the rules and pass the bill Agreed to by voice vote.",
+     "e": "On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H6580-6581)",
      "fn": "cg"
     },
     {
@@ -51443,7 +51570,7 @@
     ],
     "t": 5
    },
-   "fetched": "2026-12-09T12:51:17+00:00",
+   "fetched": "2026-12-09T21:43:05+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -51522,7 +51649,7 @@
     {
      "ch": "H",
      "d": "2026-12-08",
-     "e": "On motion to suspend the rules and pass the bill Agreed to by voice vote.",
+     "e": "On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H6587)",
      "fn": "cg"
     },
     {
@@ -51549,7 +51676,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-09T12:51:17+00:00",
+   "fetched": "2026-12-09T21:43:05+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -51628,7 +51755,7 @@
     {
      "ch": "H",
      "d": "2026-12-08",
-     "e": "On motion to suspend the rules and pass the bill Agreed to by voice vote.",
+     "e": "On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H6572)",
      "fn": "cg"
     },
     {
@@ -51906,7 +52033,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-11-17T06:30:16+00:00",
+   "fetched": "2026-12-09T21:43:05+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -52359,7 +52486,7 @@
      "who": "Dan Sullivan"
     }
    ],
-   "fetched": "2026-12-09T12:51:17+00:00",
+   "fetched": "2026-12-09T21:43:05+00:00",
    "fns": {
     "a": {
      "src": "Senate Democrats floor wrap-up",
@@ -52455,7 +52582,7 @@
      "who": "Rand Paul"
     }
    ],
-   "fetched": "2026-12-09T12:51:17+00:00",
+   "fetched": "2026-12-09T21:43:05+00:00",
    "fns": {
     "a": {
      "src": "Senate Democrats floor wrap-up",
@@ -53047,7 +53174,7 @@
     ],
     "t": 14
    },
-   "fetched": "2026-12-09T12:51:17+00:00",
+   "fetched": "2026-12-09T21:43:05+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -53128,7 +53255,7 @@
     {
      "ch": "H",
      "d": "2026-12-08",
-     "e": "On motion to suspend the rules and pass the bill Agreed to by the Yeas and Nays: (2/3 required): 392 - 8 (Roll no. 340).",
+     "e": "On motion to suspend the rules and pass the bill Agreed to by the Yeas and Nays: (2/3 required): 392 - 8 (Roll no. 340). (text: CR H6574-6575)",
      "fn": "cg",
      "v": "392–8"
     },
@@ -53773,7 +53900,7 @@
     ],
     "t": 42
    },
-   "fetched": "2026-12-09T12:51:17+00:00",
+   "fetched": "2026-12-09T21:43:05+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -53854,7 +53981,7 @@
     {
      "ch": "H",
      "d": "2026-12-08",
-     "e": "On motion to suspend the rules and pass the bill Agreed to by the Yeas and Nays: (2/3 required): 379 - 23 (Roll no. 341).",
+     "e": "On motion to suspend the rules and pass the bill Agreed to by the Yeas and Nays: (2/3 required): 379 - 23 (Roll no. 341). (text: CR H6576)",
      "fn": "cg",
      "v": "379–23"
     },
@@ -53893,7 +54020,7 @@
     ],
     "t": 16
    },
-   "fetched": "2026-12-09T12:51:17+00:00",
+   "fetched": "2026-12-09T21:43:05+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -53966,7 +54093,7 @@
     {
      "ch": "H",
      "d": "2026-12-08",
-     "e": "On motion to suspend the rules and pass the bill Agreed to by voice vote.",
+     "e": "On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H6589)",
      "fn": "cg"
     },
     {
@@ -54463,7 +54590,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-09T12:51:17+00:00",
+   "fetched": "2026-12-09T21:43:05+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -54830,7 +54957,7 @@
     ],
     "t": 53
    },
-   "fetched": "2026-11-17T06:33:11+00:00",
+   "fetched": "2026-12-09T21:43:05+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -55055,7 +55182,7 @@
     ],
     "t": 3
    },
-   "fetched": "2026-12-09T12:51:17+00:00",
+   "fetched": "2026-12-09T21:43:05+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -55135,7 +55262,7 @@
     {
      "ch": "H",
      "d": "2026-12-08",
-     "e": "On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote.",
+     "e": "On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H6584)",
      "fn": "cg"
     },
     {
@@ -55162,7 +55289,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-11-17T06:33:11+00:00",
+   "fetched": "2026-12-09T21:43:05+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -62161,6 +62288,18 @@
      "t": "Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027"
     },
     {
+     "how": "rule",
+     "id": "119-hr11245",
+     "num": "H.R. 11245",
+     "t": "Foreign Intelligence Accountability Act"
+    },
+    {
+     "how": "rule",
+     "id": "119-hr11270",
+     "num": "H.R. 11270",
+     "t": "Farm, Food, and National Security Act of 2026"
+    },
+    {
      "how": "other",
      "id": "119-hres1684",
      "num": "H.Res. 1684",
@@ -62172,7 +62311,7 @@
   },
   "senate": []
  },
- "generatedAt": "2026-12-09T12:51:17+00:00",
+ "generatedAt": "2026-12-09T21:43:05+00:00",
  "meta": {
   "calendar": {
    "after": "2027 schedule not posted",
@@ -62478,6 +62617,72 @@
  "session": 2,
  "votes": {
   "house": [
+   {
+    "ch": "H",
+    "d": "2026-12-09",
+    "measure": "HRES 1689",
+    "n": 343,
+    "n_": "74",
+    "p": {
+     "D": [
+      160,
+      50,
+      0,
+      3
+     ],
+     "I": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "R": [
+      183,
+      24,
+      0,
+      11
+     ]
+    },
+    "q": "On Motion to Suspend the Rules and Agree",
+    "result": "Passed",
+    "title": "Providing for the concurrence by the House in the Senate amendment to H.R. 1520, with an amendment",
+    "type": "2/3 Yea-And-Nay",
+    "u": "https://clerk.house.gov/Votes/2026343",
+    "y": "344"
+   },
+   {
+    "ch": "H",
+    "d": "2026-12-09",
+    "measure": "S 675",
+    "n": 342,
+    "n_": "31",
+    "p": {
+     "D": [
+      208,
+      0,
+      0,
+      5
+     ],
+     "I": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "R": [
+      181,
+      31,
+      0,
+      6
+     ]
+    },
+    "q": "On Motion to Suspend the Rules and Pass",
+    "result": "Passed",
+    "title": "Theodore Roosevelt Presidential Library Act",
+    "type": "2/3 Yea-And-Nay",
+    "u": "https://clerk.house.gov/Votes/2026342",
+    "y": "390"
+   },
    {
     "ch": "H",
     "d": "2026-12-08",
@@ -63731,32 +63936,6 @@
     "type": "Yea-and-Nay",
     "u": "https://clerk.house.gov/Votes/2026114",
     "y": "213"
-   },
-   {
-    "ch": "H",
-    "d": "2026-04-15",
-    "measure": "HRES 965",
-    "n": 113,
-    "n_": "209",
-    "q": "On Motion to Discharge",
-    "result": "Passed",
-    "title": "Providing for consideration of the bill (H.R. 1689) to require the Secretary of Homeland Security to designate Haiti for temporary protected status.",
-    "type": "Yea-and-Nay",
-    "u": "https://clerk.house.gov/Votes/2026113",
-    "y": "219"
-   },
-   {
-    "ch": "H",
-    "d": "2026-04-15",
-    "measure": "HRES 1174",
-    "n": 112,
-    "n_": "212",
-    "q": "On Agreeing to the Resolution",
-    "result": "Passed",
-    "title": "Providing for consideration of the bill (H.R. 6387) to amend the Clean Air Act to require revisions to regulations governing the review and handling of air quality monitoring data influenced by exceptional events or actions to mitigate wildfire risk; providing for consideration of the bill (H.R. 6398) to amend the Clean Air Act relating to review by the Environmental Protection Agency of proposed legislation; providing for consideration of the bill (H.R. 6409) to amend the Clean Air Act to clarify standards for emissions emanating from outside of the United States, and for other purposes; and providing for consideration of the resolution (H. Res. 1156) expressing support for tax policies that support working families.",
-    "type": "Recorded Vote",
-    "u": "https://clerk.house.gov/Votes/2026112",
-    "y": "214"
    }
   ],
   "senate": [

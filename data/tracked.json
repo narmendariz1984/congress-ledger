@@ -548,9 +548,10 @@
   "119-s2934",
   "119-s546",
   "119-s2682",
-  "119-s3897"
+  "119-s3897",
+  "119-hr6808"
  ],
- "lastDiscovery": "2026-12-09T12:51:17+00:00",
+ "lastDiscovery": "2026-12-09T21:43:05+00:00",
  "senateBackoff": {
   "failures": 0,
   "nextTry": null
@@ -564,7 +565,7 @@
  },
  "rule": "recorded-vote-v3",
  "schema": 3,
- "voteDiscovery": "2026-12-08T20:51:20+00:00",
+ "voteDiscovery": "2026-12-09T21:43:05+00:00",
  "houseVotes": {
   "119-2-74": {
    "q": "On Agreeing to the Resolution",
@@ -1091,7 +1092,6 @@
   "119-hr5578",
   "119-hr6099",
   "119-hr6685",
-  "119-hr6808",
   "119-hr6869",
   "119-hr8225",
   "119-hr8326",
@@ -1123,7 +1123,12 @@
   "119-s58",
   "119-s829",
   "119-s874",
-  "119-s917"
+  "119-s917",
+  "119-hr4348",
+  "119-hr9388",
+  "119-s1467",
+  "119-s4009",
+  "119-s4472"
  ],
  "statusRule": "killed-v2",
  "outcomeRule": "outcome-v2",
@@ -1426,32 +1431,6 @@
    "type": "Yea-and-Nay",
    "u": "https://clerk.house.gov/Votes/2026114",
    "y": "213"
-  },
-  "2026-113": {
-   "ch": "H",
-   "d": "2026-04-15",
-   "measure": "HRES 965",
-   "n": 113,
-   "n_": "209",
-   "q": "On Motion to Discharge",
-   "result": "Passed",
-   "title": "Providing for consideration of the bill (H.R. 1689) to require the Secretary of Homeland Security to designate Haiti for temporary protected status.",
-   "type": "Yea-and-Nay",
-   "u": "https://clerk.house.gov/Votes/2026113",
-   "y": "219"
-  },
-  "2026-112": {
-   "ch": "H",
-   "d": "2026-04-15",
-   "measure": "HRES 1174",
-   "n": 112,
-   "n_": "212",
-   "q": "On Agreeing to the Resolution",
-   "result": "Passed",
-   "title": "Providing for consideration of the bill (H.R. 6387) to amend the Clean Air Act to require revisions to regulations governing the review and handling of air quality monitoring data influenced by exceptional events or actions to mitigate wildfire risk; providing for consideration of the bill (H.R. 6398) to amend the Clean Air Act relating to review by the Environmental Protection Agency of proposed legislation; providing for consideration of the bill (H.R. 6409) to amend the Clean Air Act to clarify standards for emissions emanating from outside of the United States, and for other purposes; and providing for consideration of the resolution (H. Res. 1156) expressing support for tax policies that support working families.",
-   "type": "Recorded Vote",
-   "u": "https://clerk.house.gov/Votes/2026112",
-   "y": "214"
   },
   "2026-307": {
    "ch": "H",
@@ -2407,6 +2386,72 @@
    "y": "379",
    "n_": "23",
    "u": "https://clerk.house.gov/Votes/2026341"
+  },
+  "2026-342": {
+   "ch": "H",
+   "n": 342,
+   "p": {
+    "R": [
+     181,
+     31,
+     0,
+     6
+    ],
+    "D": [
+     208,
+     0,
+     0,
+     5
+    ],
+    "I": [
+     1,
+     0,
+     0,
+     0
+    ]
+   },
+   "d": "2026-12-09",
+   "type": "2/3 Yea-And-Nay",
+   "q": "On Motion to Suspend the Rules and Pass",
+   "measure": "S 675",
+   "title": "Theodore Roosevelt Presidential Library Act",
+   "result": "Passed",
+   "y": "390",
+   "n_": "31",
+   "u": "https://clerk.house.gov/Votes/2026342"
+  },
+  "2026-343": {
+   "ch": "H",
+   "n": 343,
+   "p": {
+    "R": [
+     183,
+     24,
+     0,
+     11
+    ],
+    "D": [
+     160,
+     50,
+     0,
+     3
+    ],
+    "I": [
+     1,
+     0,
+     0,
+     0
+    ]
+   },
+   "d": "2026-12-09",
+   "type": "2/3 Yea-And-Nay",
+   "q": "On Motion to Suspend the Rules and Agree",
+   "measure": "HRES 1689",
+   "title": "Providing for the concurrence by the House in the Senate amendment to H.R. 1520, with an amendment",
+   "result": "Passed",
+   "y": "344",
+   "n_": "74",
+   "u": "https://clerk.house.gov/Votes/2026343"
   }
  },
  "rcSeen": {
