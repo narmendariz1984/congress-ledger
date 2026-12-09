@@ -1381,32 +1381,6 @@
    "u": "https://clerk.house.gov/Votes/2026112",
    "y": "214"
   },
-  "2026-111": {
-   "ch": "H",
-   "d": "2026-04-15",
-   "measure": "HRES 1174",
-   "n": 111,
-   "n_": "211",
-   "q": "On Ordering the Previous Question",
-   "result": "Passed",
-   "title": "Providing for consideration of the bill (H.R. 6387) to amend the Clean Air Act to require revisions to regulations governing the review and handling of air quality monitoring data influenced by exceptional events or actions to mitigate wildfire risk; providing for consideration of the bill (H.R. 6398) to amend the Clean Air Act relating to review by the Environmental Protection Agency of proposed legislation; providing for consideration of the bill (H.R. 6409) to amend the Clean Air Act to clarify standards for emissions emanating from outside of the United States, and for other purposes; and providing for consideration of the resolution (H. Res. 1156) expressing support for tax policies that support working families.",
-   "type": "Yea-and-Nay",
-   "u": "https://clerk.house.gov/Votes/2026111",
-   "y": "212"
-  },
-  "2026-110": {
-   "ch": "H",
-   "d": "2026-04-14",
-   "measure": "HR 7613",
-   "n": 110,
-   "n_": "10",
-   "q": "On Motion to Suspend the Rules and Pass, as Amended",
-   "result": "Passed",
-   "title": "ALERT Act",
-   "type": "2/3 Yea-And-Nay",
-   "u": "https://clerk.house.gov/Votes/2026110",
-   "y": "396"
-  },
   "2026-307": {
    "ch": "H",
    "n": 307,
@@ -2295,6 +2269,72 @@
    "y": "237",
    "n_": "180",
    "u": "https://clerk.house.gov/Votes/2026339"
+  },
+  "2026-340": {
+   "ch": "H",
+   "n": 340,
+   "p": {
+    "R": [
+     192,
+     8,
+     0,
+     18
+    ],
+    "D": [
+     199,
+     0,
+     0,
+     14
+    ],
+    "I": [
+     1,
+     0,
+     0,
+     0
+    ]
+   },
+   "d": "2026-12-08",
+   "type": "2/3 Yea-And-Nay",
+   "q": "On Motion to Suspend the Rules and Pass",
+   "measure": "S 3897",
+   "title": "Officer John Barnes and Chief Michael Ansbro Public Safety Officers\u2019 Benefit Program Expansion Act",
+   "result": "Passed",
+   "y": "392",
+   "n_": "8",
+   "u": "https://clerk.house.gov/Votes/2026340"
+  },
+  "2026-341": {
+   "ch": "H",
+   "n": 341,
+   "p": {
+    "R": [
+     178,
+     23,
+     0,
+     17
+    ],
+    "D": [
+     200,
+     0,
+     0,
+     13
+    ],
+    "I": [
+     1,
+     0,
+     0,
+     0
+    ]
+   },
+   "d": "2026-12-08",
+   "type": "2/3 Yea-And-Nay",
+   "q": "On Motion to Suspend the Rules and Pass",
+   "measure": "S 4395",
+   "title": "Terrorism Risk Insurance Program Reauthorization Act",
+   "result": "Passed",
+   "y": "379",
+   "n_": "23",
+   "u": "https://clerk.house.gov/Votes/2026341"
   }
  },
  "rcSeen": {

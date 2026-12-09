@@ -58425,6 +58425,18 @@
      "id": "119-s4668",
      "num": "S. 4668",
      "t": "Protect College Sports Act of 2026"
+    },
+    {
+     "how": "rule",
+     "id": "119-hr11244",
+     "num": "H.R. 11244",
+     "t": "Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027"
+    },
+    {
+     "how": "other",
+     "id": "119-hres1684",
+     "num": "H.Res. 1684",
+     "t": "Impeaching President Donald J. Trump for high crimes and misdemeanors."
     }
    ],
    "u": "https://docs.house.gov/floor/Default.aspx?date=2026-12-07",
@@ -58432,7 +58444,7 @@
   },
   "senate": []
  },
- "generatedAt": "2026-12-08T20:51:20+00:00",
+ "generatedAt": "2026-12-09T00:46:28+00:00",
  "meta": {
   "calendar": {
    "after": "2027 schedule not posted",
@@ -58738,6 +58750,72 @@
  "session": 2,
  "votes": {
   "house": [
+   {
+    "ch": "H",
+    "d": "2026-12-08",
+    "measure": "S 4395",
+    "n": 341,
+    "n_": "23",
+    "p": {
+     "D": [
+      200,
+      0,
+      0,
+      13
+     ],
+     "I": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "R": [
+      178,
+      23,
+      0,
+      17
+     ]
+    },
+    "q": "On Motion to Suspend the Rules and Pass",
+    "result": "Passed",
+    "title": "Terrorism Risk Insurance Program Reauthorization Act",
+    "type": "2/3 Yea-And-Nay",
+    "u": "https://clerk.house.gov/Votes/2026341",
+    "y": "379"
+   },
+   {
+    "ch": "H",
+    "d": "2026-12-08",
+    "measure": "S 3897",
+    "n": 340,
+    "n_": "8",
+    "p": {
+     "D": [
+      199,
+      0,
+      0,
+      14
+     ],
+     "I": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "R": [
+      192,
+      8,
+      0,
+      18
+     ]
+    },
+    "q": "On Motion to Suspend the Rules and Pass",
+    "result": "Passed",
+    "title": "Officer John Barnes and Chief Michael Ansbro Public Safety Officers’ Benefit Program Expansion Act",
+    "type": "2/3 Yea-And-Nay",
+    "u": "https://clerk.house.gov/Votes/2026340",
+    "y": "392"
+   },
    {
     "ch": "H",
     "d": "2026-12-03",
@@ -59951,32 +60029,6 @@
     "type": "Recorded Vote",
     "u": "https://clerk.house.gov/Votes/2026112",
     "y": "214"
-   },
-   {
-    "ch": "H",
-    "d": "2026-04-15",
-    "measure": "HRES 1174",
-    "n": 111,
-    "n_": "211",
-    "q": "On Ordering the Previous Question",
-    "result": "Passed",
-    "title": "Providing for consideration of the bill (H.R. 6387) to amend the Clean Air Act to require revisions to regulations governing the review and handling of air quality monitoring data influenced by exceptional events or actions to mitigate wildfire risk; providing for consideration of the bill (H.R. 6398) to amend the Clean Air Act relating to review by the Environmental Protection Agency of proposed legislation; providing for consideration of the bill (H.R. 6409) to amend the Clean Air Act to clarify standards for emissions emanating from outside of the United States, and for other purposes; and providing for consideration of the resolution (H. Res. 1156) expressing support for tax policies that support working families.",
-    "type": "Yea-and-Nay",
-    "u": "https://clerk.house.gov/Votes/2026111",
-    "y": "212"
-   },
-   {
-    "ch": "H",
-    "d": "2026-04-14",
-    "measure": "HR 7613",
-    "n": 110,
-    "n_": "10",
-    "q": "On Motion to Suspend the Rules and Pass, as Amended",
-    "result": "Passed",
-    "title": "ALERT Act",
-    "type": "2/3 Yea-And-Nay",
-    "u": "https://clerk.house.gov/Votes/2026110",
-    "y": "396"
    }
   ],
   "senate": [
