@@ -3522,7 +3522,7 @@
      "who": "Susan Collins"
     }
    ],
-   "fetched": "2026-12-09T21:43:05+00:00",
+   "fetched": "2026-12-10T04:12:53+00:00",
    "fns": {
     "a": {
      "src": "House Budget Committee",
@@ -3758,7 +3758,7 @@
     ],
     "t": 24
    },
-   "fetched": "2026-12-09T21:43:05+00:00",
+   "fetched": "2026-12-10T04:12:53+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -3869,7 +3869,7 @@
     ],
     "t": 24
    },
-   "fetched": "2026-12-09T21:43:05+00:00",
+   "fetched": "2026-12-10T04:12:53+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -7055,7 +7055,7 @@
     ],
     "t": 8
    },
-   "fetched": "2026-12-09T21:43:05+00:00",
+   "fetched": "2026-12-10T04:12:53+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -7366,7 +7366,7 @@
     ],
     "t": 11
    },
-   "fetched": "2026-12-09T21:43:05+00:00",
+   "fetched": "2026-12-10T04:12:53+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -9840,7 +9840,7 @@
     ],
     "t": 26
    },
-   "fetched": "2026-12-09T21:43:05+00:00",
+   "fetched": "2026-12-10T04:12:53+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -10882,7 +10882,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-09T21:43:05+00:00",
+   "fetched": "2026-12-10T04:12:53+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -12421,7 +12421,7 @@
     ],
     "t": 302
    },
-   "fetched": "2026-12-09T21:43:05+00:00",
+   "fetched": "2026-12-10T04:12:53+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -12433,7 +12433,7 @@
    "introduced": "2025-03-10",
    "latest": {
     "actionDate": "2026-12-08",
-    "text": "Passed Senate without amendment by Unanimous Consent."
+    "text": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6054)"
    },
    "num": "H.R. 1993",
    "number": 1993,
@@ -12491,7 +12491,7 @@
     {
      "ch": "S",
      "d": "2026-12-08",
-     "e": "Passed Senate without amendment by Unanimous Consent.",
+     "e": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6054)",
      "fn": "cg"
     },
     {
@@ -13910,7 +13910,7 @@
     ],
     "t": 51
    },
-   "fetched": "2026-12-09T21:43:05+00:00",
+   "fetched": "2026-12-10T04:12:53+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -15976,7 +15976,7 @@
     ],
     "t": 3
    },
-   "fetched": "2026-12-09T21:43:05+00:00",
+   "fetched": "2026-12-10T04:12:53+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -16432,7 +16432,7 @@
     ],
     "t": 16
    },
-   "fetched": "2026-12-09T21:43:05+00:00",
+   "fetched": "2026-12-10T04:12:53+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -20869,7 +20869,7 @@
     ],
     "t": 24
    },
-   "fetched": "2026-12-09T21:43:05+00:00",
+   "fetched": "2026-12-10T04:12:53+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -21303,7 +21303,7 @@
     ],
     "t": 12
    },
-   "fetched": "2026-12-09T21:43:05+00:00",
+   "fetched": "2026-12-10T04:12:53+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -21725,7 +21725,7 @@
     ],
     "t": 7
    },
-   "fetched": "2026-12-09T21:43:05+00:00",
+   "fetched": "2026-12-10T04:12:53+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -27148,7 +27148,7 @@
      "who": "Clay Higgins"
     }
    ],
-   "fetched": "2026-12-09T21:43:05+00:00",
+   "fetched": "2026-12-10T04:12:53+00:00",
    "fns": {
     "a": {
      "src": "Wikipedia",
@@ -28613,7 +28613,7 @@
     ],
     "t": 17
    },
-   "fetched": "2026-12-09T21:43:05+00:00",
+   "fetched": "2026-12-10T04:12:53+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -28953,7 +28953,7 @@
     ],
     "t": 48
    },
-   "fetched": "2026-12-09T21:43:05+00:00",
+   "fetched": "2026-12-10T04:12:53+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -29183,7 +29183,7 @@
     ],
     "t": 3
    },
-   "fetched": "2026-12-09T21:43:05+00:00",
+   "fetched": "2026-12-10T04:12:53+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -30497,7 +30497,7 @@
     ],
     "t": 10
    },
-   "fetched": "2026-12-09T21:43:05+00:00",
+   "fetched": "2026-12-10T04:12:53+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -33219,7 +33219,7 @@
      "who": "Angus King"
     }
    ],
-   "fetched": "2026-12-09T21:43:05+00:00",
+   "fetched": "2026-12-10T04:12:53+00:00",
    "fns": {
     "a": {
      "src": "Washington Times",
@@ -33465,7 +33465,7 @@
     ],
     "t": 27
    },
-   "fetched": "2026-12-09T21:43:05+00:00",
+   "fetched": "2026-12-10T04:12:53+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -33551,7 +33551,7 @@
     {
      "ch": "S",
      "d": "2026-12-08",
-     "e": "Passed Senate without amendment by Unanimous Consent.",
+     "e": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6054)",
      "fn": "cg"
     },
     {
@@ -34141,7 +34141,7 @@
     ],
     "t": 16
    },
-   "fetched": "2026-12-09T21:43:05+00:00",
+   "fetched": "2026-12-10T04:12:53+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -34226,7 +34226,7 @@
     {
      "ch": "S",
      "d": "2026-12-08",
-     "e": "Passed Senate without amendment by Unanimous Consent.",
+     "e": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6052)",
      "fn": "cg"
     },
     {
@@ -34253,7 +34253,7 @@
     ],
     "t": 7
    },
-   "fetched": "2026-12-09T21:43:05+00:00",
+   "fetched": "2026-12-10T04:12:53+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -34551,7 +34551,7 @@
     ],
     "t": 16
    },
-   "fetched": "2026-12-09T21:43:05+00:00",
+   "fetched": "2026-12-10T04:12:53+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -34635,7 +34635,7 @@
     {
      "ch": "S",
      "d": "2026-12-08",
-     "e": "Passed Senate without amendment by Unanimous Consent.",
+     "e": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6052)",
      "fn": "cg"
     },
     {
@@ -34910,7 +34910,7 @@
     ],
     "t": 8
    },
-   "fetched": "2026-12-09T21:43:05+00:00",
+   "fetched": "2026-12-10T04:12:53+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -35131,7 +35131,7 @@
     ],
     "t": 7
    },
-   "fetched": "2026-12-09T21:43:05+00:00",
+   "fetched": "2026-12-10T04:12:53+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -35243,7 +35243,7 @@
     ],
     "t": 10
    },
-   "fetched": "2026-12-09T21:43:05+00:00",
+   "fetched": "2026-12-10T04:12:53+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -35328,7 +35328,7 @@
     {
      "ch": "S",
      "d": "2026-12-08",
-     "e": "Passed Senate without amendment by Unanimous Consent.",
+     "e": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6052)",
      "fn": "cg"
     },
     {
@@ -35445,7 +35445,7 @@
     ],
     "t": 11
    },
-   "fetched": "2026-12-09T21:43:05+00:00",
+   "fetched": "2026-12-10T04:12:53+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -36932,7 +36932,7 @@
     ],
     "t": 8
    },
-   "fetched": "2026-12-09T21:43:05+00:00",
+   "fetched": "2026-12-10T04:12:53+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -37650,7 +37650,7 @@
     ],
     "t": 3
    },
-   "fetched": "2026-12-09T21:43:05+00:00",
+   "fetched": "2026-12-10T04:12:53+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -37734,7 +37734,7 @@
     {
      "ch": "S",
      "d": "2026-12-08",
-     "e": "Passed Senate without amendment by Unanimous Consent.",
+     "e": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6052)",
      "fn": "cg"
     },
     {
@@ -40283,7 +40283,7 @@
     ],
     "t": 14
    },
-   "fetched": "2026-12-09T21:43:05+00:00",
+   "fetched": "2026-12-10T04:12:53+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -51453,7 +51453,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-11-17T06:30:16+00:00",
+   "fetched": "2026-12-10T04:12:53+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -51793,7 +51793,7 @@
     ],
     "t": 13
    },
-   "fetched": "2026-11-17T06:30:16+00:00",
+   "fetched": "2026-12-10T04:12:53+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -51900,7 +51900,7 @@
     ],
     "t": 3
    },
-   "fetched": "2026-11-17T06:30:16+00:00",
+   "fetched": "2026-12-10T04:12:53+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -52303,7 +52303,7 @@
     ],
     "t": 31
    },
-   "fetched": "2026-11-17T06:30:16+00:00",
+   "fetched": "2026-12-10T04:12:53+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -52486,7 +52486,7 @@
      "who": "Dan Sullivan"
     }
    ],
-   "fetched": "2026-12-09T21:43:05+00:00",
+   "fetched": "2026-12-10T04:12:53+00:00",
    "fns": {
     "a": {
      "src": "Senate Democrats floor wrap-up",
@@ -52582,7 +52582,7 @@
      "who": "Rand Paul"
     }
    ],
-   "fetched": "2026-12-09T21:43:05+00:00",
+   "fetched": "2026-12-10T04:12:53+00:00",
    "fns": {
     "a": {
      "src": "Senate Democrats floor wrap-up",
@@ -52667,7 +52667,7 @@
     ],
     "t": 3
    },
-   "fetched": "2026-11-17T06:30:16+00:00",
+   "fetched": "2026-12-10T04:12:53+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -52807,7 +52807,7 @@
     ],
     "t": 28
    },
-   "fetched": "2026-11-17T06:30:16+00:00",
+   "fetched": "2026-12-10T04:12:53+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -52957,7 +52957,7 @@
     ],
     "t": 24
    },
-   "fetched": "2026-11-17T06:30:16+00:00",
+   "fetched": "2026-12-10T04:12:53+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -53038,7 +53038,7 @@
     ],
     "t": 3
    },
-   "fetched": "2026-11-17T06:30:16+00:00",
+   "fetched": "2026-12-10T04:12:53+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -53284,7 +53284,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-11-17T06:30:16+00:00",
+   "fetched": "2026-12-10T04:12:53+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -53412,7 +53412,7 @@
     ],
     "t": 2
    },
-   "fetched": "2026-11-17T06:30:16+00:00",
+   "fetched": "2026-12-10T04:12:53+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -53545,7 +53545,7 @@
     ],
     "t": 13
    },
-   "fetched": "2026-11-17T06:30:16+00:00",
+   "fetched": "2026-12-10T04:12:53+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -53674,7 +53674,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-11-17T06:30:16+00:00",
+   "fetched": "2026-12-10T04:12:53+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -54120,7 +54120,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-11-17T06:30:16+00:00",
+   "fetched": "2026-12-10T04:12:53+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -62304,6 +62304,12 @@
      "id": "119-hres1684",
      "num": "H.Res. 1684",
      "t": "Impeaching President Donald J. Trump for high crimes and misdemeanors."
+    },
+    {
+     "how": "other",
+     "id": "119-hconres126",
+     "num": "H. Con. Res. 126",
+     "t": "Directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove United States Armed Forces from hostilities with Iran."
     }
    ],
    "u": "https://docs.house.gov/floor/Default.aspx?date=2026-12-07",
@@ -62311,7 +62317,7 @@
   },
   "senate": []
  },
- "generatedAt": "2026-12-09T21:43:05+00:00",
+ "generatedAt": "2026-12-10T04:12:53+00:00",
  "meta": {
   "calendar": {
    "after": "2027 schedule not posted",
@@ -62617,6 +62623,105 @@
  "session": 2,
  "votes": {
   "house": [
+   {
+    "ch": "H",
+    "d": "2026-12-09",
+    "measure": "HR 11235",
+    "n": 346,
+    "n_": "126",
+    "p": {
+     "D": [
+      83,
+      125,
+      0,
+      5
+     ],
+     "I": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "R": [
+      212,
+      1,
+      0,
+      5
+     ]
+    },
+    "q": "On Motion to Suspend the Rules and Pass",
+    "result": "Passed",
+    "title": "Stop Insider Trading Act",
+    "type": "2/3 Yea-And-Nay",
+    "u": "https://clerk.house.gov/Votes/2026346",
+    "y": "296"
+   },
+   {
+    "ch": "H",
+    "d": "2026-12-09",
+    "measure": "HR 11236",
+    "n": 345,
+    "n_": "177",
+    "p": {
+     "D": [
+      86,
+      123,
+      0,
+      4
+     ],
+     "I": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "R": [
+      155,
+      54,
+      1,
+      7
+     ]
+    },
+    "q": "On Motion to Suspend the Rules and Pass",
+    "result": "Failed",
+    "title": "Banning Congressional, Presidential and Judicial Stock Trading Act",
+    "type": "2/3 Yea-And-Nay",
+    "u": "https://clerk.house.gov/Votes/2026345",
+    "y": "242"
+   },
+   {
+    "ch": "H",
+    "d": "2026-12-09",
+    "measure": "HRES 1690",
+    "n": 344,
+    "n_": "149",
+    "p": {
+     "D": [
+      18,
+      149,
+      43,
+      3
+     ],
+     "I": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "R": [
+      213,
+      0,
+      1,
+      4
+     ]
+    },
+    "q": "On Motion to Table",
+    "result": "Passed",
+    "title": "Impeaching President Donald J. Trump for high crimes and misdemeanors",
+    "type": "Yea-And-Nay",
+    "u": "https://clerk.house.gov/Votes/2026344",
+    "y": "232"
+   },
    {
     "ch": "H",
     "d": "2026-12-09",
@@ -63896,45 +64001,6 @@
     "title": "RED Tape Act",
     "type": "Yea-and-Nay",
     "u": "https://clerk.house.gov/Votes/2026117",
-    "y": "213"
-   },
-   {
-    "ch": "H",
-    "d": "2026-04-16",
-    "measure": "HR 6409",
-    "n": 116,
-    "n_": "208",
-    "q": "On Passage",
-    "result": "Passed",
-    "title": "FENCES Act",
-    "type": "Yea-and-Nay",
-    "u": "https://clerk.house.gov/Votes/2026116",
-    "y": "220"
-   },
-   {
-    "ch": "H",
-    "d": "2026-04-16",
-    "measure": "HR 6409",
-    "n": 115,
-    "n_": "215",
-    "q": "On Motion to Recommit",
-    "result": "Failed",
-    "title": "FENCES Act",
-    "type": "Yea-and-Nay",
-    "u": "https://clerk.house.gov/Votes/2026115",
-    "y": "213"
-   },
-   {
-    "ch": "H",
-    "d": "2026-04-16",
-    "measure": "HCONRES 40",
-    "n": 114,
-    "n_": "214",
-    "q": "On Agreeing to the Resolution",
-    "result": "Failed",
-    "title": "Directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove United States Armed Forces from hostilities with Iran.",
-    "type": "Yea-and-Nay",
-    "u": "https://clerk.house.gov/Votes/2026114",
     "y": "213"
    }
   ],
