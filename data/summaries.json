@@ -245,8 +245,20 @@
   "t": "This bill specifies that contracts and orders under the multiple award schedule program of the General Services Administration (GSA) may be evaluated on best value , rather than lowest overall cost, if the GSA determines that to be in the best interests of the federal government.",
   "v": "Introduced in House"
  },
+ "119-hr11235": {
+  "checked": "2026-12-10",
+  "d": "2026-12-04",
+  "t": "This bill generally prohibits the President, Vice President, Members of Congress, Supreme Court Justices, their spouses, and their dependent children from purchasing stocks and requires public notice before these individuals may sell stocks.",
+  "v": "Introduced in House"
+ },
+ "119-hr11236": {
+  "checked": "2026-12-10",
+  "d": "2026-12-04",
+  "t": "This bill generally prohibits Members of Congress, Supreme Court Justices and federal judges, the President and the Vice President, and their spouses and dependent children, as well as Cabinet and other senior federal officials, from purchasing covered investments (e.g., stocks and cryptocurrencies).",
+  "v": "Introduced in House"
+ },
  "119-hr1155": {
-  "checked": "2026-12-05",
+  "checked": "2026-12-10",
   "d": "2025-02-10",
   "t": "This bill requires the Department of the Treasury to establish procedures that allow an eligible taxpayer to elect to receive by direct deposit a replacement of a federal tax refund amount that was originally issued as a paper check and was lost or stolen.",
   "v": "Introduced in House"
@@ -264,7 +276,7 @@
   "v": "Introduced in House"
  },
  "119-hr1190": {
-  "checked": "2026-12-03",
+  "checked": "2026-12-10",
   "d": "2025-02-11",
   "t": "This bill requires the Office of the Advocate for Small Business Capital Formation within the Securities and Exchange Commission to report on issues encountered by rural-area small businesses.",
   "v": "Introduced in House"
@@ -378,10 +390,10 @@
   "v": "Public Law"
  },
  "119-hr1493": {
-  "checked": "2026-12-04",
-  "d": "2025-02-21",
-  "t": "This bill reauthorizes from FY2026-FY2030 and expands Department of Health and Human Services (HHS) programs relating to traumatic brain injuries. It also requires HHS to conduct a study and report to Congress on traumatic brain injuries.",
-  "v": "Introduced in House"
+  "checked": "2026-12-10",
+  "d": "2026-12-04",
+  "t": "This bill reauthorizes from FY2027-FY2031 and expands Department of Health and Human Services (HHS) programs relating to traumatic brain injuries. It also requires HHS to conduct a study and report to Congress on traumatic brain injuries.",
+  "v": "Passed Senate"
  },
  "119-hr1501": {
   "checked": "2026-11-17",
@@ -408,10 +420,10 @@
   "v": "Introduced in House"
  },
  "119-hr1520": {
-  "checked": "2026-11-20",
-  "d": "2025-02-24",
-  "t": "This bill expressly prohibits health care providers and other entities involved in matching donated organs with recipients from denying or restricting an individual's access to organ transplants solely on the basis of the individual's disability, except in limited circumstances.",
-  "v": "Introduced in House"
+  "checked": "2026-12-10",
+  "d": "2026-12-08",
+  "t": "The following analysis is based on draft bill text that was made available by the House of Representatives.",
+  "v": "Other Summary Version, House"
  },
  "119-hr1526": {
   "checked": "2026-11-17",
@@ -633,7 +645,7 @@
   "v": "Introduced in House"
  },
  "119-hr2001": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-10",
   "d": "2026-12-04",
   "t": "This bill reauthorizes through FY2031 grants to states for developing the dental workforce and increasing access to oral health services in designated dental health professional shortage areas. This program is administered by the Bureau of Health Workforce within the Health Resources and Services Administration.",
   "v": "Passed Senate"
@@ -795,7 +807,7 @@
   "v": "Public Law"
  },
  "119-hr2317": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-10",
   "d": "2025-03-25",
   "t": "This bill provides for the designation, conveyance, exchange, sale, or disposal of certain federal lands in Nevada.",
   "v": "Introduced in House"
@@ -814,7 +826,7 @@
   "v": "Introduced in House"
  },
  "119-hr2400": {
-  "checked": "2026-12-03",
+  "checked": "2026-12-10",
   "d": "2026-10-01",
   "t": "This bill takes approximately 557 acres of specified federal land in Shasta County, California, into trust for the benefit of the Pit River Tribe. The land, known as the Four Corners Property, is currently administered and managed by the Forest Service.",
   "v": "Passed Senate"
@@ -826,10 +838,10 @@
   "v": "Introduced in House"
  },
  "119-hr2478": {
-  "checked": "2026-12-02",
-  "d": "2025-03-27",
+  "checked": "2026-12-10",
+  "d": "2026-11-18",
   "t": "This bill establishes procedures for delaying the redemption of certain securities if an investment company or agent believes that an older individual or an individual with certain impairments has been financially exploited.",
-  "v": "Introduced in House"
+  "v": "Passed Senate"
  },
  "119-hr2481": {
   "checked": "2026-11-16",
@@ -958,7 +970,7 @@
   "v": "Introduced in House"
  },
  "119-hr2913": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-10",
   "d": "2025-04-14",
   "t": "This bill addresses the war between Russia and Ukraine by (1) providing assistance to Ukraine and certain European countries, and (2) establishing penalties for Russia and certain foreign persons (individuals and entities).",
   "v": "Introduced in House"
@@ -1006,7 +1018,7 @@
   "v": "Introduced in House"
  },
  "119-hr3015": {
-  "checked": "2026-11-17",
+  "checked": "2026-12-10",
   "d": "2025-04-24",
   "t": "This bill provides statutory authority for the National Coal Council and directs the Department of Energy to reestablish the council in accordance with the charter that was in effect on November 19, 2021. Established in 1984, the council made recommendations to DOE on matters relating to coal and the coal industry.",
   "v": "Introduced in House"
@@ -1525,7 +1537,7 @@
   "v": "Reported to House"
  },
  "119-hr4931": {
-  "checked": "2026-12-08",
+  "checked": "2026-12-10",
   "d": "2025-08-08",
   "t": "This bill allows the National Park Service (NPS) to extend long-term leases of federal property within the national parks without complying with competitive bidding requirements if the lessee entered into the lease no less than five years before the date on which the extension takes effect and is in compliance with…",
   "v": "Introduced in House"
@@ -1615,7 +1627,7 @@
   "v": "Reported to House"
  },
  "119-hr5235": {
-  "checked": "2026-12-03",
+  "checked": "2026-12-10",
   "d": "2025-09-09",
   "t": "This bill prohibits federal contract bid solicitations for contractor personnel from including minimum educational requirements unless the contracting officer justifies the requirements.",
   "v": "Introduced in House"
@@ -1669,7 +1681,7 @@
   "v": "Introduced in House"
  },
  "119-hr5349": {
-  "checked": "2026-11-16",
+  "checked": "2026-12-10",
   "d": "2025-09-15",
   "t": "This bill expands the authority of the U.S. Tax Court to issue subpoenas, authorizes the Tax Court to extend certain petition deadlines, and makes other changes related to Tax Court procedures.",
   "v": "Introduced in House"
@@ -2179,10 +2191,10 @@
   "v": "Introduced in House"
  },
  "119-hr8463": {
-  "checked": "2026-12-04",
-  "d": "2026-04-23",
-  "t": "This bill expands efforts to identify, prevent, and recover improper payments of federal funds (e.g., overpayments, underpayments, payments to ineligible recipients).",
-  "v": "Introduced in House"
+  "checked": "2026-12-10",
+  "d": "2026-12-04",
+  "t": "This bill expands the Do Not Pay system and related efforts to identify, prevent, and recover improper payments of federal funds (e.g., overpayments, underpayments, and payments to ineligible recipients). The bill also establishes security protections related to the use of federal payment systems.",
+  "v": "Passed Senate"
  },
  "119-hr8464": {
   "checked": "2026-11-17",
@@ -2317,7 +2329,7 @@
   "v": "Reported to House"
  },
  "119-hr9496": {
-  "checked": "2026-12-03",
+  "checked": "2026-12-10",
   "d": "2026-09-08",
   "t": "This bill extends certain federal tax deadlines for U.S. nationals who are unlawfully or wrongfully detained abroad or held hostage abroad and their spouses.",
   "v": "Reported to House"
@@ -2377,7 +2389,7 @@
   "v": "Public Law"
  },
  "119-hr973": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-10",
   "d": "2025-02-04",
   "t": "This bill requires the Consumer Product Safety Commission to issue a final consumer product safety rule for rechargeable lithium-ion batteries used in micromobility devices, such as electric bikes and electric scooters.",
   "v": "Introduced in House"
@@ -2442,6 +2454,12 @@
   "t": "This bill sets forth policies and authorities for FY2026 for Department of Defense (DOD) programs and activities, military construction, and the national security programs of the Department of Energy (DOE).",
   "v": "Passed House"
  },
+ "119-s1112": {
+  "checked": "2026-12-10",
+  "d": "2025-06-19",
+  "t": "This bill authorizes the Department of the Interior to acquire, by donation or exchange, approximately 6,100 acres of land or interests in land generally identified as Tracts to Include in Boundary on the map titled Big Bend National Park, Proposed Boundary Adjustment and dated November 2022.",
+  "v": "Passed Senate"
+ },
  "119-s1157": {
   "checked": "2026-12-01",
   "d": "2026-06-08",
@@ -2453,6 +2471,12 @@
   "d": "2026-04-29",
   "t": "This bill reauthorizes Title VII of the Foreign Intelligence Surveillance Act (FISA) until April 30, 2029, and expands protections related to surveillance under Section 702 of FISA.",
   "v": "Passed House"
+ },
+ "119-s1377": {
+  "checked": "2026-12-10",
+  "d": "2026-06-11",
+  "t": "This bill directs the Department of the Interior to maintain a genetically diverse herd of horses, with a population of no fewer than 150 horses, in the South Unit of Theodore Roosevelt National Park in North Dakota.",
+  "v": "Passed Senate"
  },
  "119-s1383": {
   "checked": "2026-11-17",
@@ -2526,6 +2550,12 @@
   "t": "This act revises requirements for milk provided by the National School Lunch Program of the Department of Agriculture (USDA) to allow schools to offer students whole and reduced-fat milk. The act also requires that local school food service personnel receive annual training and certification on food allergies.",
   "v": "Public Law"
  },
+ "119-s2245": {
+  "checked": "2026-12-10",
+  "d": "2026-02-26",
+  "t": "This bill reauthorizes through FY2030 the Digital Coast program managed by the National Oceanic and Atmospheric Administration (NOAA) and makes other changes to the program. Through the program, NOAA administers a digital platform with data, tools, training, and other information to support coastal management needs.",
+  "v": "Passed Senate"
+ },
  "119-s2283": {
   "checked": "2026-11-17",
   "d": "2025-07-15",
@@ -2537,6 +2567,12 @@
   "d": "2025-07-15",
   "t": "This bill sets forth policies and authorities for FY2026 for Department of Defense (DOD) programs and activities, military construction, and the national security programs of the Department of Energy (DOE). It also authorizes the Defense Nuclear Facilities Safety Board for FY2026.",
   "v": "Reported to Senate"
+ },
+ "119-s2339": {
+  "checked": "2026-12-10",
+  "d": "2026-09-28",
+  "t": "This bill reauthorizes through FY2031 programs relating to young women’s awareness of breast health and breast cancer, which are administered by the Centers for Disease Control and Prevention.",
+  "v": "Passed Senate"
  },
  "119-s2392": {
   "checked": "2026-11-17",
@@ -2580,6 +2616,18 @@
   "t": "This act prohibits states from imposing bans on marine mammal products produced by Alaska Natives.",
   "v": "Public Law"
  },
+ "119-s2563": {
+  "checked": "2026-12-10",
+  "d": "2026-03-22",
+  "t": "This bill requires the Department of Commerce and the Government Accountability Office to review and report on the global competitiveness of the United States in attracting foreign direct investment from responsible private sector entities based in trusted countries.",
+  "v": "Passed Senate"
+ },
+ "119-s257": {
+  "checked": "2026-12-10",
+  "d": "2025-06-26",
+  "t": "This bill requires the Industry and Analysis office of the International Trade Administration of the Department of Commerce to promote the resilience of critical industries and supply chains and respond to disruptions.",
+  "v": "Passed Senate"
+ },
  "119-s260": {
   "checked": "2026-11-17",
   "d": "2025-01-27",
@@ -2597,6 +2645,12 @@
   "d": "2026-02-10",
   "t": "This act permanently allows the Department of the Treasury to access certain death records maintained by the Social Security Administration (SSA) to help prevent and recover improper payments (e.g., payments to deceased individuals).",
   "v": "Public Law"
+ },
+ "119-s2754": {
+  "checked": "2026-12-10",
+  "d": "2026-09-30",
+  "t": "This bill directs the Forest Service to convey specified property and water rights in Ouray County, Colorado, to the City of Ouray, Colorado, for use as open space for recreational activities (such as fishing) at no cost to the public.",
+  "v": "Passed Senate"
  },
  "119-s2806": {
   "checked": "2026-11-17",
@@ -2634,6 +2688,12 @@
   "t": "This bill designates a trail of approximately 2,400 miles extending from Chicago, Illinois, to Santa Monica, California, as the Route 66 National Historic Trail. The trail must be administered by the Department of the Interior in a manner that respects and maintains its idiosyncratic nature.",
   "v": "Passed Senate"
  },
+ "119-s289": {
+  "checked": "2026-12-10",
+  "d": "2026-08-03",
+  "t": "This bill makes a consumer product with a concentration of sodium nitrite of 10% or greater a banned hazardous product. The restriction does not apply to specified drugs, medical devices, cosmetics, or food products.",
+  "v": "Passed Senate"
+ },
  "119-s2934": {
   "checked": "2026-12-09",
   "d": "2026-04-28",
@@ -2657,6 +2717,18 @@
   "d": "2026-09-16",
   "t": "This act adds College Station to the list of places where court must be held in the Galveston Division of the Southern District of Texas. Additionally, the act adds El Centro to the list of places where court must be held in the Southern District of California.",
   "v": "Public Law"
+ },
+ "119-s3257": {
+  "checked": "2026-12-10",
+  "d": "2026-09-24",
+  "t": "This bill requires the Federal Aviation Administration (FAA) to review and update its regulations and policies on mental health for pilots and air traffic controllers.",
+  "v": "Passed Senate"
+ },
+ "119-s3258": {
+  "checked": "2026-12-10",
+  "d": "2026-09-24",
+  "t": "This bill directs the Federal Aviation Administration (FAA) to compile, publish, and annually update a list of medications that may be safely prescribed to or purchased over the counter by pilots and air traffic controllers for the purposes of issuing a medical certification or medical clearance.",
+  "v": "Passed Senate"
  },
  "119-s3296": {
   "checked": "2026-12-01",
@@ -2706,6 +2778,12 @@
   "t": "This act requires the Architect of the Capitol to create a congressional time capsule in honor of the 250 th anniversary of the Declaration of Independence to be buried in the Capitol Visitor Center on or before July 4, 2026.",
   "v": "Public Law"
  },
+ "119-s388": {
+  "checked": "2026-12-10",
+  "d": "2026-12-03",
+  "t": "This bill allows state and local governments to apply a previous version of building codes when using predisaster hazard mitigation assistance to carry out building code activities.",
+  "v": "Passed Senate"
+ },
  "119-s3897": {
   "checked": "2026-12-09",
   "d": "2026-08-07",
@@ -2729,6 +2807,12 @@
   "d": "2025-08-14",
   "t": "This bill requires the Department of Veterans Affairs (VA) to provide quarterly budget briefings to Congress, prohibits the VA from providing specified pay incentives to senior-level employees, and establishes an office to carry out customer service initiatives of the VA.",
   "v": "Public Law"
+ },
+ "119-s432": {
+  "checked": "2026-12-10",
+  "d": "2026-11-12",
+  "t": "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as passed by the Senate.",
+  "v": "Passed Senate"
  },
  "119-s4344": {
   "checked": "2026-11-17"
@@ -2770,10 +2854,10 @@
   "v": "Passed Senate"
  },
  "119-s4668": {
-  "checked": "2026-11-16",
-  "d": "2026-06-24",
-  "t": "This bill establishes requirements for name, image, or likeness (NIL) agreements for college student athletes and provides a limited antitrust exemption for schools and conferences to pool and sell certain college sports media rights.",
-  "v": "Reported to Senate"
+  "checked": "2026-12-10",
+  "d": "2026-09-29",
+  "t": "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as passed by the Senate.",
+  "v": "Passed Senate"
  },
  "119-s4784": {
   "checked": "2026-11-17",
@@ -2817,6 +2901,12 @@
   "t": "This bill confers jurisdiction to the U.S. Court of Federal Claims for the Miami Tribe of Oklahoma's land claim arising under the Treaty of Grouseland.",
   "v": "Introduced in Senate"
  },
+ "119-s5848": {
+  "checked": "2026-12-10",
+  "d": "2026-12-04",
+  "t": "This bill makes a variety of changes to permitting requirements under the Bipartisan American Affordability and Jobs Act of 2026 , including by exempting certain services from provisions designed to make large computational load sites (e.g., data centers) pay more for electricity infrastructure.",
+  "v": "Passed Senate"
+ },
  "119-s6": {
   "checked": "2026-11-18",
   "d": "2025-01-15",
@@ -2847,6 +2937,12 @@
   "t": "This bill provides for the award of a Congressional Gold Medal to recognize the individuals and communities that provided financial and other support for the North Platte Canteen in North Platte, Nebraska, during World War II.",
   "v": "Introduced in Senate"
  },
+ "119-s675": {
+  "checked": "2026-12-10",
+  "d": "2026-06-22",
+  "t": "This bill authorizes the Department of the Interior to provide grants and loan objects to the Theodore Roosevelt Presidential Library Foundation to establish a presidential library.",
+  "v": "Passed Senate"
+ },
  "119-s723": {
   "checked": "2026-11-17",
   "d": "2026-05-04",
@@ -2876,6 +2972,12 @@
   "d": "2025-03-05",
   "t": "This bill requires the authorized monument honoring Medal of Honor recipients to be located within the Reserve (the great cross-axis of the National Mall, which generally extends from the Capitol to the Lincoln Memorial and from the White House to the Jefferson Memorial).",
   "v": "Introduced in Senate"
+ },
+ "119-s861": {
+  "checked": "2026-12-10",
+  "d": "2025-12-16",
+  "t": "This bill directs the Federal Emergency Management Agency (FEMA) to develop and establish a unified intake process and system for applicants for assistance provided by a disaster assistance agency.",
+  "v": "Passed Senate"
  },
  "119-s9": {
   "checked": "2026-11-18",
@@ -3044,6 +3146,9 @@
  },
  "119-sjres213": {
   "checked": "2026-12-06"
+ },
+ "119-sjres221": {
+  "checked": "2026-12-10"
  },
  "119-sjres26": {
   "checked": "2026-11-17",
