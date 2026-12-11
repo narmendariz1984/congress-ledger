@@ -569,7 +569,7 @@
   "119-s2245",
   "119-sjres221"
  ],
- "lastDiscovery": "2026-12-10T19:47:23+00:00",
+ "lastDiscovery": "2026-12-11T03:51:12+00:00",
  "senateBackoff": {
   "failures": 0,
   "nextTry": null
@@ -1162,7 +1162,11 @@
   "119-hr9416",
   "119-s1175",
   "119-s2666",
-  "119-s3792"
+  "119-s3792",
+  "119-hr2290",
+  "119-hr252",
+  "119-s1744",
+  "119-s2273"
  ],
  "statusRule": "killed-v2",
  "outcomeRule": "outcome-v2",
@@ -1322,97 +1326,6 @@
    "type": "2/3 Yea-And-Nay",
    "u": "https://clerk.house.gov/Votes/2026126",
    "y": "386"
-  },
-  "2026-124": {
-   "ch": "H",
-   "d": "2026-04-17",
-   "measure": "HRES 1175",
-   "n": 124,
-   "n_": "228",
-   "q": "On Agreeing to the Resolution",
-   "result": "Failed",
-   "title": "Providing for consideration of the bill (H.R. 8035) to amend the FISA Amendments Act of 2008 to extend the authorities of title VII of the Foreign Intelligence Surveillance Act of 1978 through October 20, 2027, and for other purposes.",
-   "type": "Recorded Vote",
-   "u": "https://clerk.house.gov/Votes/2026124",
-   "y": "197"
-  },
-  "2026-123": {
-   "ch": "H",
-   "d": "2026-04-17",
-   "measure": "",
-   "n": 123,
-   "n_": "220",
-   "q": "On Agreeing to the Amendment",
-   "result": "Failed",
-   "title": "",
-   "type": "Yea-and-Nay",
-   "u": "https://clerk.house.gov/Votes/2026123",
-   "y": "200"
-  },
-  "2026-122": {
-   "ch": "H",
-   "d": "2026-04-17",
-   "measure": "",
-   "n": 122,
-   "n_": "210",
-   "q": "On Ordering the Previous Question",
-   "result": "Passed",
-   "title": "",
-   "type": "Yea-and-Nay",
-   "u": "https://clerk.house.gov/Votes/2026122",
-   "y": "211"
-  },
-  "2026-121": {
-   "ch": "H",
-   "d": "2026-04-16",
-   "measure": "HRES 1156",
-   "n": 121,
-   "n_": "207",
-   "q": "On Agreeing to the Resolution",
-   "result": "Passed",
-   "title": "Expressing support for tax policies that support working families.",
-   "type": "Yea-and-Nay",
-   "u": "https://clerk.house.gov/Votes/2026121",
-   "y": "219"
-  },
-  "2026-120": {
-   "ch": "H",
-   "d": "2026-04-16",
-   "measure": "HR 1689",
-   "n": 120,
-   "n_": "204",
-   "q": "On Passage",
-   "result": "Passed",
-   "title": "To require the Secretary of Homeland Security to designate Haiti for temporary protected status.",
-   "type": "Yea-and-Nay",
-   "u": "https://clerk.house.gov/Votes/2026120",
-   "y": "224"
-  },
-  "2026-119": {
-   "ch": "H",
-   "d": "2026-04-16",
-   "measure": "HRES 965",
-   "n": 119,
-   "n_": "207",
-   "q": "On Agreeing to the Resolution",
-   "result": "Passed",
-   "title": "Providing for consideration of the bill (H.R. 1689) to require the Secretary of Homeland Security to designate Haiti for temporary protected status.",
-   "type": "Yea-and-Nay",
-   "u": "https://clerk.house.gov/Votes/2026119",
-   "y": "220"
-  },
-  "2026-118": {
-   "ch": "H",
-   "d": "2026-04-16",
-   "measure": "HR 6398",
-   "n": 118,
-   "n_": "205",
-   "q": "On Passage",
-   "result": "Passed",
-   "title": "RED Tape Act",
-   "type": "Yea-and-Nay",
-   "u": "https://clerk.house.gov/Votes/2026118",
-   "y": "222"
   },
   "2026-307": {
    "ch": "H",
@@ -2566,6 +2479,237 @@
    "y": "12",
    "n_": "343",
    "u": "https://clerk.house.gov/Votes/2026347"
+  },
+  "2026-348": {
+   "ch": "H",
+   "n": 348,
+   "p": {
+    "R": [
+     209,
+     3,
+     0,
+     6
+    ],
+    "D": [
+     2,
+     208,
+     0,
+     3
+    ],
+    "I": [
+     1,
+     0,
+     0,
+     0
+    ]
+   },
+   "d": "2026-12-10",
+   "type": "Yea-And-Nay",
+   "q": "On Ordering the Previous Question",
+   "measure": "HRES 1692",
+   "title": "Providing for consideration of the bill (S. 4668) Protect College Sports Act",
+   "result": "Passed",
+   "y": "212",
+   "n_": "211",
+   "u": "https://clerk.house.gov/Votes/2026348"
+  },
+  "2026-349": {
+   "ch": "H",
+   "n": 349,
+   "p": {
+    "R": [
+     202,
+     12,
+     0,
+     4
+    ],
+    "D": [
+     2,
+     208,
+     0,
+     3
+    ],
+    "I": [
+     1,
+     0,
+     0,
+     0
+    ]
+   },
+   "d": "2026-12-10",
+   "type": "Recorded Vote",
+   "q": "On Agreeing to the Resolution",
+   "measure": "HRES 1692",
+   "title": "Providing for consideration of the bill (S. 4668) Protect College Sports Act",
+   "result": "Failed",
+   "y": "205",
+   "n_": "220",
+   "u": "https://clerk.house.gov/Votes/2026349"
+  },
+  "2026-350": {
+   "ch": "H",
+   "n": 350,
+   "p": {
+    "R": [
+     211,
+     1,
+     0,
+     6
+    ],
+    "D": [
+     0,
+     209,
+     0,
+     4
+    ],
+    "I": [
+     1,
+     0,
+     0,
+     0
+    ]
+   },
+   "d": "2026-12-10",
+   "type": "Yea-And-Nay",
+   "q": "On Ordering the Previous Question",
+   "measure": "HRES 1691",
+   "title": "Providing for consideration of the bill (H.R. 11244) Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027, and providing for consideration of the bill (H.R. 11245) Foreign Intelligence Accountability Act",
+   "result": "Passed",
+   "y": "212",
+   "n_": "210",
+   "u": "https://clerk.house.gov/Votes/2026350"
+  },
+  "2026-351": {
+   "ch": "H",
+   "n": 351,
+   "p": {
+    "R": [
+     196,
+     14,
+     0,
+     8
+    ],
+    "D": [
+     0,
+     210,
+     0,
+     3
+    ],
+    "I": [
+     1,
+     0,
+     0,
+     0
+    ]
+   },
+   "d": "2026-12-10",
+   "type": "Recorded Vote",
+   "q": "On Agreeing to the Resolution",
+   "measure": "HRES 1691",
+   "title": "Providing for consideration of the bill (H.R. 11244) Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027, and providing for consideration of the bill (H.R. 11245) Foreign Intelligence Accountability Act",
+   "result": "Failed",
+   "y": "197",
+   "n_": "224",
+   "u": "https://clerk.house.gov/Votes/2026351"
+  },
+  "2026-352": {
+   "ch": "H",
+   "n": 352,
+   "p": {
+    "R": [
+     201,
+     8,
+     0,
+     9
+    ],
+    "D": [
+     207,
+     0,
+     0,
+     6
+    ],
+    "I": [
+     1,
+     0,
+     0,
+     0
+    ]
+   },
+   "d": "2026-12-10",
+   "type": "Yea-And-Nay",
+   "q": "On Ordering the Previous Question",
+   "measure": "HRES 1693",
+   "title": "Providing for consideration of the bill (H.R. 11270) to provide for the reform and continuation of agricultural and other programs of the Department of Agriculture through fiscal year 2031, and for other purposes",
+   "result": "Passed",
+   "y": "409",
+   "n_": "8",
+   "u": "https://clerk.house.gov/Votes/2026352"
+  },
+  "2026-353": {
+   "ch": "H",
+   "n": 353,
+   "p": {
+    "R": [
+     195,
+     17,
+     0,
+     6
+    ],
+    "D": [
+     208,
+     0,
+     0,
+     5
+    ],
+    "I": [
+     1,
+     0,
+     0,
+     0
+    ]
+   },
+   "d": "2026-12-10",
+   "type": "Recorded Vote",
+   "q": "On Agreeing to the Resolution",
+   "measure": "HRES 1693",
+   "title": "Providing for consideration of the bill (H.R. 11270) to provide for the reform and continuation of agricultural and other programs of the Department of Agriculture through fiscal year 2031, and for other purposes",
+   "result": "Passed",
+   "y": "404",
+   "n_": "17",
+   "u": "https://clerk.house.gov/Votes/2026353"
+  },
+  "2026-354": {
+   "ch": "H",
+   "n": 354,
+   "p": {
+    "R": [
+     4,
+     207,
+     0,
+     7
+    ],
+    "D": [
+     209,
+     0,
+     0,
+     4
+    ],
+    "I": [
+     0,
+     1,
+     0,
+     0
+    ]
+   },
+   "d": "2026-12-10",
+   "type": "Yea-And-Nay",
+   "q": "On Agreeing to the Resolution",
+   "measure": "HCONRES 126",
+   "title": "Directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove United States Armed Forces from hostilities with Iran",
+   "result": "Passed",
+   "y": "213",
+   "n_": "208",
+   "u": "https://clerk.house.gov/Votes/2026354"
   }
  },
  "rcSeen": {
