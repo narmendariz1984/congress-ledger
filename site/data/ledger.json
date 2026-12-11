@@ -3522,7 +3522,7 @@
      "who": "Susan Collins"
     }
    ],
-   "fetched": "2026-12-11T03:51:12+00:00",
+   "fetched": "2026-12-11T21:25:06+00:00",
    "fns": {
     "a": {
      "src": "House Budget Committee",
@@ -5306,7 +5306,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-11T03:51:12+00:00",
+   "fetched": "2026-12-11T21:25:06+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -5317,9 +5317,8 @@
    "id": "119-hr11235",
    "introduced": "2026-12-04",
    "latest": {
-    "actionDate": "2026-12-09",
-    "actionTime": "17:49:50",
-    "text": "Motion to reconsider laid on the table Agreed to without objection."
+    "actionDate": "2026-12-10",
+    "text": "Received in the Senate."
    },
    "num": "H.R. 11235",
    "number": 11235,
@@ -5359,7 +5358,7 @@
     {
      "ch": "H",
      "d": "2026-12-09",
-     "e": "On motion to suspend the rules and pass the bill Agreed to by the Yeas and Nays: (2/3 required): 296 - 126 (Roll no. 346).",
+     "e": "On motion to suspend the rules and pass the bill Agreed to by the Yeas and Nays: (2/3 required): 296 - 126 (Roll no. 346). (text: CR H6657)",
      "fn": "cg",
      "v": "296–126"
     },
@@ -5394,7 +5393,7 @@
     ],
     "t": 7
    },
-   "fetched": "2026-12-10T19:47:23+00:00",
+   "fetched": "2026-12-11T21:25:06+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -5466,22 +5465,38 @@
     ],
     "t": 3
    },
-   "fetched": "2026-12-10T19:47:23+00:00",
+   "fetched": "2026-12-11T21:25:06+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
      "t": "Bill text, actions and cosponsors.",
      "u": "https://www.congress.gov/bill/119th-congress/house-bill/1155"
+    },
+    "sig": {
+     "src": "Congress.gov, all actions",
+     "t": "2026-12-09: Signed by President.; 2026-12-09: Became Public Law No: 119-157.",
+     "u": "https://www.congress.gov/bill/119th-congress/house-bill/1155/all-actions"
     }
    },
    "id": "119-hr1155",
    "introduced": "2025-02-10",
    "latest": {
     "actionDate": "2026-12-09",
-    "text": "Signed by President."
+    "text": "Became Public Law No: 119-157."
    },
+   "law": "Pub. L. 119-157",
    "num": "H.R. 1155",
    "number": 1155,
+   "outcome": {
+    "by": "Donald Trump",
+    "d": "2026-12-09",
+    "fn": "sig",
+    "how": "signed",
+    "pp": "R",
+    "pres": "Donald Trump",
+    "v": "",
+    "where": "Signed into law"
+   },
    "passed": {
     "H": {
      "d": "2025-03-31",
@@ -5505,12 +5520,6 @@
     "v": "Introduced in House"
    },
    "timeline": [
-    {
-     "ch": "H",
-     "d": "2025-02-10",
-     "e": "Introduced in House",
-     "fn": "cg"
-    },
     {
      "ch": "H",
      "d": "2025-02-12",
@@ -5566,6 +5575,14 @@
      "d": "2026-12-04",
      "e": "Presented to President.",
      "fn": "cg"
+    },
+    {
+     "ch": "—",
+     "d": "2026-12-09",
+     "e": "Became Public Law No: 119-157.",
+     "fn": "cg",
+     "k": "win",
+     "v": "119–157"
     }
    ],
    "title": "Recovery of Stolen Checks Act",
@@ -5861,22 +5878,38 @@
     ],
     "t": 5
    },
-   "fetched": "2026-12-10T19:47:23+00:00",
+   "fetched": "2026-12-11T21:25:06+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
      "t": "Bill text, actions and cosponsors.",
      "u": "https://www.congress.gov/bill/119th-congress/house-bill/1190"
+    },
+    "sig": {
+     "src": "Congress.gov, all actions",
+     "t": "2026-12-09: Signed by President.; 2026-12-09: Became Public Law No: 119-158.",
+     "u": "https://www.congress.gov/bill/119th-congress/house-bill/1190/all-actions"
     }
    },
    "id": "119-hr1190",
    "introduced": "2025-02-11",
    "latest": {
     "actionDate": "2026-12-09",
-    "text": "Signed by President."
+    "text": "Became Public Law No: 119-158."
    },
+   "law": "Pub. L. 119-158",
    "num": "H.R. 1190",
    "number": 1190,
+   "outcome": {
+    "by": "Donald Trump",
+    "d": "2026-12-09",
+    "fn": "sig",
+    "how": "signed",
+    "pp": "R",
+    "pres": "Donald Trump",
+    "v": "",
+    "where": "Signed into law"
+   },
    "passed": {
     "H": {
      "d": "2025-06-23",
@@ -5900,12 +5933,6 @@
     "v": "Introduced in House"
    },
    "timeline": [
-    {
-     "ch": "H",
-     "d": "2025-02-11",
-     "e": "Introduced in House",
-     "fn": "cg"
-    },
     {
      "ch": "H",
      "d": "2025-05-20",
@@ -5961,6 +5988,14 @@
      "d": "2026-12-02",
      "e": "Presented to President.",
      "fn": "cg"
+    },
+    {
+     "ch": "—",
+     "d": "2026-12-09",
+     "e": "Became Public Law No: 119-158.",
+     "fn": "cg",
+     "k": "win",
+     "v": "119–158"
     }
    ],
    "title": "Expanding Access to Capital for Rural Job Creators Act",
@@ -7966,7 +8001,7 @@
     ],
     "t": 6
    },
-   "fetched": "2026-12-10T19:47:23+00:00",
+   "fetched": "2026-12-11T21:25:06+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -8058,7 +8093,7 @@
     {
      "ch": "H",
      "d": "2026-12-09",
-     "e": "On motion that the House suspend the rules and agree to the Senate amendment Agreed to by voice vote.",
+     "e": "On motion that the House suspend the rules and agree to the Senate amendment Agreed to by voice vote. (text: CR H6685-6686)",
      "fn": "cg"
     },
     {
@@ -8505,7 +8540,7 @@
     ],
     "t": 28
    },
-   "fetched": "2026-12-10T19:47:23+00:00",
+   "fetched": "2026-12-11T21:25:06+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -8517,7 +8552,7 @@
    "introduced": "2025-02-24",
    "latest": {
     "actionDate": "2026-12-09",
-    "text": "Motion by Senator Thune to refer to Senate Committee on Appropriations the House message to accompany H.R. 1520 with instructions to report back forthwith with the following amendment (SA 7053) made in Senate."
+    "text": "Motion by Senator Thune to refer to Senate Committee on Appropriations the House message to accompany H.R. 1520 with instructions to report back forthwith with the following amendment (SA 7053) made in Senate. (CR S6092)"
    },
    "num": "H.R. 1520",
    "number": 1520,
@@ -8590,7 +8625,7 @@
     {
      "ch": "S",
      "d": "2026-12-09",
-     "e": "Cloture motion on the motion to concur in the House amendment to the Senate amendment to H.R. 1520 presented in Senate.",
+     "e": "Cloture motion on the motion to concur in the House amendment to the Senate amendment to H.R. 1520 presented in Senate. (CR S6092)",
      "fn": "cg"
     },
     {
@@ -12782,7 +12817,7 @@
     ],
     "t": 9
    },
-   "fetched": "2026-12-10T19:47:23+00:00",
+   "fetched": "2026-12-11T21:25:06+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -16151,7 +16186,7 @@
     ],
     "t": 3
    },
-   "fetched": "2026-12-11T03:51:12+00:00",
+   "fetched": "2026-12-11T21:25:06+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -16728,22 +16763,38 @@
     ],
     "t": 11
    },
-   "fetched": "2026-12-10T19:47:23+00:00",
+   "fetched": "2026-12-11T21:25:06+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
      "t": "Bill text, actions and cosponsors.",
      "u": "https://www.congress.gov/bill/119th-congress/house-bill/2478"
+    },
+    "sig": {
+     "src": "Congress.gov, all actions",
+     "t": "2026-12-09: Signed by President.; 2026-12-09: Became Public Law No: 119-159.",
+     "u": "https://www.congress.gov/bill/119th-congress/house-bill/2478/all-actions"
     }
    },
    "id": "119-hr2478",
    "introduced": "2025-03-27",
    "latest": {
     "actionDate": "2026-12-09",
-    "text": "Signed by President."
+    "text": "Became Public Law No: 119-159."
    },
+   "law": "Pub. L. 119-159",
    "num": "H.R. 2478",
    "number": 2478,
+   "outcome": {
+    "by": "Donald Trump",
+    "d": "2026-12-09",
+    "fn": "sig",
+    "how": "signed",
+    "pp": "R",
+    "pres": "Donald Trump",
+    "v": "",
+    "where": "Signed into law"
+   },
    "passed": {
     "H": {
      "d": "2026-06-25",
@@ -16769,12 +16820,6 @@
     "v": "Passed Senate"
    },
    "timeline": [
-    {
-     "ch": "H",
-     "d": "2025-03-27",
-     "e": "Introduced in House",
-     "fn": "cg"
-    },
     {
      "ch": "H",
      "d": "2025-09-16",
@@ -16832,6 +16877,14 @@
      "d": "2026-12-01",
      "e": "Presented to President.",
      "fn": "cg"
+    },
+    {
+     "ch": "—",
+     "d": "2026-12-09",
+     "e": "Became Public Law No: 119-159.",
+     "fn": "cg",
+     "k": "win",
+     "v": "119–159"
     }
    ],
    "title": "Financial Exploitation Prevention Act of 2025",
@@ -19349,7 +19402,7 @@
     ],
     "t": 43
    },
-   "fetched": "2026-12-10T19:47:23+00:00",
+   "fetched": "2026-12-11T21:25:06+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -19361,7 +19414,7 @@
    "introduced": "2025-04-14",
    "latest": {
     "actionDate": "2026-12-09",
-    "text": "Motion by Senator Thune to reconsider the vote by which cloture on the motion to proceed to the measure was not invoked (Record Vote No. 300) entered in Senate."
+    "text": "Motion by Senator Thune to reconsider the vote by which cloture on the motion to proceed to the measure was not invoked (Record Vote No. 300) entered in Senate. (CR S6089-6090)"
    },
    "num": "H.R. 2913",
    "number": 2913,
@@ -19433,7 +19486,7 @@
     {
      "ch": "S",
      "d": "2026-12-09",
-     "e": "Cloture on the motion to proceed to the measure not invoked in Senate by Yea-Nay Vote. 45 - 50. Record Vote Number: 300.",
+     "e": "Cloture on the motion to proceed to the measure not invoked in Senate by Yea-Nay Vote. 45 - 50. Record Vote Number: 300. (CR S6089)",
      "fn": "cg",
      "k": "kill",
      "v": "45–50"
@@ -27337,7 +27390,7 @@
      "who": "Clay Higgins"
     }
    ],
-   "fetched": "2026-12-11T03:51:12+00:00",
+   "fetched": "2026-12-11T21:25:06+00:00",
    "fns": {
     "a": {
      "src": "Wikipedia",
@@ -28575,7 +28628,7 @@
     ],
     "t": 13
    },
-   "fetched": "2026-12-04T19:09:55+00:00",
+   "fetched": "2026-12-11T21:25:06+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -28586,8 +28639,8 @@
    "id": "119-hr4624",
    "introduced": "2025-07-23",
    "latest": {
-    "actionDate": "2026-12-03",
-    "text": "Presented to President."
+    "actionDate": "2026-12-10",
+    "text": "Signed by President."
    },
    "num": "H.R. 4624",
    "number": 4624,
@@ -28601,13 +28654,13 @@
      "how": "uc"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "Brian Jack",
     "p": "R",
     "s": "GA-3"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2026-11-19",
     "t": "This bill authorizes the establishment of private-sector Unified Boxing Organizations (UBOs) and otherwise expands the regulatory framework for professional boxing.",
@@ -30249,7 +30302,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-10T19:47:23+00:00",
+   "fetched": "2026-12-11T21:25:06+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -31868,22 +31921,38 @@
     ],
     "t": 2
    },
-   "fetched": "2026-12-10T19:47:23+00:00",
+   "fetched": "2026-12-11T21:25:06+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
      "t": "Bill text, actions and cosponsors.",
      "u": "https://www.congress.gov/bill/119th-congress/house-bill/5235"
+    },
+    "sig": {
+     "src": "Congress.gov, all actions",
+     "t": "2026-12-09: Signed by President.; 2026-12-09: Became Public Law No: 119-160.",
+     "u": "https://www.congress.gov/bill/119th-congress/house-bill/5235/all-actions"
     }
    },
    "id": "119-hr5235",
    "introduced": "2025-09-09",
    "latest": {
     "actionDate": "2026-12-09",
-    "text": "Signed by President."
+    "text": "Became Public Law No: 119-160."
    },
+   "law": "Pub. L. 119-160",
    "num": "H.R. 5235",
    "number": 5235,
+   "outcome": {
+    "by": "Donald Trump",
+    "d": "2026-12-09",
+    "fn": "sig",
+    "how": "signed",
+    "pp": "R",
+    "pres": "Donald Trump",
+    "v": "",
+    "where": "Signed into law"
+   },
    "passed": {
     "H": {
      "d": "2026-02-23",
@@ -31907,12 +31976,6 @@
     "v": "Introduced in House"
    },
    "timeline": [
-    {
-     "ch": "H",
-     "d": "2025-09-09",
-     "e": "Introduced in House",
-     "fn": "cg"
-    },
     {
      "ch": "H",
      "d": "2025-12-02",
@@ -31967,6 +32030,14 @@
      "d": "2026-12-02",
      "e": "Presented to President.",
      "fn": "cg"
+    },
+    {
+     "ch": "—",
+     "d": "2026-12-09",
+     "e": "Became Public Law No: 119-160.",
+     "fn": "cg",
+     "k": "win",
+     "v": "119–160"
     }
    ],
    "title": "Skills-Based Federal Contracting Act of 2025",
@@ -33115,7 +33186,7 @@
     ],
     "t": 13
    },
-   "fetched": "2026-12-02T22:02:23+00:00",
+   "fetched": "2026-12-11T21:25:06+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -33126,8 +33197,8 @@
    "id": "119-hr5362",
    "introduced": "2025-09-15",
    "latest": {
-    "actionDate": "2026-07-21",
-    "text": "Received in the Senate and Read twice and referred to the Committee on Veterans' Affairs."
+    "actionDate": "2026-12-10",
+    "text": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6149)"
    },
    "num": "H.R. 5362",
    "number": 5362,
@@ -33137,9 +33208,13 @@
      "how": "roll",
      "roll": 248,
      "v": "418–0"
+    },
+    "S": {
+     "d": "2026-12-10",
+     "how": "uc"
     }
    },
-   "reached": 3,
+   "reached": 4,
    "sponsor": {
     "n": "Barry Loudermilk",
     "p": "R",
@@ -33177,6 +33252,24 @@
      "e": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by the Yeas and Nays: (2/3 required): 418 - 0 (Roll no. 248).",
      "fn": "cg",
      "v": "418–0"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-10",
+     "e": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6149)",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-10",
+     "e": "Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-10",
+     "e": "Senate Committee on Veterans' Affairs discharged by Unanimous Consent.",
+     "fn": "cg"
     }
    ],
    "title": "To name the Department of Veterans Affairs multispecialty clinic in Marietta, Georgia, as the \"Colonel Michael H. Boyce Department of Veterans Affairs Multispecialty Clinic\".",
@@ -33408,7 +33501,7 @@
      "who": "Angus King"
     }
    ],
-   "fetched": "2026-12-11T03:51:12+00:00",
+   "fetched": "2026-12-11T21:25:06+00:00",
    "fns": {
     "a": {
      "src": "Washington Times",
@@ -34626,6 +34719,105 @@
    "title": "Vietnam Veterans Liver Fluke Cancer Study Act",
    "type": "hr",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/586"
+  },
+  {
+   "area": "Armed Forces and National Security",
+   "auto": true,
+   "congress": 119,
+   "cosponsors": {
+    "d": 8,
+    "i": 0,
+    "r": 3,
+    "st": [
+     "NJ"
+    ],
+    "t": 11
+   },
+   "fetched": "2026-12-11T21:25:06+00:00",
+   "fns": {
+    "cg": {
+     "src": "Congress.gov",
+     "t": "Bill text, actions and cosponsors.",
+     "u": "https://www.congress.gov/bill/119th-congress/house-bill/6007"
+    }
+   },
+   "id": "119-hr6007",
+   "introduced": "2025-11-10",
+   "latest": {
+    "actionDate": "2026-12-10",
+    "text": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6150)"
+   },
+   "num": "H.R. 6007",
+   "number": 6007,
+   "passed": {
+    "H": {
+     "d": "2026-07-15",
+     "how": "voice"
+    },
+    "S": {
+     "d": "2026-12-10",
+     "how": "uc"
+    }
+   },
+   "reached": 4,
+   "sponsor": {
+    "n": "Josh Gottheimer",
+    "p": "D",
+    "s": "NJ-5"
+   },
+   "status": "passed1",
+   "sum": {
+    "d": "2025-11-10",
+    "t": "This bill designates the community-based outpatient clinic of the Department of Veterans Affairs in Newton, New Jersey, as the Anthony “Tony” J. Gallopo VA Clinic.",
+    "v": "Introduced in House"
+   },
+   "timeline": [
+    {
+     "ch": "H",
+     "d": "2025-11-10",
+     "e": "Introduced in House",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-07-15",
+     "e": "Motion to reconsider laid on the table Agreed to without objection.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-07-15",
+     "e": "On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H4472)",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-07-15",
+     "e": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H4472)",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-10",
+     "e": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6150)",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-10",
+     "e": "Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-10",
+     "e": "Senate Committee on Veterans' Affairs discharged by Unanimous Consent.",
+     "fn": "cg"
+    }
+   ],
+   "title": "To name the Department of Veterans Affairs community-based outpatient clinic in Newton, New Jersey, as the \"Anthony 'Tony' J. Gallopo VA Clinic\".",
+   "type": "hr",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/6007"
   },
   {
    "area": "Congress",
@@ -39384,7 +39576,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-03T18:16:28+00:00",
+   "fetched": "2026-12-11T21:25:06+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -39619,7 +39811,7 @@
     ],
     "t": 87
    },
-   "fetched": "2026-12-06T09:28:07+00:00",
+   "fetched": "2026-12-11T21:25:06+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -39630,8 +39822,8 @@
    "id": "119-hr7613",
    "introduced": "2026-02-20",
    "latest": {
-    "actionDate": "2026-04-15",
-    "text": "Received in the Senate and Read twice and referred to the Committee on Commerce, Science, and Transportation."
+    "actionDate": "2026-12-10",
+    "text": "Message on Senate action sent to the House."
    },
    "num": "H.R. 7613",
    "number": 7613,
@@ -39641,9 +39833,13 @@
      "how": "roll",
      "roll": 110,
      "v": "396–10"
+    },
+    "S": {
+     "d": "2026-12-10",
+     "how": "voice"
     }
    },
-   "reached": 3,
+   "reached": 4,
    "sponsor": {
     "n": "Sam Graves",
     "p": "R",
@@ -39656,26 +39852,6 @@
     "v": "Reported to House"
    },
    "timeline": [
-    {
-     "ch": "H",
-     "d": "2026-02-20",
-     "e": "Introduced in House",
-     "fn": "cg"
-    },
-    {
-     "ch": "H",
-     "d": "2026-03-26",
-     "e": "Ordered to be Reported (Amended) by the Yeas and Nays: 53 - 0.",
-     "fn": "cg",
-     "v": "53–0"
-    },
-    {
-     "ch": "H",
-     "d": "2026-03-26",
-     "e": "Ordered to be Reported (Amended) by the Yeas and Nays: 62 - 0.",
-     "fn": "cg",
-     "v": "62–0"
-    },
     {
      "ch": "H",
      "d": "2026-03-26",
@@ -39721,9 +39897,27 @@
      "e": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 396 - 10 (Roll no. 110).",
      "fn": "cg",
      "v": "396–10"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-10",
+     "e": "Passed Senate with an amendment by Voice Vote. (text of amendment in the nature of a substitute: CR S6328-6346)",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-10",
+     "e": "Passed/agreed to in Senate: Passed Senate with an amendment by Voice Vote.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-10",
+     "e": "Senate Committee on Commerce, Science, and Transportation discharged by Unanimous Consent.",
+     "fn": "cg"
     }
    ],
-   "title": "ALERT Act",
+   "title": "ROTOR Act",
    "type": "hr",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/7613"
   },
@@ -42810,7 +43004,7 @@
     ],
     "t": 3
    },
-   "fetched": "2026-12-10T19:47:23+00:00",
+   "fetched": "2026-12-11T21:25:06+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -42902,7 +43096,7 @@
     {
      "ch": "H",
      "d": "2026-12-09",
-     "e": "On motion that the House suspend the rules and agree to the Senate amendment Agreed to by voice vote.",
+     "e": "On motion that the House suspend the rules and agree to the Senate amendment Agreed to by voice vote. (text: CR H6646-6649)",
      "fn": "cg"
     },
     {
@@ -45220,22 +45414,38 @@
     ],
     "t": 2
    },
-   "fetched": "2026-12-10T19:47:23+00:00",
+   "fetched": "2026-12-11T21:25:06+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
      "t": "Bill text, actions and cosponsors.",
      "u": "https://www.congress.gov/bill/119th-congress/house-bill/9496"
+    },
+    "sig": {
+     "src": "Congress.gov, all actions",
+     "t": "2026-12-09: Signed by President.; 2026-12-09: Became Public Law No: 119-161.",
+     "u": "https://www.congress.gov/bill/119th-congress/house-bill/9496/all-actions"
     }
    },
    "id": "119-hr9496",
    "introduced": "2026-06-29",
    "latest": {
     "actionDate": "2026-12-09",
-    "text": "Signed by President."
+    "text": "Became Public Law No: 119-161."
    },
+   "law": "Pub. L. 119-161",
    "num": "H.R. 9496",
    "number": 9496,
+   "outcome": {
+    "by": "Donald Trump",
+    "d": "2026-12-09",
+    "fn": "sig",
+    "how": "signed",
+    "pp": "R",
+    "pres": "Donald Trump",
+    "v": "",
+    "where": "Signed into law"
+   },
    "passed": {
     "H": {
      "d": "2026-09-15",
@@ -45259,12 +45469,6 @@
     "v": "Reported to House"
    },
    "timeline": [
-    {
-     "ch": "H",
-     "d": "2026-06-29",
-     "e": "Introduced in House",
-     "fn": "cg"
-    },
     {
      "ch": "H",
      "d": "2026-07-01",
@@ -45320,6 +45524,14 @@
      "d": "2026-12-02",
      "e": "Presented to President.",
      "fn": "cg"
+    },
+    {
+     "ch": "—",
+     "d": "2026-12-09",
+     "e": "Became Public Law No: 119-161.",
+     "fn": "cg",
+     "k": "win",
+     "v": "119–161"
     }
    ],
    "title": "End Tax Penalties on American Hostages Act",
@@ -46331,22 +46543,38 @@
     ],
     "t": 23
    },
-   "fetched": "2026-12-10T19:47:23+00:00",
+   "fetched": "2026-12-11T21:25:06+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
      "t": "Bill text, actions and cosponsors.",
      "u": "https://www.congress.gov/bill/119th-congress/house-bill/973"
+    },
+    "sig": {
+     "src": "Congress.gov, all actions",
+     "t": "2026-12-09: Signed by President.; 2026-12-09: Became Public Law No: 119-156.",
+     "u": "https://www.congress.gov/bill/119th-congress/house-bill/973/all-actions"
     }
    },
    "id": "119-hr973",
    "introduced": "2025-02-04",
    "latest": {
     "actionDate": "2026-12-09",
-    "text": "Signed by President."
+    "text": "Became Public Law No: 119-156."
    },
+   "law": "Pub. L. 119-156",
    "num": "H.R. 973",
    "number": 973,
+   "outcome": {
+    "by": "Donald Trump",
+    "d": "2026-12-09",
+    "fn": "sig",
+    "how": "signed",
+    "pp": "R",
+    "pres": "Donald Trump",
+    "v": "",
+    "where": "Signed into law"
+   },
    "passed": {
     "H": {
      "d": "2025-04-28",
@@ -46428,6 +46656,14 @@
      "d": "2026-12-01",
      "e": "Presented to President.",
      "fn": "cg"
+    },
+    {
+     "ch": "—",
+     "d": "2026-12-09",
+     "e": "Became Public Law No: 119-156.",
+     "fn": "cg",
+     "k": "win",
+     "v": "119–156"
     }
    ],
    "title": "Setting Consumer Standards for Lithium-Ion Batteries Act",
@@ -47394,7 +47630,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-10T19:47:23+00:00",
+   "fetched": "2026-12-11T21:25:06+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -47405,8 +47641,8 @@
    "id": "119-s1051",
    "introduced": "2025-03-13",
    "latest": {
-    "actionDate": "2026-12-09",
-    "text": "Message on House action received in Senate and at desk: House amendment to Senate bill."
+    "actionDate": "2026-12-10",
+    "text": "Message on Senate action sent to the House."
    },
    "num": "S. 1051",
    "number": 1051,
@@ -47416,7 +47652,7 @@
      "how": "voice"
     },
     "S": {
-     "d": "2025-05-22",
+     "d": "2026-12-10",
      "how": "uc"
     }
    },
@@ -47433,18 +47669,6 @@
     "v": "Passed Senate"
    },
    "timeline": [
-    {
-     "ch": "S",
-     "d": "2025-03-13",
-     "e": "Introduced in Senate",
-     "fn": "cg"
-    },
-    {
-     "ch": "S",
-     "d": "2025-05-22",
-     "e": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S3137-3138; text: CR S3137-3138)",
-     "fn": "cg"
-    },
     {
      "ch": "S",
      "d": "2025-05-22",
@@ -47493,6 +47717,18 @@
      "e": "Reported (Amended) by the Committee on Natural Resources. H. Rept. 119-923.",
      "fn": "cg",
      "v": "119–923"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-10",
+     "e": "Senate agreed to the House amendment to S. 1051 by Unanimous Consent. (CR S6132)",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-12-10",
+     "e": "Resolving differences -- Senate actions: Senate agreed to the House amendment to S. 1051 by Unanimous Consent.",
+     "fn": "cg"
     }
    ],
    "title": "Historic Greenwood District—Black Wall Street National Monument Establishment Act",
@@ -47656,7 +47892,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-10T19:47:23+00:00",
+   "fetched": "2026-12-11T21:25:06+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -47729,7 +47965,7 @@
     {
      "ch": "H",
      "d": "2026-12-09",
-     "e": "On motion to suspend the rules and pass the bill Agreed to by voice vote.",
+     "e": "On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H6712-6713)",
      "fn": "cg"
     },
     {
@@ -48009,7 +48245,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-10T19:47:23+00:00",
+   "fetched": "2026-12-11T21:25:06+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -48101,7 +48337,7 @@
     {
      "ch": "H",
      "d": "2026-12-09",
-     "e": "On motion to suspend the rules and pass the bill Agreed to by voice vote.",
+     "e": "On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H6716)",
      "fn": "cg"
     },
     {
@@ -49777,7 +50013,7 @@
     ],
     "t": 2
    },
-   "fetched": "2026-12-10T19:47:23+00:00",
+   "fetched": "2026-12-11T21:25:06+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -49857,7 +50093,7 @@
     {
      "ch": "H",
      "d": "2026-12-09",
-     "e": "On motion to suspend the rules and pass the bill Agreed to by voice vote.",
+     "e": "On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H6724)",
      "fn": "cg"
     },
     {
@@ -50131,7 +50367,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-10T19:47:23+00:00",
+   "fetched": "2026-12-11T21:25:06+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -50210,7 +50446,7 @@
     {
      "ch": "H",
      "d": "2026-12-09",
-     "e": "On motion to suspend the rules and pass the bill Agreed to by voice vote.",
+     "e": "On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H6687)",
      "fn": "cg"
     },
     {
@@ -51216,7 +51452,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-10T19:47:23+00:00",
+   "fetched": "2026-12-11T21:25:06+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -51296,7 +51532,7 @@
     {
      "ch": "H",
      "d": "2026-12-09",
-     "e": "On motion to suspend the rules and pass the bill Agreed to by voice vote.",
+     "e": "On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H6668-6669)",
      "fn": "cg"
     },
     {
@@ -51326,7 +51562,7 @@
     ],
     "t": 4
    },
-   "fetched": "2026-12-10T19:47:23+00:00",
+   "fetched": "2026-12-11T21:25:06+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -51412,7 +51648,7 @@
     {
      "ch": "H",
      "d": "2026-12-09",
-     "e": "On motion to suspend the rules and pass the bill Agreed to by voice vote.",
+     "e": "On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H6662-6665)",
      "fn": "cg"
     },
     {
@@ -51810,7 +52046,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-10T19:47:23+00:00",
+   "fetched": "2026-12-11T21:25:06+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -51889,7 +52125,7 @@
     {
      "ch": "H",
      "d": "2026-12-09",
-     "e": "On motion to suspend the rules and pass the bill Agreed to by voice vote.",
+     "e": "On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H6713-6714)",
      "fn": "cg"
     },
     {
@@ -52633,7 +52869,7 @@
     ],
     "t": 3
    },
-   "fetched": "2026-12-10T19:47:23+00:00",
+   "fetched": "2026-12-11T21:25:06+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -52713,7 +52949,7 @@
     {
      "ch": "H",
      "d": "2026-12-09",
-     "e": "On motion to suspend the rules and pass the bill Agreed to by voice vote.",
+     "e": "On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H6667)",
      "fn": "cg"
     },
     {
@@ -53254,7 +53490,7 @@
     ],
     "t": 33
    },
-   "fetched": "2026-12-10T19:47:23+00:00",
+   "fetched": "2026-12-11T21:25:06+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -53334,7 +53570,7 @@
     {
      "ch": "H",
      "d": "2026-12-09",
-     "e": "On motion to suspend the rules and pass the bill Agreed to by voice vote.",
+     "e": "On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H6693-6694)",
      "fn": "cg"
     },
     {
@@ -53374,7 +53610,7 @@
     ],
     "t": 14
    },
-   "fetched": "2026-12-10T19:47:23+00:00",
+   "fetched": "2026-12-11T21:25:06+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -53454,7 +53690,7 @@
     {
      "ch": "H",
      "d": "2026-12-09",
-     "e": "On motion to suspend the rules and pass the bill Agreed to by voice vote.",
+     "e": "On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H6695)",
      "fn": "cg"
     },
     {
@@ -53801,7 +54037,7 @@
      "who": "Dan Sullivan"
     }
    ],
-   "fetched": "2026-12-11T03:51:12+00:00",
+   "fetched": "2026-12-11T21:25:06+00:00",
    "fns": {
     "a": {
      "src": "Senate Democrats floor wrap-up",
@@ -53897,7 +54133,7 @@
      "who": "Rand Paul"
     }
    ],
-   "fetched": "2026-12-11T03:51:12+00:00",
+   "fetched": "2026-12-11T21:25:06+00:00",
    "fns": {
     "a": {
      "src": "Senate Democrats floor wrap-up",
@@ -54476,7 +54712,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-10T19:47:23+00:00",
+   "fetched": "2026-12-11T21:25:06+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -54555,7 +54791,7 @@
     {
      "ch": "H",
      "d": "2026-12-09",
-     "e": "On motion to suspend the rules and pass the bill Agreed to by voice vote.",
+     "e": "On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H6702-6703)",
      "fn": "cg"
     },
     {
@@ -55095,7 +55331,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-10T19:47:23+00:00",
+   "fetched": "2026-12-11T21:25:06+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -55106,9 +55342,8 @@
    "id": "119-s432",
    "introduced": "2025-02-05",
    "latest": {
-    "actionDate": "2026-12-09",
-    "actionTime": "19:57:53",
-    "text": "Motion to reconsider laid on the table Agreed to without objection."
+    "actionDate": "2026-12-10",
+    "text": "Message on House action received in Senate and at desk: House amendment to Senate bill."
    },
    "num": "S. 432",
    "number": 432,
@@ -55168,7 +55403,7 @@
     {
      "ch": "H",
      "d": "2026-12-09",
-     "e": "On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote.",
+     "e": "On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H6705-6706)",
      "fn": "cg"
     },
     {
@@ -55992,7 +56227,7 @@
     ],
     "t": 9
    },
-   "fetched": "2026-12-11T03:51:12+00:00",
+   "fetched": "2026-12-11T21:25:06+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -56003,9 +56238,9 @@
    "id": "119-s4668",
    "introduced": "2026-06-02",
    "latest": {
-    "actionDate": "2026-12-09",
-    "actionTime": "18:33:09",
-    "text": "Rules Committee Resolution H. Res. 1692 Reported to House. Rule provides for consideration of S. 4668 with 1 hour of general debate. Motion to recommit allowed. Bill is closed to amendments."
+    "actionDate": "2026-12-10",
+    "actionTime": "15:01:19",
+    "text": "Rule H. Res. 1692 failed passage of House."
    },
    "num": "S. 4668",
    "number": 4668,
@@ -56023,20 +56258,13 @@
     "p": "R",
     "s": "TX"
    },
-   "status": "passed1",
+   "status": "killed",
    "sum": {
     "d": "2026-09-29",
     "t": "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as passed by the Senate.",
     "v": "Passed Senate"
    },
    "timeline": [
-    {
-     "ch": "S",
-     "d": "2026-09-15",
-     "e": "Cloture on the motion to proceed to the measure invoked in Senate by Yea-Nay Vote. 74 - 24. Record Vote Number: 235. (CR S4715-4716)",
-     "fn": "cg",
-     "v": "74–24"
-    },
     {
      "ch": "S",
      "d": "2026-09-16",
@@ -56094,6 +56322,13 @@
      "d": "2026-12-09",
      "e": "Rules Committee Resolution H. Res. 1692 Reported to House. Rule provides for consideration of S. 4668 with 1 hour of general debate. Motion to recommit allowed.",
      "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-12-10",
+     "e": "Rule H. Res. 1692 failed passage of House.",
+     "fn": "cg",
+     "k": "kill"
     }
    ],
    "title": "Protect College Sports Act of 2026",
@@ -56956,7 +57191,7 @@
     ],
     "t": 13
    },
-   "fetched": "2026-12-10T19:47:23+00:00",
+   "fetched": "2026-12-11T21:25:06+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -57023,7 +57258,7 @@
     {
      "ch": "H",
      "d": "2026-12-09",
-     "e": "On motion to suspend the rules and pass the bill Agreed to by voice vote.",
+     "e": "On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H6688-6689)",
      "fn": "cg"
     },
     {
@@ -57705,7 +57940,7 @@
     ],
     "t": 2
    },
-   "fetched": "2026-12-10T19:47:23+00:00",
+   "fetched": "2026-12-11T21:25:06+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -58526,7 +58761,7 @@
     ],
     "t": 5
    },
-   "fetched": "2026-12-10T19:47:23+00:00",
+   "fetched": "2026-12-11T21:25:06+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -58605,7 +58840,7 @@
     {
      "ch": "H",
      "d": "2026-12-09",
-     "e": "On motion to suspend the rules and pass the bill Agreed to by voice vote.",
+     "e": "On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H6700-6702)",
      "fn": "cg"
     },
     {
@@ -64237,7 +64472,7 @@
   },
   "senate": []
  },
- "generatedAt": "2026-12-11T03:51:12+00:00",
+ "generatedAt": "2026-12-11T21:25:06+00:00",
  "meta": {
   "calendar": {
    "after": "2027 schedule not posted",
@@ -64543,6 +64778,39 @@
  "session": 2,
  "votes": {
   "house": [
+   {
+    "ch": "H",
+    "d": "2026-12-11",
+    "measure": "HR 11270",
+    "n": 355,
+    "n_": "43",
+    "p": {
+     "D": [
+      207,
+      0,
+      0,
+      6
+     ],
+     "I": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "R": [
+      168,
+      43,
+      0,
+      6
+     ]
+    },
+    "q": "On Passage",
+    "result": "Passed",
+    "title": "Farm, Food, and National Security Act",
+    "type": "Yea-And-Nay",
+    "u": "https://clerk.house.gov/Votes/2026355",
+    "y": "376"
+   },
    {
     "ch": "H",
     "d": "2026-12-10",
@@ -66069,22 +66337,35 @@
     "type": "2/3 Yea-And-Nay",
     "u": "https://clerk.house.gov/Votes/2026127",
     "y": "405"
-   },
-   {
-    "ch": "H",
-    "d": "2026-04-20",
-    "measure": "HR 5200",
-    "n": 126,
-    "n_": "7",
-    "q": "On Motion to Suspend the Rules and Pass",
-    "result": "Passed",
-    "title": "Emergency Reporting Act",
-    "type": "2/3 Yea-And-Nay",
-    "u": "https://clerk.house.gov/Votes/2026126",
-    "y": "386"
    }
   ],
   "senate": [
+   {
+    "ch": "S",
+    "d": "2026-12-10",
+    "issue": "SRES932",
+    "measure": "SRES932",
+    "n": 302,
+    "n_": "50",
+    "q": "On the Motion to Discharge",
+    "result": "Motion to Discharge Rejected",
+    "title": "A resolution requesting information on Venezuela's human rights practices pursuant to section 502B(c) of the Foreign Assistance Act of 1961.",
+    "u": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00302.htm",
+    "y": "46"
+   },
+   {
+    "ch": "S",
+    "d": "2026-12-10",
+    "issue": "PN127216",
+    "measure": "PN127216",
+    "n": 301,
+    "n_": "46",
+    "q": "On the Nomination",
+    "result": "Nomination Confirmed",
+    "title": "Zachary Paul West, of Oklahoma, to be United States District Judge for the Eastern District of Oklahoma",
+    "u": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00301.htm",
+    "y": "51"
+   },
    {
     "ch": "S",
     "d": "2026-12-09",
@@ -66838,32 +67119,6 @@
     "title": "A bill to protect the name, image, and likeness rights of, and provide protections for, student athletes and to promote fair competition among intercollegiate athletics, and for other purposes.",
     "u": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00243.htm",
     "y": "74"
-   },
-   {
-    "ch": "S",
-    "d": "2026-09-24",
-    "issue": "S4668",
-    "measure": "S4668",
-    "n": 242,
-    "n_": "23",
-    "q": "On the Amendment",
-    "result": "Amendment Agreed to",
-    "title": "In the nature of a substitute.",
-    "u": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00242.htm",
-    "y": "77"
-   },
-   {
-    "ch": "S",
-    "d": "2026-09-23",
-    "issue": "PN9991",
-    "measure": "PN9991",
-    "n": 241,
-    "n_": "47",
-    "q": "On the Nomination",
-    "result": "Nomination Confirmed",
-    "title": "Angela Veronica Colmenero, of Texas, to be United States District Judge for the Southern District of Texas",
-    "u": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00241.htm",
-    "y": "50"
    }
   ]
  },

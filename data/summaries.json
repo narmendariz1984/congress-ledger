@@ -1447,7 +1447,7 @@
   "v": "Reported to House"
  },
  "119-hr4624": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "d": "2026-11-19",
   "t": "This bill authorizes the establishment of private-sector Unified Boxing Organizations (UBOs) and otherwise expands the regulatory framework for professional boxing.",
   "v": "Passed Senate"
@@ -1687,7 +1687,7 @@
   "v": "Introduced in House"
  },
  "119-hr5362": {
-  "checked": "2026-11-17",
+  "checked": "2026-12-11",
   "d": "2025-09-15",
   "t": "This bill designates the multispecialty clinic of the Department of Veterans Affairs in Marietta, Georgia, as the Colonel Michael H. Boyce Department of Veterans Affairs Multispecialty Clinic or the Colonel Michael H.",
   "v": "Introduced in House"
@@ -1762,6 +1762,12 @@
   "checked": "2026-11-17",
   "d": "2025-01-21",
   "t": "This bill requires the Department of Veterans Affairs (VA) to conduct an epidemiological study and report on the prevalence of cholangiocarcinoma (bile duct cancer) in veterans who served in the Vietnam theater of operations during the Vietnam era.",
+  "v": "Introduced in House"
+ },
+ "119-hr6007": {
+  "checked": "2026-12-11",
+  "d": "2025-11-10",
+  "t": "This bill designates the community-based outpatient clinic of the Department of Veterans Affairs in Newton, New Jersey, as the Anthony “Tony” J. Gallopo VA Clinic.",
   "v": "Introduced in House"
  },
  "119-hr6019": {
@@ -2020,7 +2026,7 @@
   "v": "Introduced in House"
  },
  "119-hr7613": {
-  "checked": "2026-11-17",
+  "checked": "2026-12-11",
   "d": "2026-04-09",
   "t": "This bill addresses aviation safety by increasing requirements for aircraft tracking and communication using Automatic Dependent Surveillance-Broadcast (ADS-B) technology and expanding oversight.",
   "v": "Reported to House"
@@ -2443,7 +2449,7 @@
   "v": "Public Law"
  },
  "119-s1051": {
-  "checked": "2026-12-09",
+  "checked": "2026-12-11",
   "d": "2025-05-22",
   "t": "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as passed by the Senate.",
   "v": "Passed Senate"

@@ -567,9 +567,10 @@
   "119-s3258",
   "119-s257",
   "119-s2245",
-  "119-sjres221"
+  "119-sjres221",
+  "119-hr6007"
  ],
- "lastDiscovery": "2026-12-11T03:51:12+00:00",
+ "lastDiscovery": "2026-12-11T21:25:06+00:00",
  "senateBackoff": {
   "failures": 0,
   "nextTry": null
@@ -583,7 +584,7 @@
  },
  "rule": "recorded-vote-v3",
  "schema": 3,
- "voteDiscovery": "2026-12-10T19:47:23+00:00",
+ "voteDiscovery": "2026-12-11T21:25:06+00:00",
  "houseVotes": {
   "119-2-74": {
    "q": "On Agreeing to the Resolution",
@@ -1166,7 +1167,23 @@
   "119-hr2290",
   "119-hr252",
   "119-s1744",
-  "119-s2273"
+  "119-s2273",
+  "119-hr11245",
+  "119-hr11270",
+  "119-s1363",
+  "119-s1759",
+  "119-s2378",
+  "119-s2437",
+  "119-s252",
+  "119-s2933",
+  "119-s380",
+  "119-s4167",
+  "119-s4573",
+  "119-s4691",
+  "119-s5171",
+  "119-s5224",
+  "119-s5239",
+  "119-s736"
  ],
  "statusRule": "killed-v2",
  "outcomeRule": "outcome-v2",
@@ -1313,19 +1330,6 @@
    "type": "2/3 Yea-And-Nay",
    "u": "https://clerk.house.gov/Votes/2026127",
    "y": "405"
-  },
-  "2026-126": {
-   "ch": "H",
-   "d": "2026-04-20",
-   "measure": "HR 5200",
-   "n": 126,
-   "n_": "7",
-   "q": "On Motion to Suspend the Rules and Pass",
-   "result": "Passed",
-   "title": "Emergency Reporting Act",
-   "type": "2/3 Yea-And-Nay",
-   "u": "https://clerk.house.gov/Votes/2026126",
-   "y": "386"
   },
   "2026-307": {
    "ch": "H",
@@ -2710,6 +2714,39 @@
    "y": "213",
    "n_": "208",
    "u": "https://clerk.house.gov/Votes/2026354"
+  },
+  "2026-355": {
+   "ch": "H",
+   "n": 355,
+   "p": {
+    "R": [
+     168,
+     43,
+     0,
+     6
+    ],
+    "D": [
+     207,
+     0,
+     0,
+     6
+    ],
+    "I": [
+     1,
+     0,
+     0,
+     0
+    ]
+   },
+   "d": "2026-12-11",
+   "type": "Yea-And-Nay",
+   "q": "On Passage",
+   "measure": "HR 11270",
+   "title": "Farm, Food, and National Security Act",
+   "result": "Passed",
+   "y": "376",
+   "n_": "43",
+   "u": "https://clerk.house.gov/Votes/2026355"
   }
  },
  "rcSeen": {
