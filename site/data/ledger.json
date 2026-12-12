@@ -3522,7 +3522,7 @@
      "who": "Susan Collins"
     }
    ],
-   "fetched": "2026-12-11T21:25:06+00:00",
+   "fetched": "2026-12-12T04:15:37+00:00",
    "fns": {
     "a": {
      "src": "House Budget Committee",
@@ -16186,7 +16186,7 @@
     ],
     "t": 3
    },
-   "fetched": "2026-12-11T21:25:06+00:00",
+   "fetched": "2026-12-12T04:15:37+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -27390,7 +27390,7 @@
      "who": "Clay Higgins"
     }
    ],
-   "fetched": "2026-12-11T21:25:06+00:00",
+   "fetched": "2026-12-12T04:15:37+00:00",
    "fns": {
     "a": {
      "src": "Wikipedia",
@@ -28628,22 +28628,38 @@
     ],
     "t": 13
    },
-   "fetched": "2026-12-11T21:25:06+00:00",
+   "fetched": "2026-12-12T04:15:37+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
      "t": "Bill text, actions and cosponsors.",
      "u": "https://www.congress.gov/bill/119th-congress/house-bill/4624"
+    },
+    "sig": {
+     "src": "Congress.gov, all actions",
+     "t": "2026-12-10: Signed by President.; 2026-12-10: Became Public Law No: 119-162.",
+     "u": "https://www.congress.gov/bill/119th-congress/house-bill/4624/all-actions"
     }
    },
    "id": "119-hr4624",
    "introduced": "2025-07-23",
    "latest": {
     "actionDate": "2026-12-10",
-    "text": "Signed by President."
+    "text": "Became Public Law No: 119-162."
    },
+   "law": "Pub. L. 119-162",
    "num": "H.R. 4624",
    "number": 4624,
+   "outcome": {
+    "by": "Donald Trump",
+    "d": "2026-12-10",
+    "fn": "sig",
+    "how": "signed",
+    "pp": "R",
+    "pres": "Donald Trump",
+    "v": "",
+    "where": "Signed into law"
+   },
    "passed": {
     "H": {
      "d": "2026-11-30",
@@ -28667,12 +28683,6 @@
     "v": "Passed Senate"
    },
    "timeline": [
-    {
-     "ch": "H",
-     "d": "2026-03-24",
-     "e": "Motion to reconsider laid on the table Agreed to without objection.",
-     "fn": "cg"
-    },
     {
      "ch": "H",
      "d": "2026-03-24",
@@ -28726,6 +28736,14 @@
      "d": "2026-12-03",
      "e": "Presented to President.",
      "fn": "cg"
+    },
+    {
+     "ch": "—",
+     "d": "2026-12-10",
+     "e": "Became Public Law No: 119-162.",
+     "fn": "cg",
+     "k": "win",
+     "v": "119–162"
     }
    ],
    "title": "Muhammad Ali American Boxing Revival Act of 2026",
@@ -33501,7 +33519,7 @@
      "who": "Angus King"
     }
    ],
-   "fetched": "2026-12-11T21:25:06+00:00",
+   "fetched": "2026-12-12T04:15:37+00:00",
    "fns": {
     "a": {
      "src": "Washington Times",
@@ -39576,7 +39594,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-11T21:25:06+00:00",
+   "fetched": "2026-12-12T04:15:37+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -41776,7 +41794,7 @@
     ],
     "t": 3
    },
-   "fetched": "2026-12-09T12:51:17+00:00",
+   "fetched": "2026-12-12T04:15:37+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -47069,7 +47087,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-11-17T06:30:16+00:00",
+   "fetched": "2026-12-12T04:15:37+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -48121,7 +48139,7 @@
     ],
     "t": 20
    },
-   "fetched": "2026-11-17T06:30:16+00:00",
+   "fetched": "2026-12-12T04:15:37+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -48365,7 +48383,7 @@
     ],
     "t": 2
    },
-   "fetched": "2026-11-17T06:30:16+00:00",
+   "fetched": "2026-12-12T04:15:37+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -54037,7 +54055,7 @@
      "who": "Dan Sullivan"
     }
    ],
-   "fetched": "2026-12-11T21:25:06+00:00",
+   "fetched": "2026-12-12T04:15:37+00:00",
    "fns": {
     "a": {
      "src": "Senate Democrats floor wrap-up",
@@ -54133,7 +54151,7 @@
      "who": "Rand Paul"
     }
    ],
-   "fetched": "2026-12-11T21:25:06+00:00",
+   "fetched": "2026-12-12T04:15:37+00:00",
    "fns": {
     "a": {
      "src": "Senate Democrats floor wrap-up",
@@ -56126,7 +56144,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-09T12:51:17+00:00",
+   "fetched": "2026-12-12T04:15:37+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -56858,7 +56876,7 @@
     ],
     "t": 2
    },
-   "fetched": "2026-11-17T06:33:11+00:00",
+   "fetched": "2026-12-12T04:15:37+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -57311,7 +57329,7 @@
     ],
     "t": 50
    },
-   "fetched": "2026-11-17T06:33:11+00:00",
+   "fetched": "2026-12-12T04:15:37+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -57402,7 +57420,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-11-17T06:33:11+00:00",
+   "fetched": "2026-12-12T04:15:37+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -57531,7 +57549,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-11-17T06:33:11+00:00",
+   "fetched": "2026-12-12T04:15:37+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -57661,7 +57679,7 @@
     ],
     "t": 2
    },
-   "fetched": "2026-11-17T06:33:11+00:00",
+   "fetched": "2026-12-12T04:15:37+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -58065,7 +58083,7 @@
     ],
     "t": 3
    },
-   "fetched": "2026-11-17T06:33:11+00:00",
+   "fetched": "2026-12-12T04:15:37+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -58343,7 +58361,7 @@
     ],
     "t": 4
    },
-   "fetched": "2026-11-17T06:33:11+00:00",
+   "fetched": "2026-12-12T04:15:37+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -58478,7 +58496,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-11-17T06:33:11+00:00",
+   "fetched": "2026-12-12T04:15:37+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -58623,7 +58641,7 @@
     ],
     "t": 13
    },
-   "fetched": "2026-11-17T06:33:11+00:00",
+   "fetched": "2026-12-12T04:15:37+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -58892,7 +58910,7 @@
     ],
     "t": 44
    },
-   "fetched": "2026-11-17T06:33:11+00:00",
+   "fetched": "2026-12-12T04:15:37+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -59096,7 +59114,7 @@
     ],
     "t": 4
    },
-   "fetched": "2026-11-17T06:33:11+00:00",
+   "fetched": "2026-12-12T04:15:37+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -59240,7 +59258,7 @@
     ],
     "t": 11
    },
-   "fetched": "2026-11-17T06:33:11+00:00",
+   "fetched": "2026-12-12T04:15:37+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -59553,7 +59571,7 @@
     ],
     "t": 2
    },
-   "fetched": "2026-11-17T06:33:11+00:00",
+   "fetched": "2026-12-12T04:15:37+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -59772,7 +59790,7 @@
     ],
     "t": 9
    },
-   "fetched": "2026-11-17T06:33:11+00:00",
+   "fetched": "2026-12-12T04:15:37+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -59838,7 +59856,7 @@
     ],
     "t": 6
    },
-   "fetched": "2026-11-17T06:33:11+00:00",
+   "fetched": "2026-12-12T04:15:37+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -64472,7 +64490,7 @@
   },
   "senate": []
  },
- "generatedAt": "2026-12-11T21:25:06+00:00",
+ "generatedAt": "2026-12-12T04:15:37+00:00",
  "meta": {
   "calendar": {
    "after": "2027 schedule not posted",

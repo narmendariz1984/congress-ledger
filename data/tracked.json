@@ -570,7 +570,7 @@
   "119-sjres221",
   "119-hr6007"
  ],
- "lastDiscovery": "2026-12-11T21:25:06+00:00",
+ "lastDiscovery": "2026-12-12T04:15:37+00:00",
  "senateBackoff": {
   "failures": 0,
   "nextTry": null
@@ -580,7 +580,7 @@
   "since": "2025-01-03",
   "queued": "2026-11-17T06:18:57+00:00",
   "reason": "re-download for cosponsor names",
-  "finished": "2026-12-10T19:47:23+00:00"
+  "finished": "2026-12-12T04:15:37+00:00"
  },
  "rule": "recorded-vote-v3",
  "schema": 3,
@@ -1169,7 +1169,6 @@
   "119-s1744",
   "119-s2273",
   "119-hr11245",
-  "119-hr11270",
   "119-s1363",
   "119-s1759",
   "119-s2378",
@@ -1183,7 +1182,10 @@
   "119-s5171",
   "119-s5224",
   "119-s5239",
-  "119-s736"
+  "119-s736",
+  "119-hr11270",
+  "119-hr248",
+  "119-s71"
  ],
  "statusRule": "killed-v2",
  "outcomeRule": "outcome-v2",
