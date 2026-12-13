@@ -257,6 +257,12 @@
   "t": "This bill generally prohibits Members of Congress, Supreme Court Justices and federal judges, the President and the Vice President, and their spouses and dependent children, as well as Cabinet and other senior federal officials, from purchasing covered investments (e.g., stocks and cryptocurrencies).",
   "v": "Introduced in House"
  },
+ "119-hr11270": {
+  "checked": "2026-12-12",
+  "d": "2026-12-09",
+  "t": "This bill (commonly known as the farm bill) reauthorizes through FY2031 and modifies Department of Agriculture programs that address commodity support, conservation, trade and international food aid, nutrition assistance, farm credit, rural development, research and extension activities, forestry, energy…",
+  "v": "Introduced in House"
+ },
  "119-hr1155": {
   "checked": "2026-12-10",
   "d": "2025-02-10",
@@ -414,13 +420,13 @@
   "v": "Introduced in House"
  },
  "119-hr152": {
-  "checked": "2026-11-18",
+  "checked": "2026-12-12",
   "d": "2025-01-03",
   "t": "This bill requires the Federal Emergency Management Agency (FEMA) to streamline disaster information collection, convene a working group on preliminary damage assessments, and provide a report to Congress.",
   "v": "Introduced in House"
  },
  "119-hr1520": {
-  "checked": "2026-12-10",
+  "checked": "2026-12-12",
   "d": "2026-12-08",
   "t": "The following analysis is based on draft bill text that was made available by the House of Representatives.",
   "v": "Other Summary Version, House"
@@ -459,6 +465,12 @@
   "checked": "2026-11-17",
   "d": "2025-02-26",
   "t": "This bill directs the Department of Homeland Security (DHS) to submit a report to Congress on the department's efforts to prevent, deter, and respond to vehicular terrorism (i.e., an action that utilizes automotive transportation to commit terrorism).",
+  "v": "Introduced in House"
+ },
+ "119-hr1612": {
+  "checked": "2026-12-12",
+  "d": "2025-02-26",
+  "t": "This bill adds specified lands to the Flatside Wilderness in the Ouachita National Forest in Arkansas. The bill also redesignates the wilderness as the Flatside-Bethune Wilderness.",
   "v": "Introduced in House"
  },
  "119-hr164": {
@@ -762,6 +774,12 @@
   "checked": "2026-11-17",
   "d": "2025-03-21",
   "t": "This bill directs the General Services Administration to establish a program under which a federal law enforcement officer may purchase a retired firearm from the agency that issued the firearm to the officer.",
+  "v": "Introduced in House"
+ },
+ "119-hr226": {
+  "checked": "2026-12-12",
+  "d": "2025-01-07",
+  "t": "This bill takes specified lands and easements in Monroe County, Tennessee, into trust for the use and benefit of the Eastern Band of Cherokee Indians. These lands include the Sequoyah Museum, the Chota Memorial, the Tanasi Memorial, and land to provide support for these properties and cultural programs.",
   "v": "Introduced in House"
  },
  "119-hr2262": {
@@ -1341,6 +1359,12 @@
  "119-hr4275": {
   "checked": "2026-11-17"
  },
+ "119-hr4284": {
+  "checked": "2026-12-12",
+  "d": "2026-01-14",
+  "t": "This bill authorizes the Forest Service to convey, without a payment or exchange in land, a cemetery to a state government, local government, Indian tribe, or certain community land grant that has a bona fide interest or historic claim to the cemetery.",
+  "v": "Reported to House"
+ },
  "119-hr4294": {
   "checked": "2026-11-17",
   "d": "2026-02-23",
@@ -1403,6 +1427,12 @@
   "d": "2026-01-20",
   "t": "This act establishes conditions under which a veteran's individualized vocational rehabilitation plan (under the Veteran Readiness and Employment program) must be redeveloped. The program provides job training and employment-related services to veterans with service-connected disabilities.",
   "v": "Public Law"
+ },
+ "119-hr4463": {
+  "checked": "2026-12-12",
+  "d": "2026-04-02",
+  "t": "This bill revises tribal membership requirements for the Catawba Indian Nation (a tribe in South Carolina).",
+  "v": "Reported to House"
  },
  "119-hr4464": {
   "checked": "2026-11-20",
@@ -1885,7 +1915,7 @@
   "v": "Public Law"
  },
  "119-hr6504": {
-  "checked": "2026-11-17",
+  "checked": "2026-12-12",
   "d": "2025-12-30",
   "t": "This bill extends through December 31, 2028, the special duty-free rules for various apparel products imported from Haiti, including the duty-free treatment provided for a limited amount (referred to as tariff preference levels) of certain apparel products assembled in and imported from Haiti.",
   "v": "Reported to House"
@@ -1903,6 +1933,12 @@
   "checked": "2026-12-09",
   "d": "2025-12-17",
   "t": "This bill designates the facility of the United States Postal Service located at 417 West 7th Street in Columbia, Tennessee, as the \"Pharmacist's Mate First Class John Harlan Willis Post Office Building\".",
+  "v": "Introduced in House"
+ },
+ "119-hr6869": {
+  "checked": "2026-12-12",
+  "d": "2025-12-18",
+  "t": "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as introduced.",
   "v": "Introduced in House"
  },
  "119-hr692": {
@@ -2032,7 +2068,7 @@
   "v": "Reported to House"
  },
  "119-hr7618": {
-  "checked": "2026-11-16",
+  "checked": "2026-12-12",
   "d": "2026-05-20",
   "t": "This bill extends through FY2036 three National Park Service (NPS) grant programs that preserve U.S. battlefields and requires the NPS to study additional sites for potential preservation.",
   "v": "Reported to House"
@@ -2101,6 +2137,12 @@
   "checked": "2026-11-17",
   "d": "2026-05-26",
   "t": "This bill requires the Department of Education (ED) to establish an identity fraud detection system for the Free Application for Federal Student Aid (FAFSA).",
+  "v": "Reported to House"
+ },
+ "119-hr7954": {
+  "checked": "2026-12-12",
+  "d": "2026-10-29",
+  "t": "This bill directs the Department of the Interior to work with Indian Tribes and tribal organizations to develop and promote tribal ownership and management of buffalo and buffalo habitat on Indian lands.",
   "v": "Reported to House"
  },
  "119-hr7959": {
@@ -2311,7 +2353,7 @@
   "v": "Reported to House"
  },
  "119-hr9237": {
-  "checked": "2026-11-19",
+  "checked": "2026-12-12",
   "d": "2026-06-10",
   "t": "This bill addresses veterans’ benefits, health care, counseling, Department of Veterans Affairs (VA) personnel, VA infrastructure, and the Veterans Community Care Program (VCCP).",
   "v": "Introduced in House"
@@ -2328,11 +2370,23 @@
   "t": "The bill requires state utility regulators and nonregulated utilities to consider implementing a standard to hold certain large-load customers responsible for the costs associated with any generation, transmission, or distribution upgrade of electric service necessary to serve such customers.",
   "v": "Reported to House"
  },
+ "119-hr9416": {
+  "checked": "2026-12-12",
+  "d": "2026-06-24",
+  "t": "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as introduced. Ocmulgee Mounds National Park Redesignation Act This bill redesignates the Ocmulgee Mounds National Historical Park in Georgia as the Ocmulgee Mounds National Park.",
+  "v": "Introduced in House"
+ },
  "119-hr9436": {
   "checked": "2026-11-17",
   "d": "2026-08-27",
   "t": "This bill extends the deadline from 2028 to 2035 for the National Marine Fisheries Service to issue new regulations that protect the endangered Atlantic large whale from certain lobster and crab fishing gear.",
   "v": "Reported to House"
+ },
+ "119-hr9489": {
+  "checked": "2026-12-12",
+  "d": "2026-06-25",
+  "t": "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as introduced.",
+  "v": "Introduced in House"
  },
  "119-hr9496": {
   "checked": "2026-12-10",
@@ -2992,7 +3046,7 @@
   "v": "Introduced in Senate"
  },
  "119-s921": {
-  "checked": "2026-12-08",
+  "checked": "2026-12-12",
   "d": "2026-03-24",
   "t": "This bill requires the Substance Abuse and Mental Health Services Administration (SAMHSA) to complete a study and issue guidance on hospital emergency departments testing for fentanyl or fentanyl-related substances when a patient is experiencing an overdose.",
   "v": "Passed Senate"
