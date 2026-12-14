@@ -3522,7 +3522,7 @@
      "who": "Susan Collins"
     }
    ],
-   "fetched": "2026-12-14T01:00:13+00:00",
+   "fetched": "2026-12-14T15:43:21+00:00",
    "fns": {
     "a": {
      "src": "House Budget Committee",
@@ -8667,7 +8667,7 @@
     ],
     "t": 28
    },
-   "fetched": "2026-12-14T01:00:13+00:00",
+   "fetched": "2026-12-14T15:43:21+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -8678,8 +8678,8 @@
    "id": "119-hr1520",
    "introduced": "2025-02-24",
    "latest": {
-    "actionDate": "2026-12-11",
-    "text": "Presented to President."
+    "actionDate": "2026-12-12",
+    "text": "Signed by President."
    },
    "num": "H.R. 1520",
    "number": 1520,
@@ -8693,13 +8693,13 @@
      "how": "uc"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "Kat Cammack",
     "p": "R",
     "s": "FL-3"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2026-12-08",
     "t": "The following analysis is based on draft bill text that was made available by the House of Representatives.",
@@ -16402,7 +16402,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-10T19:47:23+00:00",
+   "fetched": "2026-12-14T15:43:21+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -16523,7 +16523,7 @@
     ],
     "t": 3
    },
-   "fetched": "2026-12-14T01:00:13+00:00",
+   "fetched": "2026-12-14T15:43:21+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -27845,7 +27845,7 @@
      "who": "Clay Higgins"
     }
    ],
-   "fetched": "2026-12-14T01:00:13+00:00",
+   "fetched": "2026-12-14T15:43:21+00:00",
    "fns": {
     "a": {
      "src": "Wikipedia",
@@ -32650,7 +32650,7 @@
     ],
     "t": 2
    },
-   "fetched": "2026-12-04T19:09:55+00:00",
+   "fetched": "2026-12-14T15:43:21+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -34093,7 +34093,7 @@
      "who": "Angus King"
     }
    ],
-   "fetched": "2026-12-14T01:00:13+00:00",
+   "fetched": "2026-12-14T15:43:21+00:00",
    "fns": {
     "a": {
      "src": "Washington Times",
@@ -43724,7 +43724,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-04T19:09:55+00:00",
+   "fetched": "2026-12-14T15:43:21+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -55151,7 +55151,7 @@
      "who": "Dan Sullivan"
     }
    ],
-   "fetched": "2026-12-14T01:00:13+00:00",
+   "fetched": "2026-12-14T15:43:21+00:00",
    "fns": {
     "a": {
      "src": "Senate Democrats floor wrap-up",
@@ -55247,7 +55247,7 @@
      "who": "Rand Paul"
     }
    ],
-   "fetched": "2026-12-14T01:00:13+00:00",
+   "fetched": "2026-12-14T15:43:21+00:00",
    "fns": {
     "a": {
      "src": "Senate Democrats floor wrap-up",
@@ -60463,7 +60463,7 @@
     ],
     "t": 39
    },
-   "fetched": "2026-11-17T06:33:11+00:00",
+   "fetched": "2026-12-14T15:43:21+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -60610,7 +60610,7 @@
     ],
     "t": 4
    },
-   "fetched": "2026-11-17T06:33:11+00:00",
+   "fetched": "2026-12-14T15:43:21+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -61323,7 +61323,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-11-17T06:33:11+00:00",
+   "fetched": "2026-12-14T15:43:21+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -61383,7 +61383,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-11-17T06:33:11+00:00",
+   "fetched": "2026-12-14T15:43:21+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -61515,7 +61515,7 @@
     ],
     "t": 2
    },
-   "fetched": "2026-11-17T06:33:11+00:00",
+   "fetched": "2026-12-14T15:43:21+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -61575,7 +61575,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-11-17T06:33:11+00:00",
+   "fetched": "2026-12-14T15:43:21+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -62224,7 +62224,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-11-17T06:33:11+00:00",
+   "fetched": "2026-12-14T15:43:21+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -62284,7 +62284,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-11-17T06:33:11+00:00",
+   "fetched": "2026-12-14T15:43:21+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -62346,7 +62346,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-11-17T06:33:11+00:00",
+   "fetched": "2026-12-14T15:43:21+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -62413,7 +62413,7 @@
     ],
     "t": 8
    },
-   "fetched": "2026-11-17T06:33:11+00:00",
+   "fetched": "2026-12-14T15:43:21+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -62487,7 +62487,7 @@
     ],
     "t": 15
    },
-   "fetched": "2026-11-17T06:33:11+00:00",
+   "fetched": "2026-12-14T15:43:21+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -62564,7 +62564,7 @@
     ],
     "t": 21
    },
-   "fetched": "2026-11-17T06:33:11+00:00",
+   "fetched": "2026-12-14T15:43:21+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -62643,7 +62643,7 @@
     ],
     "t": 17
    },
-   "fetched": "2026-11-17T06:33:11+00:00",
+   "fetched": "2026-12-14T15:43:21+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -63129,7 +63129,7 @@
     ],
     "t": 14
    },
-   "fetched": "2026-11-17T06:33:11+00:00",
+   "fetched": "2026-12-14T15:43:21+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -64129,7 +64129,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-11-17T06:33:11+00:00",
+   "fetched": "2026-12-14T15:43:21+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -64200,7 +64200,7 @@
     ],
     "t": 5
    },
-   "fetched": "2026-11-17T06:33:11+00:00",
+   "fetched": "2026-12-14T15:43:21+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -64445,7 +64445,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-11-17T06:33:11+00:00",
+   "fetched": "2026-12-14T15:43:21+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -64758,7 +64758,7 @@
     ],
     "t": 10
    },
-   "fetched": "2026-11-17T06:33:11+00:00",
+   "fetched": "2026-12-14T15:43:21+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -64861,7 +64861,7 @@
     ],
     "t": 37
    },
-   "fetched": "2026-11-17T06:33:11+00:00",
+   "fetched": "2026-12-14T15:43:21+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -64944,7 +64944,7 @@
     ],
     "t": 8
    },
-   "fetched": "2026-11-17T06:33:11+00:00",
+   "fetched": "2026-12-14T15:43:21+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -65023,7 +65023,7 @@
     ],
     "t": 43
    },
-   "fetched": "2026-11-17T06:33:11+00:00",
+   "fetched": "2026-12-14T15:43:21+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -65094,7 +65094,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-11-17T06:33:11+00:00",
+   "fetched": "2026-12-14T15:43:21+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -65172,7 +65172,7 @@
     ],
     "t": 6
    },
-   "fetched": "2026-11-17T06:33:11+00:00",
+   "fetched": "2026-12-14T15:43:21+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -65265,7 +65265,7 @@
     ],
     "t": 18
    },
-   "fetched": "2026-11-17T06:33:11+00:00",
+   "fetched": "2026-12-14T15:43:21+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -65414,7 +65414,7 @@
     ],
     "t": 30
    },
-   "fetched": "2026-11-17T06:33:11+00:00",
+   "fetched": "2026-12-14T15:43:21+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -65588,7 +65588,7 @@
    }
   ]
  },
- "generatedAt": "2026-12-14T01:00:13+00:00",
+ "generatedAt": "2026-12-14T15:43:21+00:00",
  "meta": {
   "calendar": {
    "after": "2027 schedule not posted",
@@ -67458,6 +67458,58 @@
   "senate": [
    {
     "ch": "S",
+    "d": "2026-12-11",
+    "issue": "PN1478",
+    "measure": "PN1478",
+    "n": 306,
+    "n_": "41",
+    "q": "On the Cloture Motion",
+    "result": "Cloture Motion Agreed to",
+    "title": "James Cody Hiland, of Arkansas, to be United States Circuit Judge for the Eighth Circuit",
+    "u": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00306.htm",
+    "y": "51"
+   },
+   {
+    "ch": "S",
+    "d": "2026-12-11",
+    "issue": "HR1520",
+    "measure": "HR1520",
+    "n": 305,
+    "n_": "14",
+    "q": "On the Motion",
+    "result": "Motion Agreed to",
+    "title": "A bill to prohibit discrimination on the basis of mental or physical disability in cases of organ transplants.",
+    "u": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00305.htm",
+    "y": "82"
+   },
+   {
+    "ch": "S",
+    "d": "2026-12-11",
+    "issue": "HR1520",
+    "measure": "HR1520",
+    "n": 304,
+    "n_": "25",
+    "q": "On the Motion",
+    "result": "Motion Agreed to",
+    "title": "A bill to prohibit discrimination on the basis of mental or physical disability in cases of organ transplants.",
+    "u": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00304.htm",
+    "y": "70"
+   },
+   {
+    "ch": "S",
+    "d": "2026-12-11",
+    "issue": "HR1520",
+    "measure": "HR1520",
+    "n": 303,
+    "n_": "14",
+    "q": "On the Cloture Motion",
+    "result": "Cloture Motion Agreed to",
+    "title": "A bill to prohibit discrimination on the basis of mental or physical disability in cases of organ transplants.",
+    "u": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00303.htm",
+    "y": "85"
+   },
+   {
+    "ch": "S",
     "d": "2026-12-10",
     "issue": "SRES932",
     "measure": "SRES932",
@@ -68183,58 +68235,6 @@
     "title": "To limit price increases for college athletics tickets.",
     "u": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00247.htm",
     "y": "42"
-   },
-   {
-    "ch": "S",
-    "d": "2026-09-28",
-    "issue": "S4668",
-    "measure": "S4668",
-    "n": 246,
-    "n_": "94",
-    "q": "On the Amendment",
-    "result": "Amendment Rejected",
-    "title": "To improve the bill.",
-    "u": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00246.htm",
-    "y": "1"
-   },
-   {
-    "ch": "S",
-    "d": "2026-09-28",
-    "issue": "S4668",
-    "measure": "S4668",
-    "n": 245,
-    "n_": "1",
-    "q": "On the Amendment",
-    "result": "Amendment Agreed to",
-    "title": "To modify the provision relating to the relationship of this Act to existing law.",
-    "u": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00245.htm",
-    "y": "96"
-   },
-   {
-    "ch": "S",
-    "d": "2026-09-24",
-    "issue": "HCONRES89",
-    "measure": "HCONRES89",
-    "n": 244,
-    "n_": "50",
-    "q": "On the Concurrent Resolution",
-    "result": "Concurrent Resolution Rejected",
-    "title": "A concurrent resolution directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove United States Armed Forces from hostilities with Iran.",
-    "u": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00244.htm",
-    "y": "49"
-   },
-   {
-    "ch": "S",
-    "d": "2026-09-24",
-    "issue": "S4668",
-    "measure": "S4668",
-    "n": 243,
-    "n_": "25",
-    "q": "On the Cloture Motion",
-    "result": "Cloture Motion Agreed to",
-    "title": "A bill to protect the name, image, and likeness rights of, and provide protections for, student athletes and to promote fair competition among intercollegiate athletics, and for other purposes.",
-    "u": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00243.htm",
-    "y": "74"
    }
   ]
  },
