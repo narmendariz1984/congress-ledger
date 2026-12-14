@@ -579,7 +579,7 @@
   "119-hr9416",
   "119-hr9489"
  ],
- "lastDiscovery": "2026-12-13T03:17:55+00:00",
+ "lastDiscovery": "2026-12-14T01:00:13+00:00",
  "senateBackoff": {
   "failures": 0,
   "nextTry": null
@@ -593,7 +593,7 @@
  },
  "rule": "recorded-vote-v3",
  "schema": 3,
- "voteDiscovery": "2026-12-13T03:17:55+00:00",
+ "voteDiscovery": "2026-12-14T01:00:13+00:00",
  "houseVotes": {
   "119-2-74": {
    "q": "On Agreeing to the Resolution",
