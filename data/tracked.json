@@ -579,7 +579,7 @@
   "119-hr9416",
   "119-hr9489"
  ],
- "lastDiscovery": "2026-12-14T15:43:21+00:00",
+ "lastDiscovery": "2026-12-15T05:40:03+00:00",
  "senateBackoff": {
   "failures": 0,
   "nextTry": null
@@ -593,7 +593,7 @@
  },
  "rule": "recorded-vote-v3",
  "schema": 3,
- "voteDiscovery": "2026-12-14T01:00:13+00:00",
+ "voteDiscovery": "2026-12-15T05:40:03+00:00",
  "houseVotes": {
   "119-2-74": {
    "q": "On Agreeing to the Resolution",
@@ -1193,7 +1193,9 @@
   "119-s1262",
   "119-s3467",
   "119-s3791",
-  "119-s5948"
+  "119-s5948",
+  "119-s1510",
+  "119-s351"
  ],
  "statusRule": "killed-v2",
  "outcomeRule": "outcome-v2",
@@ -1314,32 +1316,6 @@
    "type": "2/3 Yea-And-Nay",
    "u": "https://clerk.house.gov/Votes/2026284",
    "y": "376"
-  },
-  "2026-129": {
-   "ch": "H",
-   "d": "2026-04-21",
-   "measure": "S 1020",
-   "n": 129,
-   "n_": "14",
-   "q": "On Motion to Suspend the Rules and Pass",
-   "result": "Passed",
-   "title": "A bill to require the Federal Energy Regulatory Commission to extend the time period during which licensees are required to commence construction of certain hydropower projects.",
-   "type": "2/3 Yea-And-Nay",
-   "u": "https://clerk.house.gov/Votes/2026129",
-   "y": "394"
-  },
-  "2026-127": {
-   "ch": "H",
-   "d": "2026-04-21",
-   "measure": "HR 5201",
-   "n": 127,
-   "n_": "5",
-   "q": "On Motion to Suspend the Rules and Pass",
-   "result": "Passed",
-   "title": "Kari's Law Reporting Act",
-   "type": "2/3 Yea-And-Nay",
-   "u": "https://clerk.house.gov/Votes/2026127",
-   "y": "405"
   },
   "2026-307": {
    "ch": "H",
@@ -2757,6 +2733,72 @@
    "y": "376",
    "n_": "43",
    "u": "https://clerk.house.gov/Votes/2026355"
+  },
+  "2026-356": {
+   "ch": "H",
+   "n": 356,
+   "p": {
+    "R": [
+     170,
+     6,
+     0,
+     41
+    ],
+    "D": [
+     187,
+     0,
+     0,
+     26
+    ],
+    "I": [
+     1,
+     0,
+     0,
+     0
+    ]
+   },
+   "d": "2026-12-14",
+   "type": "2/3 Yea-And-Nay",
+   "q": "On Motion to Suspend the Rules and Agree",
+   "measure": "HRES 1697",
+   "title": "Providing for the concurrence by the House in the Senate amendments to H.R. 2290, with amendments",
+   "result": "Passed",
+   "y": "358",
+   "n_": "6",
+   "u": "https://clerk.house.gov/Votes/2026356"
+  },
+  "2026-357": {
+   "ch": "H",
+   "n": 357,
+   "p": {
+    "R": [
+     166,
+     9,
+     0,
+     42
+    ],
+    "D": [
+     188,
+     0,
+     0,
+     25
+    ],
+    "I": [
+     1,
+     0,
+     0,
+     0
+    ]
+   },
+   "d": "2026-12-14",
+   "type": "2/3 Yea-And-Nay",
+   "q": "On Motion to Suspend the Rules and Pass, as Amended",
+   "measure": "HR 11373",
+   "title": "SECURE 2.0 Technical Corrections Act",
+   "result": "Passed",
+   "y": "355",
+   "n_": "9",
+   "u": "https://clerk.house.gov/Votes/2026357"
   }
  },
  "rcSeen": {
