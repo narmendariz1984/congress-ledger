@@ -773,6 +773,12 @@
   "t": "This bill broadens the authority for certain law enforcement officers to carry concealed firearms across state lines.",
   "v": "Introduced in House"
  },
+ "119-hr2247": {
+  "checked": "2026-12-16",
+  "d": "2025-03-21",
+  "t": "This bill allows a pilot to present a digital copy of certain certificates (e.g., an airman certificate or a medical certificate) when required to present such documentation by a Federal Aviation Administration (FAA) inspector.",
+  "v": "Introduced in House"
+ },
  "119-hr2255": {
   "checked": "2026-11-17",
   "d": "2025-03-21",
@@ -1432,7 +1438,7 @@
   "v": "Introduced in House"
  },
  "119-hr4382": {
-  "checked": "2026-12-03",
+  "checked": "2026-12-16",
   "d": "2025-07-14",
   "t": "This bill requires the Department of the Treasury to mint and issue coins in commemoration of the 2028 Olympic and Paralympic Games to be held in Los Angeles, California; and the 2034 Olympic and Paralympic Winter Games to be held in Salt Lake City, Utah.",
   "v": "Introduced in House"
@@ -1960,7 +1966,7 @@
   "v": "Public Law"
  },
  "119-hr6703": {
-  "checked": "2026-11-17"
+  "checked": "2026-12-16"
  },
  "119-hr6808": {
   "checked": "2026-12-09",
@@ -2413,6 +2419,12 @@
   "checked": "2026-11-17",
   "d": "2026-06-10",
   "t": "This bill extends the authorities of Title VII of the Foreign Intelligence Surveillance Act (FISA) until July 2, 2026. Title VII of FISA generally addresses electronic surveillance and other methods of acquiring foreign intelligence information that are directed at targets outside the United States.",
+  "v": "Introduced in House"
+ },
+ "119-hr9327": {
+  "checked": "2026-12-16",
+  "d": "2026-06-18",
+  "t": "This bill requires U.S. Customs and Border Protection (CBP) to establish a pilot program to adopt dogs from local animal shelters to be trained as support dogs for CBP’s Support Canine Program.",
   "v": "Introduced in House"
  },
  "119-hr9340": {
@@ -3007,7 +3019,7 @@
   "v": "Public Law"
  },
  "119-s4631": {
-  "checked": "2026-12-08",
+  "checked": "2026-12-16",
   "d": "2026-05-22",
   "t": "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as passed by the Senate.",
   "v": "Passed Senate"
