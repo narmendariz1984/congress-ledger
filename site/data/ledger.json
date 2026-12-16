@@ -3522,7 +3522,7 @@
      "who": "Susan Collins"
     }
    ],
-   "fetched": "2026-12-16T12:52:55+00:00",
+   "fetched": "2026-12-16T17:59:32+00:00",
    "fns": {
     "a": {
      "src": "House Budget Committee",
@@ -5463,7 +5463,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-16T12:52:55+00:00",
+   "fetched": "2026-12-16T17:59:32+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -5583,7 +5583,7 @@
     ],
     "t": 3
    },
-   "fetched": "2026-12-16T12:52:55+00:00",
+   "fetched": "2026-12-16T17:59:32+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -8758,22 +8758,38 @@
     ],
     "t": 28
    },
-   "fetched": "2026-12-16T12:52:55+00:00",
+   "fetched": "2026-12-16T17:59:32+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
      "t": "Bill text, actions and cosponsors.",
      "u": "https://www.congress.gov/bill/119th-congress/house-bill/1520"
+    },
+    "sig": {
+     "src": "Congress.gov, all actions",
+     "t": "2026-12-12: Signed by President. Public Law 119-163.",
+     "u": "https://www.congress.gov/bill/119th-congress/house-bill/1520/all-actions"
     }
    },
    "id": "119-hr1520",
    "introduced": "2025-02-24",
    "latest": {
     "actionDate": "2026-12-12",
-    "text": "Signed by President."
+    "text": "Became Public Law No: 119-163."
    },
+   "law": "Pub. L. 119-163",
    "num": "H.R. 1520",
    "number": 1520,
+   "outcome": {
+    "by": "Donald Trump",
+    "d": "2026-12-12",
+    "fn": "sig",
+    "how": "signed",
+    "pp": "R",
+    "pres": "Donald Trump",
+    "v": "",
+    "where": "Signed into law"
+   },
    "passed": {
     "H": {
      "d": "2026-12-09",
@@ -10032,7 +10048,7 @@
     ],
     "t": 2
    },
-   "fetched": "2026-12-16T12:52:55+00:00",
+   "fetched": "2026-12-16T17:59:32+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -10689,7 +10705,7 @@
     ],
     "t": 2
    },
-   "fetched": "2026-11-20T18:49:10+00:00",
+   "fetched": "2026-12-16T17:59:32+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -11063,7 +11079,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-11-20T18:49:10+00:00",
+   "fetched": "2026-12-16T17:59:32+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -15479,7 +15495,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-16T12:52:55+00:00",
+   "fetched": "2026-12-16T17:59:32+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -16407,7 +16423,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-16T01:32:53+00:00",
+   "fetched": "2026-12-16T17:59:32+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -16887,7 +16903,7 @@
     ],
     "t": 3
    },
-   "fetched": "2026-12-16T12:52:55+00:00",
+   "fetched": "2026-12-16T17:59:32+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -17606,7 +17622,7 @@
     ],
     "t": 2
    },
-   "fetched": "2026-12-16T12:52:55+00:00",
+   "fetched": "2026-12-16T17:59:32+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -18094,7 +18110,7 @@
     ],
     "t": 5
    },
-   "fetched": "2026-12-16T12:52:55+00:00",
+   "fetched": "2026-12-16T17:59:32+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -19329,7 +19345,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-16T12:52:55+00:00",
+   "fetched": "2026-12-16T17:59:32+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -20443,7 +20459,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-16T12:52:55+00:00",
+   "fetched": "2026-12-16T17:59:32+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -23338,7 +23354,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-11-20T18:49:10+00:00",
+   "fetched": "2026-12-16T17:59:32+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -28443,7 +28459,7 @@
     ],
     "t": 313
    },
-   "fetched": "2026-12-16T12:52:55+00:00",
+   "fetched": "2026-12-16T17:59:32+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -28583,7 +28599,7 @@
      "who": "Clay Higgins"
     }
    ],
-   "fetched": "2026-12-16T12:52:55+00:00",
+   "fetched": "2026-12-16T17:59:32+00:00",
    "fns": {
     "a": {
      "src": "Wikipedia",
@@ -34831,7 +34847,7 @@
      "who": "Angus King"
     }
    ],
-   "fetched": "2026-12-16T12:52:55+00:00",
+   "fetched": "2026-12-16T17:59:32+00:00",
    "fns": {
     "a": {
      "src": "Washington Times",
@@ -35557,7 +35573,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-16T12:52:55+00:00",
+   "fetched": "2026-12-16T17:59:32+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -38693,7 +38709,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-16T12:52:55+00:00",
+   "fetched": "2026-12-16T17:59:32+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -41070,7 +41086,7 @@
     ],
     "t": 6
    },
-   "fetched": "2026-12-16T12:52:55+00:00",
+   "fetched": "2026-12-16T17:59:32+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -42970,7 +42986,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-16T12:52:55+00:00",
+   "fetched": "2026-12-16T17:59:32+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -45996,7 +46012,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-16T12:52:55+00:00",
+   "fetched": "2026-12-16T17:59:32+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -47256,7 +47272,7 @@
     ],
     "t": 7
    },
-   "fetched": "2026-12-16T12:52:55+00:00",
+   "fetched": "2026-12-16T17:59:32+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -55748,7 +55764,7 @@
     ],
     "t": 5
    },
-   "fetched": "2026-12-10T19:47:23+00:00",
+   "fetched": "2026-12-16T17:59:32+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -57231,7 +57247,7 @@
      "who": "Dan Sullivan"
     }
    ],
-   "fetched": "2026-12-16T12:52:55+00:00",
+   "fetched": "2026-12-16T17:59:32+00:00",
    "fns": {
     "a": {
      "src": "Senate Democrats floor wrap-up",
@@ -57327,7 +57343,7 @@
      "who": "Rand Paul"
     }
    ],
-   "fetched": "2026-12-16T12:52:55+00:00",
+   "fetched": "2026-12-16T17:59:32+00:00",
    "fns": {
     "a": {
      "src": "Senate Democrats floor wrap-up",
@@ -59431,7 +59447,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-16T12:52:55+00:00",
+   "fetched": "2026-12-16T17:59:32+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -60609,7 +60625,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-16T12:52:55+00:00",
+   "fetched": "2026-12-16T17:59:32+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -61478,7 +61494,7 @@
     ],
     "t": 3
    },
-   "fetched": "2026-12-12T04:15:37+00:00",
+   "fetched": "2026-12-16T17:59:32+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -67887,7 +67903,7 @@
    }
   ]
  },
- "generatedAt": "2026-12-16T12:52:55+00:00",
+ "generatedAt": "2026-12-16T17:59:32+00:00",
  "meta": {
   "calendar": {
    "after": "2027 schedule not posted",
@@ -68193,6 +68209,72 @@
  "session": 2,
  "votes": {
   "house": [
+   {
+    "ch": "H",
+    "d": "2026-12-15",
+    "measure": "S 4668",
+    "n": 364,
+    "n_": "205",
+    "p": {
+     "D": [
+      26,
+      184,
+      0,
+      3
+     ],
+     "I": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "R": [
+      191,
+      21,
+      0,
+      6
+     ]
+    },
+    "q": "On Passage",
+    "result": "Passed",
+    "title": "Protect College Sports Act",
+    "type": "Yea-And-Nay",
+    "u": "https://clerk.house.gov/Votes/2026364",
+    "y": "218"
+   },
+   {
+    "ch": "H",
+    "d": "2026-12-15",
+    "measure": "S 4668",
+    "n": 363,
+    "n_": "209",
+    "p": {
+     "D": [
+      208,
+      0,
+      0,
+      5
+     ],
+     "I": [
+      0,
+      1,
+      0,
+      0
+     ],
+     "R": [
+      0,
+      208,
+      0,
+      9
+     ]
+    },
+    "q": "On Motion to Commit",
+    "result": "Failed",
+    "title": "Protect College Sports Act",
+    "type": "Yea-And-Nay",
+    "u": "https://clerk.house.gov/Votes/2026363",
+    "y": "208"
+   },
    {
     "ch": "H",
     "d": "2026-12-15",
@@ -69866,35 +69948,22 @@
     "type": "2/3 Yea-And-Nay",
     "u": "https://clerk.house.gov/Votes/2026305",
     "y": "408"
-   },
-   {
-    "ch": "H",
-    "d": "2026-09-15",
-    "measure": "HR 8278",
-    "n": 302,
-    "n_": "7",
-    "q": "On Motion to Suspend the Rules and Pass, as Amended",
-    "result": "Passed",
-    "title": "Fostering the Use of Technology to Uphold Regulatory Effectiveness in Supervision Act",
-    "type": "2/3 Yea-And-Nay",
-    "u": "https://clerk.house.gov/Votes/2026302",
-    "y": "417"
-   },
-   {
-    "ch": "H",
-    "d": "2026-09-01",
-    "measure": "HRES 1498",
-    "n": 292,
-    "n_": "2",
-    "q": "On Agreeing to the Resolution",
-    "result": "Passed",
-    "title": "In the matter of allegations relating to Representative Chuck Edwards.",
-    "type": "Yea-and-Nay",
-    "u": "https://clerk.house.gov/Votes/2026292",
-    "y": "413"
    }
   ],
   "senate": [
+   {
+    "ch": "S",
+    "d": "2026-12-15",
+    "issue": "PN1478",
+    "measure": "PN1478",
+    "n": 308,
+    "n_": "47",
+    "q": "On the Nomination",
+    "result": "Nomination Confirmed",
+    "title": "James Cody Hiland, of Arkansas, to be United States Circuit Judge for the Eighth Circuit",
+    "u": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00308.htm",
+    "y": "51"
+   },
    {
     "ch": "S",
     "d": "2026-12-14",
@@ -70661,19 +70730,6 @@
     "title": "To establish certain standards with respect to coaches of varsity sports teams.",
     "u": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00249.htm",
     "y": "47"
-   },
-   {
-    "ch": "S",
-    "d": "2026-09-28",
-    "issue": "S4668",
-    "measure": "S4668",
-    "n": 248,
-    "n_": "50",
-    "q": "On the Amendment",
-    "result": "Amendment Rejected",
-    "title": "To increase the limitation on funding for post-eligibility insurance and catastrophic injury for student athletes.",
-    "u": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00248.htm",
-    "y": "49"
    }
   ]
  },

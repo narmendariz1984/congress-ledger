@@ -599,7 +599,7 @@
   "119-hr2247",
   "119-hr9327"
  ],
- "lastDiscovery": "2026-12-16T12:52:55+00:00",
+ "lastDiscovery": "2026-12-16T17:59:32+00:00",
  "senateBackoff": {
   "failures": 0,
   "nextTry": null
@@ -1258,32 +1258,6 @@
    "type": "2/3 Yea-And-Nay",
    "u": "https://clerk.house.gov/Votes/2026305",
    "y": "408"
-  },
-  "2026-302": {
-   "ch": "H",
-   "d": "2026-09-15",
-   "measure": "HR 8278",
-   "n": 302,
-   "n_": "7",
-   "q": "On Motion to Suspend the Rules and Pass, as Amended",
-   "result": "Passed",
-   "title": "Fostering the Use of Technology to Uphold Regulatory Effectiveness in Supervision Act",
-   "type": "2/3 Yea-And-Nay",
-   "u": "https://clerk.house.gov/Votes/2026302",
-   "y": "417"
-  },
-  "2026-292": {
-   "ch": "H",
-   "d": "2026-09-01",
-   "measure": "HRES 1498",
-   "n": 292,
-   "n_": "2",
-   "q": "On Agreeing to the Resolution",
-   "result": "Passed",
-   "title": "In the matter of allegations relating to Representative Chuck Edwards.",
-   "type": "Yea-and-Nay",
-   "u": "https://clerk.house.gov/Votes/2026292",
-   "y": "413"
   },
   "2026-307": {
    "ch": "H",
@@ -2932,6 +2906,72 @@
    "y": "220",
    "n_": "202",
    "u": "https://clerk.house.gov/Votes/2026362"
+  },
+  "2026-363": {
+   "ch": "H",
+   "n": 363,
+   "p": {
+    "R": [
+     0,
+     208,
+     0,
+     9
+    ],
+    "D": [
+     208,
+     0,
+     0,
+     5
+    ],
+    "I": [
+     0,
+     1,
+     0,
+     0
+    ]
+   },
+   "d": "2026-12-15",
+   "type": "Yea-And-Nay",
+   "q": "On Motion to Commit",
+   "measure": "S 4668",
+   "title": "Protect College Sports Act",
+   "result": "Failed",
+   "y": "208",
+   "n_": "209",
+   "u": "https://clerk.house.gov/Votes/2026363"
+  },
+  "2026-364": {
+   "ch": "H",
+   "n": 364,
+   "p": {
+    "R": [
+     191,
+     21,
+     0,
+     6
+    ],
+    "D": [
+     26,
+     184,
+     0,
+     3
+    ],
+    "I": [
+     1,
+     0,
+     0,
+     0
+    ]
+   },
+   "d": "2026-12-15",
+   "type": "Yea-And-Nay",
+   "q": "On Passage",
+   "measure": "S 4668",
+   "title": "Protect College Sports Act",
+   "result": "Passed",
+   "y": "218",
+   "n_": "205",
+   "u": "https://clerk.house.gov/Votes/2026364"
   }
  },
  "rcSeen": {
