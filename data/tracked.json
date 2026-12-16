@@ -597,7 +597,7 @@
   "119-s3321",
   "119-s3175"
  ],
- "lastDiscovery": "2026-12-15T12:43:24+00:00",
+ "lastDiscovery": "2026-12-16T01:32:53+00:00",
  "senateBackoff": {
   "failures": 0,
   "nextTry": null
@@ -1210,7 +1210,10 @@
   "119-s4109",
   "119-s4689",
   "119-s5354",
-  "119-s778"
+  "119-s778",
+  "119-hr3679",
+  "119-hr4366",
+  "119-hr988"
  ],
  "statusRule": "killed-v2",
  "outcomeRule": "outcome-v2",
@@ -1266,71 +1269,6 @@
    "type": "Yea-and-Nay",
    "u": "https://clerk.house.gov/Votes/2026292",
    "y": "413"
-  },
-  "2026-288": {
-   "ch": "H",
-   "d": "2026-09-01",
-   "measure": "HRES 1499",
-   "n": 288,
-   "n_": "208",
-   "q": "On Agreeing to the Resolution",
-   "result": "Passed",
-   "title": "Providing for consideration of the bill (H.R. 1501) to amend the FAST Act to include certain mineral production activities as a covered project, and for other purposes; providing for consideration of the bill (H.R. 9436) to amend the Consolidated Appropriations Act, 2023 to extend the time period for which certain regulations concerning the North Atlantic right whale are effective; providing for consideration of the resolution (H. Res. 1490) providing for the condemnation and denouncement of socialism in all its forms, and for other purposes; providing for consideration of the bill (H.R. 4795) to amend the Higher Education Act of 1965 to prohibit an institution that participates in a nonexpressive commercial boycott of Israel from being eligible for certain funds under that Act, to require an institution that participates in certain programs under that Act to certify that students are not unreasonably obstructed from participating in academic programs in Israel, and for other purposes; and relating to consideration of motions to suspend the rules.",
-   "type": "Recorded Vote",
-   "u": "https://clerk.house.gov/Votes/2026288",
-   "y": "210"
-  },
-  "2026-287": {
-   "ch": "H",
-   "d": "2026-09-01",
-   "measure": "HRES 1499",
-   "n": 287,
-   "n_": "205",
-   "q": "On Ordering the Previous Question",
-   "result": "Passed",
-   "title": "Providing for consideration of the bill (H.R. 1501) to amend the FAST Act to include certain mineral production activities as a covered project, and for other purposes; providing for consideration of the bill (H.R. 9436) to amend the Consolidated Appropriations Act, 2023 to extend the time period for which certain regulations concerning the North Atlantic right whale are effective; providing for consideration of the resolution (H. Res. 1490) providing for the condemnation and denouncement of socialism in all its forms, and for other purposes; providing for consideration of the bill (H.R. 4795) to amend the Higher Education Act of 1965 to prohibit an institution that participates in a nonexpressive commercial boycott of Israel from being eligible for certain funds under that Act, to require an institution that participates in certain programs under that Act to certify that students are not unreasonably obstructed from participating in academic programs in Israel, and for other purposes; and relating to consideration of motions to suspend the rules.",
-   "type": "Yea-and-Nay",
-   "u": "https://clerk.house.gov/Votes/2026287",
-   "y": "212"
-  },
-  "2026-286": {
-   "ch": "H",
-   "d": "2026-09-01",
-   "measure": "HR 6500",
-   "n": 286,
-   "n_": "48",
-   "q": "On Motion to Suspend the Rules and Concur in the Senate Amendments",
-   "result": "Passed",
-   "title": "Continuing Appropriations and Extensions Act, 2027",
-   "type": "2/3 Yea-And-Nay",
-   "u": "https://clerk.house.gov/Votes/2026286",
-   "y": "370"
-  },
-  "2026-285": {
-   "ch": "H",
-   "d": "2026-08-31",
-   "measure": "S 32",
-   "n": 285,
-   "n_": "10",
-   "q": "On Motion to Suspend the Rules and Pass",
-   "result": "Passed",
-   "title": "LACA",
-   "type": "2/3 Yea-And-Nay",
-   "u": "https://clerk.house.gov/Votes/2026285",
-   "y": "378"
-  },
-  "2026-284": {
-   "ch": "H",
-   "d": "2026-08-31",
-   "measure": "S 307",
-   "n": 284,
-   "n_": "8",
-   "q": "On Motion to Suspend the Rules and Pass",
-   "result": "Passed",
-   "title": "Prison Staff Safety Enhancement Act",
-   "type": "2/3 Yea-And-Nay",
-   "u": "https://clerk.house.gov/Votes/2026284",
-   "y": "376"
   },
   "2026-307": {
    "ch": "H",
@@ -2814,6 +2752,171 @@
    "y": "355",
    "n_": "9",
    "u": "https://clerk.house.gov/Votes/2026357"
+  },
+  "2026-358": {
+   "ch": "H",
+   "n": 358,
+   "p": {
+    "R": [
+     212,
+     0,
+     0,
+     6
+    ],
+    "D": [
+     0,
+     210,
+     0,
+     3
+    ],
+    "I": [
+     1,
+     0,
+     0,
+     0
+    ]
+   },
+   "d": "2026-12-15",
+   "type": "Yea-And-Nay",
+   "q": "On Ordering the Previous Question",
+   "measure": "HRES 1699",
+   "title": "Providing for consideration of the bill (H.R. 11244) Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027, and providing for disposition of the Senate amendment to the bill (H.R. 2306) The Adams Memorial-Great American Heroes Act",
+   "result": "Passed",
+   "y": "213",
+   "n_": "210",
+   "u": "https://clerk.house.gov/Votes/2026358"
+  },
+  "2026-359": {
+   "ch": "H",
+   "n": 359,
+   "p": {
+    "R": [
+     211,
+     4,
+     0,
+     3
+    ],
+    "D": [
+     0,
+     212,
+     0,
+     1
+    ],
+    "I": [
+     1,
+     0,
+     0,
+     0
+    ]
+   },
+   "d": "2026-12-15",
+   "type": "Recorded Vote",
+   "q": "On Agreeing to the Resolution",
+   "measure": "HRES 1699",
+   "title": "Providing for consideration of the bill (H.R. 11244) Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027, and providing for disposition of the Senate amendment to the bill (H.R. 2306) The Adams Memorial-Great American Heroes Act",
+   "result": "Failed",
+   "y": "212",
+   "n_": "216",
+   "u": "https://clerk.house.gov/Votes/2026359"
+  },
+  "2026-360": {
+   "ch": "H",
+   "n": 360,
+   "p": {
+    "R": [
+     211,
+     0,
+     0,
+     7
+    ],
+    "D": [
+     0,
+     211,
+     0,
+     2
+    ],
+    "I": [
+     1,
+     0,
+     0,
+     0
+    ]
+   },
+   "d": "2026-12-15",
+   "type": "Yea-And-Nay",
+   "q": "On Ordering the Previous Question",
+   "measure": "HRES 1698",
+   "title": "Providing for consideration of the bill (S. 4668) Protect College Sports Act",
+   "result": "Passed",
+   "y": "212",
+   "n_": "211",
+   "u": "https://clerk.house.gov/Votes/2026360"
+  },
+  "2026-361": {
+   "ch": "H",
+   "n": 361,
+   "p": {
+    "R": [
+     212,
+     1,
+     0,
+     5
+    ],
+    "D": [
+     0,
+     210,
+     0,
+     3
+    ],
+    "I": [
+     1,
+     0,
+     0,
+     0
+    ]
+   },
+   "d": "2026-12-15",
+   "type": "Yea-And-Nay",
+   "q": "On Agreeing to the Resolution",
+   "measure": "HRES 1698",
+   "title": "Providing for consideration of the bill (S. 4668) Protect College Sports Act",
+   "result": "Passed",
+   "y": "213",
+   "n_": "211",
+   "u": "https://clerk.house.gov/Votes/2026361"
+  },
+  "2026-362": {
+   "ch": "H",
+   "n": 362,
+   "p": {
+    "R": [
+     204,
+     5,
+     0,
+     8
+    ],
+    "D": [
+     15,
+     197,
+     0,
+     1
+    ],
+    "I": [
+     1,
+     0,
+     0,
+     0
+    ]
+   },
+   "d": "2026-12-15",
+   "type": "2/3 Yea-And-Nay",
+   "q": "On Motion to Suspend the Rules and Agree, as Amended",
+   "measure": "HRES 1696",
+   "title": "Amending the Rules of the House of Representatives to provide for criminal background checks of certain employees of the House, and for other purposes",
+   "result": "Failed",
+   "y": "220",
+   "n_": "202",
+   "u": "https://clerk.house.gov/Votes/2026362"
   }
  },
  "rcSeen": {
