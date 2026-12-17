@@ -599,7 +599,7 @@
   "119-hr2247",
   "119-hr9327"
  ],
- "lastDiscovery": "2026-12-17T00:10:13+00:00",
+ "lastDiscovery": "2026-12-17T05:57:49+00:00",
  "senateBackoff": {
   "failures": 0,
   "nextTry": null
@@ -1233,228 +1233,6 @@
  "statusRule": "killed-v2",
  "outcomeRule": "outcome-v2",
  "clerkVotes": {
-  "2026-306": {
-   "ch": "H",
-   "d": "2026-09-15",
-   "measure": "HJRES 210",
-   "n": 306,
-   "n_": "211",
-   "q": "On Passage",
-   "result": "Passed",
-   "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"California State Nonroad Engine Pollution Control Standards; Ocean-Going Vessels At-Berth; Notice of Decision\".",
-   "type": "Yea-and-Nay",
-   "u": "https://clerk.house.gov/Votes/2026306",
-   "y": "216"
-  },
-  "2026-305": {
-   "ch": "H",
-   "d": "2026-09-15",
-   "measure": "HR 9500",
-   "n": 305,
-   "n_": "17",
-   "q": "On Motion to Suspend the Rules and Pass, as Amended",
-   "result": "Passed",
-   "title": "Tax Relief for Fraud Victims Act",
-   "type": "2/3 Yea-And-Nay",
-   "u": "https://clerk.house.gov/Votes/2026305",
-   "y": "408"
-  },
-  "2026-307": {
-   "ch": "H",
-   "n": 307,
-   "d": "2026-09-15",
-   "type": "Yea-And-Nay",
-   "q": "On Agreeing to the Resolution",
-   "measure": "HCONRES 93",
-   "title": "Directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove United States Armed Forces from hostilities with Iran",
-   "result": "Passed",
-   "y": "220",
-   "n_": "204",
-   "u": "https://clerk.house.gov/Votes/2026307"
-  },
-  "2026-308": {
-   "ch": "H",
-   "n": 308,
-   "d": "2026-09-16",
-   "type": "Yea-And-Nay",
-   "q": "On Motion to Concur in the Senate Amendments",
-   "measure": "HR 5334",
-   "title": "An Act to amend the Internal Revenue Code of 1986 to allow early childhood educators to take the educator expense deduction, and for other purposes",
-   "result": "Passed",
-   "y": "262",
-   "n_": "159",
-   "u": "https://clerk.house.gov/Votes/2026308"
-  },
-  "2026-309": {
-   "ch": "H",
-   "n": 309,
-   "d": "2026-09-16",
-   "type": "Yea-And-Nay",
-   "q": "On Passage",
-   "measure": "HR 9576",
-   "title": "National Fraud Enforcement Division Act",
-   "result": "Passed",
-   "y": "352",
-   "n_": "72",
-   "u": "https://clerk.house.gov/Votes/2026309"
-  },
-  "2026-310": {
-   "ch": "H",
-   "n": 310,
-   "d": "2026-09-16",
-   "type": "Yea-And-Nay",
-   "q": "On Passage",
-   "measure": "HR 10326",
-   "title": "PROOF Act",
-   "result": "Passed",
-   "y": "217",
-   "n_": "207",
-   "u": "https://clerk.house.gov/Votes/2026310"
-  },
-  "2026-311": {
-   "ch": "H",
-   "n": 311,
-   "d": "2026-09-16",
-   "type": "Yea-And-Nay",
-   "q": "On Passage",
-   "measure": "HJRES 213",
-   "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule issued by the Environmental Protection Agency relating to the \u201cCalifornia State Nonroad Engine Pollution Control Standards; Commercial Harbor Craft Regulations; Notice of Decision\u201d",
-   "result": "Passed",
-   "y": "214",
-   "n_": "208",
-   "u": "https://clerk.house.gov/Votes/2026311"
-  },
-  "2026-312": {
-   "ch": "H",
-   "n": 312,
-   "d": "2026-09-16",
-   "type": "2/3 Yea-And-Nay",
-   "q": "On Motion to Suspend the Rules and Pass, as Amended",
-   "measure": "HR 9340",
-   "title": "Ratepayer Protection Act",
-   "result": "Passed",
-   "y": "417",
-   "n_": "3",
-   "u": "https://clerk.house.gov/Votes/2026312"
-  },
-  "2026-313": {
-   "ch": "H",
-   "n": 313,
-   "d": "2026-09-16",
-   "type": "2/3 Yea-And-Nay",
-   "q": "On Motion to Suspend the Rules and Pass, as Amended",
-   "measure": "HR 9497",
-   "title": "Water Resources Development Act",
-   "result": "Passed",
-   "y": "415",
-   "n_": "9",
-   "u": "https://clerk.house.gov/Votes/2026313"
-  },
-  "2026-314": {
-   "ch": "H",
-   "n": 314,
-   "d": "2026-09-16",
-   "type": "2/3 Yea-And-Nay",
-   "q": "On Motion to Suspend the Rules and Pass",
-   "measure": "S 2403",
-   "title": "Retire through Ownership Act",
-   "result": "Passed",
-   "y": "401",
-   "n_": "14",
-   "u": "https://clerk.house.gov/Votes/2026314"
-  },
-  "2026-315": {
-   "ch": "H",
-   "n": 315,
-   "d": "2026-11-09",
-   "type": "2/3 Yea-And-Nay",
-   "q": "On Motion to Suspend the Rules and Pass, as Amended",
-   "measure": "HR 3978",
-   "title": "Nuclear REFUEL (Recycling Efficient Fuels Utilizing Expedited Licensing) Act",
-   "result": "Passed",
-   "y": "397",
-   "n_": "2",
-   "u": "https://clerk.house.gov/Votes/2026315"
-  },
-  "2026-316": {
-   "ch": "H",
-   "n": 316,
-   "d": "2026-11-09",
-   "type": "2/3 Yea-And-Nay",
-   "q": "On Motion to Suspend the Rules and Pass, as Amended",
-   "measure": "HR 9612",
-   "title": "American Enrichment Deployment Act",
-   "result": "Passed",
-   "y": "394",
-   "n_": "3",
-   "u": "https://clerk.house.gov/Votes/2026316"
-  },
-  "2026-317": {
-   "ch": "H",
-   "n": 317,
-   "p": {
-    "R": [
-     210,
-     1,
-     0,
-     7
-    ],
-    "D": [
-     0,
-     203,
-     0,
-     11
-    ],
-    "I": [
-     1,
-     0,
-     0,
-     0
-    ]
-   },
-   "d": "2026-11-10",
-   "type": "Yea-And-Nay",
-   "q": "On Motion to Refer",
-   "measure": "HRES 1655",
-   "title": "Impeaching Peter Brian Hegseth, Secretary of Defense, for high crimes and misdemeanors",
-   "result": "Passed",
-   "y": "211",
-   "n_": "204",
-   "u": "https://clerk.house.gov/Votes/2026317"
-  },
-  "2026-318": {
-   "ch": "H",
-   "n": 318,
-   "p": {
-    "R": [
-     212,
-     0,
-     0,
-     6
-    ],
-    "D": [
-     0,
-     207,
-     0,
-     7
-    ],
-    "I": [
-     1,
-     0,
-     0,
-     0
-    ]
-   },
-   "d": "2026-11-10",
-   "type": "Yea-And-Nay",
-   "q": "On Ordering the Previous Question",
-   "measure": "HRES 1650",
-   "title": "Providing for consideration of the bill (H.R. 1013) to amend the Federal securities laws to enhance 403(b) plans, and for other purposes",
-   "result": "Passed",
-   "y": "213",
-   "n_": "207",
-   "u": "https://clerk.house.gov/Votes/2026318"
-  },
   "2026-319": {
    "ch": "H",
    "n": 319,
@@ -2972,6 +2750,468 @@
    "y": "218",
    "n_": "205",
    "u": "https://clerk.house.gov/Votes/2026364"
+  },
+  "2026-365": {
+   "ch": "H",
+   "n": 365,
+   "p": {
+    "R": [
+     170,
+     45,
+     0,
+     3
+    ],
+    "D": [
+     162,
+     43,
+     0,
+     8
+    ],
+    "I": [
+     1,
+     0,
+     0,
+     0
+    ]
+   },
+   "d": "2026-12-16",
+   "type": "2/3 Yea-And-Nay",
+   "q": "On Motion to Suspend the Rules and Pass, as Amended",
+   "measure": "S 1353",
+   "title": "To extend the authority for modifications to the Second Division Memorial in the District of Columbia",
+   "result": "Passed",
+   "y": "333",
+   "n_": "88",
+   "u": "https://clerk.house.gov/Votes/2026365"
+  },
+  "2026-366": {
+   "ch": "H",
+   "n": 366,
+   "p": {
+    "R": [
+     200,
+     15,
+     0,
+     3
+    ],
+    "D": [
+     4,
+     201,
+     0,
+     8
+    ],
+    "I": [
+     1,
+     0,
+     0,
+     0
+    ]
+   },
+   "d": "2026-12-16",
+   "type": "2/3 Yea-And-Nay",
+   "q": "On Motion to Suspend the Rules and Pass",
+   "measure": "HR 11244",
+   "title": "Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027",
+   "result": "Failed",
+   "y": "205",
+   "n_": "216",
+   "u": "https://clerk.house.gov/Votes/2026366"
+  },
+  "2026-367": {
+   "ch": "H",
+   "n": 367,
+   "p": {
+    "R": [
+     205,
+     9,
+     0,
+     4
+    ],
+    "D": [
+     207,
+     0,
+     0,
+     6
+    ],
+    "I": [
+     1,
+     0,
+     0,
+     0
+    ]
+   },
+   "d": "2026-12-16",
+   "type": "2/3 Yea-And-Nay",
+   "q": "On Motion to Suspend the Rules and Concur in the Senate Amendment",
+   "measure": "HR 7613",
+   "title": "ALERT Act",
+   "result": "Passed",
+   "y": "413",
+   "n_": "9",
+   "u": "https://clerk.house.gov/Votes/2026367"
+  },
+  "2026-368": {
+   "ch": "H",
+   "n": 368,
+   "p": {
+    "R": [
+     208,
+     4,
+     0,
+     6
+    ],
+    "D": [
+     207,
+     0,
+     0,
+     6
+    ],
+    "I": [
+     1,
+     0,
+     0,
+     0
+    ]
+   },
+   "d": "2026-12-16",
+   "type": "2/3 Yea-And-Nay",
+   "q": "On Motion to Suspend the Rules and Pass, as Amended",
+   "measure": "HR 11424",
+   "title": "Sam Graves Water Resources Development Act",
+   "result": "Passed",
+   "y": "416",
+   "n_": "4",
+   "u": "https://clerk.house.gov/Votes/2026368"
+  },
+  "2026-369": {
+   "ch": "H",
+   "n": 369,
+   "p": {
+    "R": [
+     168,
+     44,
+     0,
+     5
+    ],
+    "D": [
+     207,
+     0,
+     0,
+     6
+    ],
+    "I": [
+     1,
+     0,
+     0,
+     0
+    ]
+   },
+   "d": "2026-12-16",
+   "type": "2/3 Yea-And-Nay",
+   "q": "On Motion to Suspend the Rules and Pass, as Amended",
+   "measure": "HR 1144",
+   "title": "Frederick Douglass Trafficking Victims Prevention and Protection Reauthorization Act",
+   "result": "Passed",
+   "y": "376",
+   "n_": "44",
+   "u": "https://clerk.house.gov/Votes/2026369"
+  },
+  "2026-370": {
+   "ch": "H",
+   "n": 370,
+   "p": {
+    "R": [
+     203,
+     8,
+     0,
+     7
+    ],
+    "D": [
+     0,
+     205,
+     0,
+     8
+    ],
+    "I": [
+     1,
+     0,
+     0,
+     0
+    ]
+   },
+   "d": "2026-12-16",
+   "type": "2/3 Yea-And-Nay",
+   "q": "On Motion to Suspend the Rules and Pass",
+   "measure": "HR 11158",
+   "title": "Unaccompanied Children Protection and Accountability Act",
+   "result": "Failed",
+   "y": "204",
+   "n_": "213",
+   "u": "https://clerk.house.gov/Votes/2026370"
+  },
+  "2026-371": {
+   "ch": "H",
+   "n": 371,
+   "p": {
+    "R": [
+     114,
+     97,
+     0,
+     6
+    ],
+    "D": [
+     3,
+     203,
+     0,
+     7
+    ],
+    "I": [
+     0,
+     1,
+     0,
+     0
+    ]
+   },
+   "d": "2026-12-16",
+   "type": "2/3 Yea-And-Nay",
+   "q": "On Motion to Suspend the Rules and Pass, as Amended",
+   "measure": "HR 11115",
+   "title": "Fuel Freedom Act",
+   "result": "Failed",
+   "y": "117",
+   "n_": "301",
+   "u": "https://clerk.house.gov/Votes/2026371"
+  },
+  "2026-372": {
+   "ch": "H",
+   "n": 372,
+   "p": {
+    "R": [
+     215,
+     0,
+     0,
+     3
+    ],
+    "D": [
+     34,
+     173,
+     0,
+     6
+    ],
+    "I": [
+     1,
+     0,
+     0,
+     0
+    ]
+   },
+   "d": "2026-12-16",
+   "type": "2/3 Yea-And-Nay",
+   "q": "On Motion to Suspend the Rules and Pass",
+   "measure": "HJRES 152",
+   "title": "Proposing an amendment to the Constitution of the United States to ensure that only citizens are eligible to vote in Federal elections",
+   "result": "Failed",
+   "y": "250",
+   "n_": "173",
+   "u": "https://clerk.house.gov/Votes/2026372"
+  },
+  "2026-373": {
+   "ch": "H",
+   "n": 373,
+   "p": {
+    "R": [
+     211,
+     4,
+     0,
+     3
+    ],
+    "D": [
+     5,
+     203,
+     0,
+     5
+    ],
+    "I": [
+     0,
+     1,
+     0,
+     0
+    ]
+   },
+   "d": "2026-12-16",
+   "type": "2/3 Yea-And-Nay",
+   "q": "On Motion to Suspend the Rules and Concur in the Senate Amendment",
+   "measure": "HR 4931",
+   "title": "To authorize the Secretary of the Interior to extend certain leases within units of the National Park System without opening the lease to bidding",
+   "result": "Failed",
+   "y": "216",
+   "n_": "208",
+   "u": "https://clerk.house.gov/Votes/2026373"
+  },
+  "2026-374": {
+   "ch": "H",
+   "n": 374,
+   "p": {
+    "R": [
+     210,
+     4,
+     0,
+     4
+    ],
+    "D": [
+     6,
+     202,
+     0,
+     5
+    ],
+    "I": [
+     1,
+     0,
+     0,
+     0
+    ]
+   },
+   "d": "2026-12-16",
+   "type": "2/3 Yea-And-Nay",
+   "q": "On Motion to Suspend the Rules and Pass",
+   "measure": "HR 11346",
+   "title": "D.C. Violent Crime Accountability Act",
+   "result": "Failed",
+   "y": "217",
+   "n_": "206",
+   "u": "https://clerk.house.gov/Votes/2026374"
+  },
+  "2026-375": {
+   "ch": "H",
+   "n": 375,
+   "p": {
+    "R": [
+     214,
+     0,
+     0,
+     4
+    ],
+    "D": [
+     208,
+     0,
+     0,
+     5
+    ],
+    "I": [
+     1,
+     0,
+     0,
+     0
+    ]
+   },
+   "d": "2026-12-16",
+   "type": "2/3 Yea-And-Nay",
+   "q": "On Motion to Suspend the Rules and Pass",
+   "measure": "S 6019",
+   "title": "James T. Woods Act",
+   "result": "Passed",
+   "y": "423",
+   "n_": "0",
+   "u": "https://clerk.house.gov/Votes/2026375"
+  },
+  "2026-376": {
+   "ch": "H",
+   "n": 376,
+   "p": {
+    "R": [
+     200,
+     14,
+     0,
+     3
+    ],
+    "D": [
+     207,
+     1,
+     0,
+     5
+    ],
+    "I": [
+     1,
+     0,
+     0,
+     0
+    ]
+   },
+   "d": "2026-12-16",
+   "type": "2/3 Yea-And-Nay",
+   "q": "On Motion to Suspend the Rules and Agree",
+   "measure": "HRES 1704",
+   "title": "Providing for the concurrence by the House in the Senate amendment to H.R. 6703, with amendments",
+   "result": "Passed",
+   "y": "408",
+   "n_": "15",
+   "u": "https://clerk.house.gov/Votes/2026376"
+  },
+  "2026-377": {
+   "ch": "H",
+   "n": 377,
+   "p": {
+    "R": [
+     205,
+     10,
+     0,
+     3
+    ],
+    "D": [
+     207,
+     0,
+     0,
+     6
+    ],
+    "I": [
+     1,
+     0,
+     0,
+     0
+    ]
+   },
+   "d": "2026-12-16",
+   "type": "2/3 Yea-And-Nay",
+   "q": "On Motion to Suspend the Rules and Pass, as Amended",
+   "measure": "HR 7273",
+   "title": "NASA Authorization Act",
+   "result": "Passed",
+   "y": "413",
+   "n_": "10",
+   "u": "https://clerk.house.gov/Votes/2026377"
+  },
+  "2026-378": {
+   "ch": "H",
+   "n": 378,
+   "p": {
+    "R": [
+     209,
+     5,
+     0,
+     4
+    ],
+    "D": [
+     162,
+     46,
+     0,
+     5
+    ],
+    "I": [
+     1,
+     0,
+     0,
+     0
+    ]
+   },
+   "d": "2026-12-16",
+   "type": "2/3 Yea-And-Nay",
+   "q": "On Motion to Suspend the Rules and Concur in the Senate Amendment",
+   "measure": "HR 9237",
+   "title": "Take Care of America\u2019s Veterans Act",
+   "result": "Passed",
+   "y": "372",
+   "n_": "51",
+   "u": "https://clerk.house.gov/Votes/2026378"
   }
  },
  "rcSeen": {
