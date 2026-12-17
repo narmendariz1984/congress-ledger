@@ -630,10 +630,10 @@
   "checked": "2026-11-17"
  },
  "119-hr185": {
-  "checked": "2026-12-04",
-  "d": "2025-01-03",
-  "t": "Two analyses are included below. The first, updated analysis below is based on draft bill text that was made available by the House of Representatives and differs from the bill text as introduced.",
-  "v": "Introduced in House"
+  "checked": "2026-12-17",
+  "d": "2026-12-02",
+  "t": "This bill strengthens the disclosure requirements under the Epstein Files Transparency Act (EFTA) and establishes a mechanism to enforce the requirements.",
+  "v": "Passed House"
  },
  "119-hr186": {
   "checked": "2026-11-17",
@@ -2449,6 +2449,12 @@
   "checked": "2026-12-15",
   "d": "2026-05-04",
   "t": "This bill extends from 72 hours to not less than 15 days the time period to notify the Purchased/Referred Care (PRC) program of emergency medical care received from a non-Indian Health Service (IHS) medical provider or at a non-IHS medical facility.",
+  "v": "Introduced in House"
+ },
+ "119-hr8730": {
+  "checked": "2026-12-17",
+  "d": "2026-05-11",
+  "t": "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as introduced.",
   "v": "Introduced in House"
  },
  "119-hr875": {

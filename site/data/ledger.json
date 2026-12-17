@@ -1401,7 +1401,7 @@
     ],
     "t": 15
    },
-   "fetched": "2026-12-17T13:14:07+00:00",
+   "fetched": "2026-12-17T18:29:14+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -3603,7 +3603,7 @@
      "who": "Susan Collins"
     }
    ],
-   "fetched": "2026-12-17T13:14:07+00:00",
+   "fetched": "2026-12-17T18:29:14+00:00",
    "fns": {
     "a": {
      "src": "House Budget Committee",
@@ -5410,7 +5410,7 @@
     ],
     "t": 2
    },
-   "fetched": "2026-12-17T13:14:07+00:00",
+   "fetched": "2026-12-17T18:29:14+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -5478,7 +5478,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-17T13:14:07+00:00",
+   "fetched": "2026-12-17T18:29:14+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -5797,7 +5797,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-17T13:14:07+00:00",
+   "fetched": "2026-12-17T18:29:14+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -5886,7 +5886,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-17T13:14:07+00:00",
+   "fetched": "2026-12-17T18:29:14+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -5898,7 +5898,7 @@
    "introduced": "2026-12-09",
    "latest": {
     "actionDate": "2026-12-15",
-    "text": "Cloture motion on the measure presented in Senate."
+    "text": "Cloture motion on the measure presented in Senate. (CR S6539)"
    },
    "num": "H.R. 11270",
    "number": 11270,
@@ -5971,7 +5971,7 @@
     {
      "ch": "S",
      "d": "2026-12-15",
-     "e": "Cloture motion on the measure presented in Senate.",
+     "e": "Cloture motion on the measure presented in Senate. (CR S6539)",
      "fn": "cg"
     },
     {
@@ -5983,7 +5983,7 @@
     {
      "ch": "S",
      "d": "2026-12-15",
-     "e": "Motion to proceed to measure considered in Senate.",
+     "e": "Motion to proceed to measure considered in Senate. (CR S6538)",
      "fn": "cg"
     }
    ],
@@ -6002,7 +6002,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-17T13:14:07+00:00",
+   "fetched": "2026-12-17T18:29:14+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -6168,7 +6168,7 @@
     ],
     "t": 3
    },
-   "fetched": "2026-12-17T13:14:07+00:00",
+   "fetched": "2026-12-17T18:29:14+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -6179,8 +6179,9 @@
    "id": "119-hr11424",
    "introduced": "2026-12-15",
    "latest": {
-    "actionDate": "2026-12-15",
-    "text": "Referred to the Committee on Transportation and Infrastructure, and in addition to the Committees on Natural Resources, and Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned."
+    "actionDate": "2026-12-16",
+    "actionTime": "22:46:22",
+    "text": "Motion to reconsider laid on the table Agreed to without objection."
    },
    "num": "H.R. 11424",
    "number": 11424,
@@ -6265,7 +6266,7 @@
     ],
     "t": 25
    },
-   "fetched": "2026-12-17T13:14:07+00:00",
+   "fetched": "2026-12-17T18:29:14+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -9452,7 +9453,7 @@
     ],
     "t": 28
    },
-   "fetched": "2026-12-17T00:10:13+00:00",
+   "fetched": "2026-12-17T18:29:14+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -12322,22 +12323,39 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-17T13:14:07+00:00",
+   "fetched": "2026-12-17T18:29:14+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
      "t": "Bill text, actions and cosponsors.",
      "u": "https://www.congress.gov/bill/119th-congress/house-bill/185"
+    },
+    "veto": {
+     "src": "Congress.gov, all actions",
+     "t": "2026-12-16: Vetoed by President. Veto message printed as H. Doc. 119-216.",
+     "u": "https://www.congress.gov/bill/119th-congress/house-bill/185/all-actions"
     }
    },
    "id": "119-hr185",
    "introduced": "2025-01-03",
    "latest": {
-    "actionDate": "2026-12-04",
-    "text": "Presented to President."
+    "actionDate": "2026-12-16",
+    "text": "Vetoed by President."
    },
    "num": "H.R. 185",
    "number": 185,
+   "outcome": {
+    "by": "Donald Trump",
+    "d": "2026-12-16",
+    "fn": "veto",
+    "how": "vetoed",
+    "msg": "https://www.govinfo.gov/app/details/CDOC-119hdoc216",
+    "msgLabel": "H. Doc. 119-216",
+    "pp": "R",
+    "pres": "Donald Trump",
+    "v": "",
+    "where": "Vetoed"
+   },
    "passed": {
     "H": {
      "d": "2026-12-01",
@@ -12356,11 +12374,11 @@
     "p": "D",
     "s": "MA-2"
    },
-   "status": "passed1",
+   "status": "vetoed",
    "sum": {
-    "d": "2025-01-03",
-    "t": "Two analyses are included below. The first, updated analysis below is based on draft bill text that was made available by the House of Representatives and differs from the bill text as introduced.",
-    "v": "Introduced in House"
+    "d": "2026-12-02",
+    "t": "This bill strengthens the disclosure requirements under the Epstein Files Transparency Act (EFTA) and establishes a mechanism to enforce the requirements.",
+    "v": "Passed House"
    },
    "timeline": [
     {
@@ -12412,6 +12430,13 @@
      "d": "2026-12-04",
      "e": "Presented to President.",
      "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-12-16",
+     "e": "Vetoed by President.",
+     "fn": "cg",
+     "k": "kill"
     },
     {
      "ch": "H",
@@ -16302,7 +16327,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-17T13:14:07+00:00",
+   "fetched": "2026-12-17T18:29:14+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -16387,7 +16412,7 @@
     {
      "ch": "S",
      "d": "2026-12-15",
-     "e": "Passed Senate without amendment by Unanimous Consent.",
+     "e": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6566)",
      "fn": "cg"
     },
     {
@@ -17370,7 +17395,7 @@
     ],
     "t": 8
    },
-   "fetched": "2026-12-17T13:14:07+00:00",
+   "fetched": "2026-12-17T18:29:14+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -17710,7 +17735,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-17T13:14:07+00:00",
+   "fetched": "2026-12-17T18:29:14+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -17750,12 +17775,6 @@
     "v": "Passed Senate"
    },
    "timeline": [
-    {
-     "ch": "H",
-     "d": "2026-09-10",
-     "e": "Committee on Agriculture discharged.",
-     "fn": "cg"
-    },
     {
      "ch": "H",
      "d": "2026-09-10",
@@ -17809,6 +17828,12 @@
      "ch": "H",
      "d": "2026-12-16",
      "e": "House agreed to the Senate amendment with amendment pursuant to H.Res. 1703.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-12-16",
+     "e": "Resolving differences -- House actions: House agreed to the Senate amendment with amendment pursuant to H.Res. 1703.",
      "fn": "cg"
     }
    ],
@@ -17968,7 +17993,7 @@
     ],
     "t": 3
    },
-   "fetched": "2026-12-17T13:14:07+00:00",
+   "fetched": "2026-12-17T18:29:14+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -18687,7 +18712,7 @@
     ],
     "t": 2
    },
-   "fetched": "2026-12-16T17:59:32+00:00",
+   "fetched": "2026-12-17T18:29:14+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -20632,7 +20657,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-17T13:14:07+00:00",
+   "fetched": "2026-12-17T18:29:14+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -22965,7 +22990,7 @@
     ],
     "t": 4
    },
-   "fetched": "2026-12-04T19:09:55+00:00",
+   "fetched": "2026-12-17T18:29:14+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -26123,7 +26148,7 @@
     ],
     "t": 4
    },
-   "fetched": "2026-12-01T19:34:20+00:00",
+   "fetched": "2026-12-17T18:29:14+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -29762,7 +29787,7 @@
     ],
     "t": 313
    },
-   "fetched": "2026-12-17T13:14:07+00:00",
+   "fetched": "2026-12-17T18:29:14+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -29832,7 +29857,7 @@
     {
      "ch": "S",
      "d": "2026-12-15",
-     "e": "Passed Senate without amendment by Unanimous Consent.",
+     "e": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6516)",
      "fn": "cg"
     },
     {
@@ -29902,7 +29927,7 @@
      "who": "Clay Higgins"
     }
    ],
-   "fetched": "2026-12-17T13:14:07+00:00",
+   "fetched": "2026-12-17T18:29:14+00:00",
    "fns": {
     "a": {
      "src": "Wikipedia",
@@ -33069,7 +33094,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-17T13:14:07+00:00",
+   "fetched": "2026-12-17T18:29:14+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -36277,7 +36302,7 @@
      "who": "Angus King"
     }
    ],
-   "fetched": "2026-12-17T13:14:07+00:00",
+   "fetched": "2026-12-17T18:29:14+00:00",
    "fns": {
     "a": {
      "src": "Washington Times",
@@ -40139,7 +40164,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-17T13:14:07+00:00",
+   "fetched": "2026-12-17T18:29:14+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -40158,10 +40183,8 @@
    "number": 6703,
    "passed": {
     "H": {
-     "d": "2025-12-17",
-     "how": "roll",
-     "roll": 349,
-     "v": "216–211"
+     "d": "2026-12-16",
+     "how": ""
     },
     "S": {
      "d": "2026-12-15",
@@ -40198,7 +40221,7 @@
     {
      "ch": "H",
      "d": "2025-12-17",
-     "e": "Passed/agreed to in House: On passage Passed by the Yeas and Nays: 216 - 211 (Roll no. 349).",
+     "e": "Passed/agreed to in House: On passage Passed by the Yeas and Nays: 216 - 211 (Roll no. 349). (text: CR H5956-5966)",
      "fn": "cg",
      "v": "216–211"
     },
@@ -40225,6 +40248,18 @@
      "ch": "S",
      "d": "2026-12-15",
      "e": "Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous Consent.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-12-16",
+     "e": "House agreed to Senate amendment with amendments pursuant to H. Res. 1704",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-12-16",
+     "e": "Resolving differences -- House actions: House agreed to Senate amendment with amendments pursuant to H. Res. 1704",
      "fn": "cg"
     }
    ],
@@ -40354,7 +40389,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-16T01:32:53+00:00",
+   "fetched": "2026-12-17T18:29:14+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -42329,7 +42364,7 @@
     ],
     "t": 3
    },
-   "fetched": "2026-12-17T13:14:07+00:00",
+   "fetched": "2026-12-17T18:29:14+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -42340,8 +42375,9 @@
    "id": "119-hr7273",
    "introduced": "2026-01-30",
    "latest": {
-    "actionDate": "2026-02-04",
-    "text": "Ordered to be Reported (Amended) by the Yeas and Nays: 37 - 0."
+    "actionDate": "2026-12-16",
+    "actionTime": "23:18:44",
+    "text": "Motion to reconsider laid on the table Agreed to without objection."
    },
    "num": "H.R. 7273",
    "number": 7273,
@@ -43073,7 +43109,7 @@
     ],
     "t": 87
    },
-   "fetched": "2026-12-17T13:14:07+00:00",
+   "fetched": "2026-12-17T18:29:14+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -44515,7 +44551,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-16T17:59:32+00:00",
+   "fetched": "2026-12-17T18:29:14+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -44626,7 +44662,7 @@
     ],
     "t": 15
    },
-   "fetched": "2026-12-16T01:32:53+00:00",
+   "fetched": "2026-12-17T18:29:14+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -46934,7 +46970,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-17T00:10:13+00:00",
+   "fetched": "2026-12-17T18:29:14+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -47661,7 +47697,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-16T17:59:32+00:00",
+   "fetched": "2026-12-17T18:29:14+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -47765,6 +47801,147 @@
    "title": "Indian Health Service Emergency Claims Parity Act",
    "type": "hr",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/8658"
+  },
+  {
+   "area": "Foreign Trade and International Finance",
+   "auto": true,
+   "congress": 119,
+   "cosponsors": {
+    "d": 72,
+    "i": 0,
+    "r": 104,
+    "st": [
+     "AL",
+     "AR",
+     "AZ",
+     "CA",
+     "CO",
+     "CT",
+     "DC",
+     "DE",
+     "FL",
+     "GA",
+     "IA",
+     "IL",
+     "IN",
+     "KS",
+     "KY",
+     "LA",
+     "MD",
+     "MI",
+     "MN",
+     "MO",
+     "MS",
+     "MT",
+     "NC",
+     "NE",
+     "NH",
+     "NJ",
+     "NM",
+     "NV",
+     "NY",
+     "OH",
+     "OK",
+     "OR",
+     "PA",
+     "SC",
+     "TN",
+     "TX",
+     "UT",
+     "VA",
+     "WA",
+     "WI",
+     "WV",
+     "WY"
+    ],
+    "t": 176
+   },
+   "fetched": "2026-12-17T18:29:14+00:00",
+   "fns": {
+    "cg": {
+     "src": "Congress.gov",
+     "t": "Bill text, actions and cosponsors.",
+     "u": "https://www.congress.gov/bill/119th-congress/house-bill/8730"
+    }
+   },
+   "id": "119-hr8730",
+   "introduced": "2026-05-11",
+   "latest": {
+    "actionDate": "2026-12-16",
+    "actionTime": "21:07:57",
+    "text": "At the conclusion of debate, the Yeas and Nays were demanded and ordered. Pursuant to the provisions of clause 8, rule XX, the chair announced that further proceedings on the motion would be postponed."
+   },
+   "num": "H.R. 8730",
+   "number": 8730,
+   "passed": {
+    "H": {
+     "d": "2026-12-09",
+     "how": "voice"
+    },
+    "S": {
+     "d": "2026-12-16",
+     "how": "uc"
+    }
+   },
+   "reached": 4,
+   "sponsor": {
+    "n": "John R. Moolenaar",
+    "p": "R",
+    "s": "MI-2"
+   },
+   "status": "passed1",
+   "sum": {
+    "d": "2026-05-11",
+    "t": "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as introduced.",
+    "v": "Introduced in House"
+   },
+   "timeline": [
+    {
+     "ch": "H",
+     "d": "2026-05-11",
+     "e": "Introduced in House",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-12-09",
+     "e": "The title of the measure was amended. Agreed to without objection.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-12-09",
+     "e": "Motion to reconsider laid on the table Agreed to without objection.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-12-09",
+     "e": "On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H6670-6676)",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-12-09",
+     "e": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H6670-6676)",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-16",
+     "e": "Passed Senate with amendments by Unanimous Consent.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-16",
+     "e": "Passed/agreed to in Senate: Passed Senate with amendments by Unanimous Consent.",
+     "fn": "cg"
+    }
+   ],
+   "title": "Connected Vehicle Security Act of 2026",
+   "type": "hr",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/8730"
   },
   {
    "area": "Immigration",
@@ -48737,7 +48914,7 @@
     ],
     "t": 30
    },
-   "fetched": "2026-12-17T13:14:07+00:00",
+   "fetched": "2026-12-17T18:29:14+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -48932,7 +49109,7 @@
     ],
     "t": 7
    },
-   "fetched": "2026-12-17T13:14:07+00:00",
+   "fetched": "2026-12-17T18:29:14+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -49012,7 +49189,7 @@
     {
      "ch": "S",
      "d": "2026-12-15",
-     "e": "Passed Senate without amendment by Unanimous Consent.",
+     "e": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6567)",
      "fn": "cg"
     },
     {
@@ -49287,7 +49464,7 @@
     ],
     "t": 11
    },
-   "fetched": "2026-12-16T01:32:53+00:00",
+   "fetched": "2026-12-17T18:29:14+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -49543,7 +49720,7 @@
     ],
     "t": 109
    },
-   "fetched": "2026-12-16T01:32:53+00:00",
+   "fetched": "2026-12-17T18:29:14+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -52121,7 +52298,7 @@
     ],
     "t": 9
    },
-   "fetched": "2026-12-17T13:14:07+00:00",
+   "fetched": "2026-12-17T18:29:14+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -52328,7 +52505,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-17T13:14:07+00:00",
+   "fetched": "2026-12-17T18:29:14+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -52687,7 +52864,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-17T13:14:07+00:00",
+   "fetched": "2026-12-17T18:29:14+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -53199,7 +53376,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-17T13:14:07+00:00",
+   "fetched": "2026-12-17T18:29:14+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -53826,7 +54003,7 @@
     ],
     "t": 6
    },
-   "fetched": "2026-12-17T13:14:07+00:00",
+   "fetched": "2026-12-17T18:29:14+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -53935,7 +54112,7 @@
     ],
     "t": 5
    },
-   "fetched": "2026-12-17T13:14:07+00:00",
+   "fetched": "2026-12-17T18:29:14+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -54199,7 +54376,7 @@
     ],
     "t": 4
    },
-   "fetched": "2026-12-17T13:14:07+00:00",
+   "fetched": "2026-12-17T18:29:14+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -55101,7 +55278,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-17T13:14:07+00:00",
+   "fetched": "2026-12-17T18:29:14+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -56281,7 +56458,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-17T13:14:07+00:00",
+   "fetched": "2026-12-17T18:29:14+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -56517,7 +56694,7 @@
     ],
     "t": 15
    },
-   "fetched": "2026-12-17T13:14:07+00:00",
+   "fetched": "2026-12-17T18:29:14+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -57126,7 +57303,7 @@
     ],
     "t": 3
    },
-   "fetched": "2026-12-17T13:14:07+00:00",
+   "fetched": "2026-12-17T18:29:14+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -58396,7 +58573,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-17T13:14:07+00:00",
+   "fetched": "2026-12-17T18:29:14+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -58860,7 +59037,7 @@
     ],
     "t": 2
    },
-   "fetched": "2026-12-17T13:14:07+00:00",
+   "fetched": "2026-12-17T18:29:14+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -59099,7 +59276,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-17T13:14:07+00:00",
+   "fetched": "2026-12-17T18:29:14+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -59737,7 +59914,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-17T13:14:07+00:00",
+   "fetched": "2026-12-17T18:29:14+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -59877,7 +60054,7 @@
      "who": "Dan Sullivan"
     }
    ],
-   "fetched": "2026-12-17T13:14:07+00:00",
+   "fetched": "2026-12-17T18:29:14+00:00",
    "fns": {
     "a": {
      "src": "Senate Democrats floor wrap-up",
@@ -59973,7 +60150,7 @@
      "who": "Rand Paul"
     }
    ],
-   "fetched": "2026-12-17T13:14:07+00:00",
+   "fetched": "2026-12-17T18:29:14+00:00",
    "fns": {
     "a": {
      "src": "Senate Democrats floor wrap-up",
@@ -60553,7 +60730,7 @@
     ],
     "t": 2
    },
-   "fetched": "2026-12-17T13:14:07+00:00",
+   "fetched": "2026-12-17T18:29:14+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -60664,7 +60841,7 @@
     ],
     "t": 7
    },
-   "fetched": "2026-12-17T13:14:07+00:00",
+   "fetched": "2026-12-17T18:29:14+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -61135,7 +61312,7 @@
     ],
     "t": 11
    },
-   "fetched": "2026-12-17T13:14:07+00:00",
+   "fetched": "2026-12-17T18:29:14+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -62311,7 +62488,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-16T17:59:32+00:00",
+   "fetched": "2026-12-17T18:29:14+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -62389,7 +62566,7 @@
     {
      "ch": "S",
      "d": "2026-12-15",
-     "e": "Senate agreed to the House amendment to S. 4631 by Unanimous Consent.",
+     "e": "Senate agreed to the House amendment to S. 4631 by Unanimous Consent. (consideration: CR S6519)",
      "fn": "cg"
     },
     {
@@ -62424,7 +62601,7 @@
     ],
     "t": 9
    },
-   "fetched": "2026-12-17T13:14:07+00:00",
+   "fetched": "2026-12-17T18:29:14+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -63487,7 +63664,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-17T13:14:07+00:00",
+   "fetched": "2026-12-17T18:29:14+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -63576,7 +63753,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-17T13:14:07+00:00",
+   "fetched": "2026-12-17T18:29:14+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -63782,7 +63959,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-17T13:14:07+00:00",
+   "fetched": "2026-12-17T18:29:14+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -65461,7 +65638,7 @@
     ],
     "t": 13
    },
-   "fetched": "2026-12-17T13:14:07+00:00",
+   "fetched": "2026-12-17T18:29:14+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -70947,7 +71124,7 @@
    }
   ]
  },
- "generatedAt": "2026-12-17T16:56:10+00:00",
+ "generatedAt": "2026-12-17T18:29:14+00:00",
  "meta": {
   "calendar": {
    "after": "2027 schedule not posted",
