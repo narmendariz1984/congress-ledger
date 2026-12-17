@@ -62,6 +62,12 @@
   "t": "This joint resolution reinstates provisions of District of Columbia (DC) tax law to conform with federal tax law. As background, DC generally automatically adopts changes to federal tax law (known as rolling conformity).",
   "v": "Public Law"
  },
+ "119-hjres152": {
+  "checked": "2026-12-17",
+  "d": "2026-03-19",
+  "t": "This joint resolution proposes a constitutional amendment specifying that only U.S. citizens may vote in any primary or other election for (1) President or Vice President, (2) electors for President or Vice President, or (3) Senator or Representative in Congress.",
+  "v": "Introduced in House"
+ },
  "119-hjres20": {
   "checked": "2026-11-17",
   "d": "2025-05-09",
@@ -185,6 +191,12 @@
   "t": "This bill allows 403(b) retirement plans (i.e., retirement plans designed for certain employees of public schools, charities, and churches) to invest in collective investment trusts, which are a group of pooled investment assets held by a bank or trust company, and in insurance company separate accounts.",
   "v": "Introduced in House"
  },
+ "119-hr10136": {
+  "checked": "2026-12-17",
+  "d": "2026-10-29",
+  "t": "This bill directs the Forest Service, upon the request of the State of Arkansas, to convey the Crossett Experimental Forest, the R.R. Reynolds Research Natural Area, and associated facilities to the state.",
+  "v": "Reported to House"
+ },
  "119-hr10159": {
   "checked": "2026-11-21",
   "d": "2026-08-27",
@@ -239,6 +251,18 @@
   "t": "This bill prohibits federal education funding for any elementary or secondary school that directly or indirectly receives support from the Chinese government.",
   "v": "Introduced in House"
  },
+ "119-hr11115": {
+  "checked": "2026-12-17",
+  "d": "2026-12-11",
+  "t": "The following analysis is based on draft bill text that was made available by the House of Representatives.",
+  "v": "Other Summary Version, House"
+ },
+ "119-hr11158": {
+  "checked": "2026-12-17",
+  "d": "2026-11-24",
+  "t": "This bill generally addresses the detention, removal, and other rights of children who are non-U.S. nationals ( aliens under federal law), including by revising detention restrictions and expanding expedited repatriation.",
+  "v": "Introduced in House"
+ },
  "119-hr1118": {
   "checked": "2026-11-17",
   "d": "2025-02-07",
@@ -257,14 +281,38 @@
   "t": "This bill generally prohibits Members of Congress, Supreme Court Justices and federal judges, the President and the Vice President, and their spouses and dependent children, as well as Cabinet and other senior federal officials, from purchasing covered investments (e.g., stocks and cryptocurrencies).",
   "v": "Introduced in House"
  },
+ "119-hr11244": {
+  "checked": "2026-12-17",
+  "d": "2026-12-08",
+  "t": "This bill sets forth policies and authorities for FY2027 covering Department of Defense (DOD) programs and activities, military construction, the national security programs of the Department of Energy (DOE), the intelligence and intelligence-related activities of the federal government, the Department of State, and…",
+  "v": "Introduced in House"
+ },
  "119-hr11270": {
   "checked": "2026-12-15",
   "d": "2026-12-09",
   "t": "This bill (commonly known as the farm bill) reauthorizes through FY2031 and modifies Department of Agriculture programs that address commodity support, conservation, trade and international food aid, nutrition assistance, farm credit, rural development, research and extension activities, forestry, energy…",
   "v": "Introduced in House"
  },
+ "119-hr11346": {
+  "checked": "2026-12-17"
+ },
  "119-hr11373": {
-  "checked": "2026-12-15"
+  "checked": "2026-12-17",
+  "d": "2026-12-13",
+  "t": "The following analysis is based on draft bill text that was made available by the House of Representatives.",
+  "v": "Other Summary Version, House"
+ },
+ "119-hr11424": {
+  "checked": "2026-12-17",
+  "d": "2026-12-15",
+  "t": "This bill authorizes or modifies certain water resource infrastructure projects and programs of the U.S. Army Corps of Engineers and a variety of programs of the Environmental Protection Agency (EPA).",
+  "v": "Introduced in House"
+ },
+ "119-hr1144": {
+  "checked": "2026-12-17",
+  "d": "2026-12-08",
+  "t": "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as introduced.",
+  "v": "Other Summary Version, House"
  },
  "119-hr1155": {
   "checked": "2026-12-10",
@@ -647,6 +695,12 @@
   "t": "This act provides continuing FY2025 appropriations for federal agencies and extends various expiring programs and authorities.",
   "v": "Public Law"
  },
+ "119-hr197": {
+  "checked": "2026-12-17",
+  "d": "2025-01-03",
+  "t": "This bill directs the Forest Service to exchange specified land along the shoreline of Lake Winnibigoshish (commonly known as Lake Winnie) in the Chippewa National Forest in Minnesota for specified land owned by Big Winnie Land and Timber, LLC (BWLT), if BWLT offers to make the exchange.",
+  "v": "Introduced in House"
+ },
  "119-hr1993": {
   "checked": "2026-12-09",
   "d": "2025-03-10",
@@ -827,6 +881,12 @@
   "t": "This bill takes approximately 204.14 acres of specified lands in El Dorado County, California, into trust for the benefit of the Shingle Springs Band of Miwok Indians. The bill revokes a specified public land order and administratively transfers the land from the Forest Service to the Department of the Interior.",
   "v": "Introduced in House"
  },
+ "119-hr2306": {
+  "checked": "2026-12-17",
+  "d": "2026-12-10",
+  "t": "This bill extends through 2033 the Adams Memorial Commission, whose purpose is to establish a permanent memorial in Washington, DC, to honor John Adams and his legacy.",
+  "v": "Passed Senate"
+ },
  "119-hr2312": {
   "checked": "2026-11-17",
   "d": "2025-12-30",
@@ -840,10 +900,16 @@
   "v": "Public Law"
  },
  "119-hr2317": {
-  "checked": "2026-12-10",
-  "d": "2025-03-25",
-  "t": "This bill provides for the designation, conveyance, exchange, sale, or disposal of certain federal lands in Nevada.",
-  "v": "Introduced in House"
+  "checked": "2026-12-17",
+  "d": "2026-12-04",
+  "t": "This bill provides for the designation, conveyance, exchange, sale, or disposal of certain federal lands in Nevada. Additionally, federal land in Utah must be conveyed upon request to the city of St.",
+  "v": "Passed Senate"
+ },
+ "119-hr2332": {
+  "checked": "2026-12-17",
+  "d": "2026-09-28",
+  "t": "This bill requires the Federal Bureau of Investigation to provide criminal history record information to a state occupational or professional licensing authority for the purpose of conducting background checks on individuals seeking a license to practice in an interstate compact member state.",
+  "v": "Reported to House"
  },
  "119-hr2347": {
   "checked": "2026-12-04",
@@ -930,6 +996,12 @@
   "t": "This bill requires public elementary and middle schools, as a condition of receiving certain federal funds for elementary and secondary education, to obtain parental consent before changing a student's gender on school forms or changing a student's sex-based accommodations.",
   "v": "Introduced in House"
  },
+ "119-hr2625": {
+  "checked": "2026-12-17",
+  "d": "2025-04-03",
+  "t": "This bill revises terminology used under the Veteran Readiness and Employment program, specifically by replacing the use of employment handicap with employment barrier .",
+  "v": "Introduced in House"
+ },
  "119-hr2659": {
   "checked": "2026-11-17",
   "d": "2025-08-15",
@@ -965,6 +1037,12 @@
   "d": "2025-01-09",
   "t": "This bill renames the Gulf of Mexico as the Gulf of America and directs federal agencies to update their documents and maps to incorporate the new name.",
   "v": "Introduced in House"
+ },
+ "119-hr2768": {
+  "checked": "2026-12-17",
+  "d": "2026-04-02",
+  "t": "This bill requires the Department of Agriculture to study the feasibility of designating the Benton MacKaye Trail (located in Georgia, Tennessee, and North Carolina) as a national scenic trail.",
+  "v": "Reported to House"
  },
  "119-hr2785": {
   "checked": "2026-12-15",
@@ -1111,7 +1189,7 @@
   "v": "Introduced in House"
  },
  "119-hr3187": {
-  "checked": "2026-11-17",
+  "checked": "2026-12-17",
   "d": "2025-09-15",
   "t": "This bill directs the Forest Service to convey approximately one acre of land to Perry County, Arkansas, upon the request of the county. The county must use the land for public purposes, such as supporting education and youth development.",
   "v": "Reported to House"
@@ -1479,6 +1557,12 @@
   "t": "This bill directs the Department of the Interior to convey approximately 7 acres of specified land (in two parcels) within the Vicksburg National Military Park to Mississippi for an interpretive center.",
   "v": "Reported to House"
  },
+ "119-hr4490": {
+  "checked": "2026-12-17",
+  "d": "2025-07-17",
+  "t": "This bill authorizes the President to extend diplomatic immunities and privileges provided by the International Organizations Immunities Act, including immunity from certain lawsuits and exemption from property taxes, to specified international regional and research organizations.",
+  "v": "Introduced in House"
+ },
  "119-hr452": {
   "checked": "2026-11-17",
   "d": "2025-12-12",
@@ -1600,10 +1684,10 @@
   "v": "Reported to House"
  },
  "119-hr4931": {
-  "checked": "2026-12-10",
-  "d": "2025-08-08",
-  "t": "This bill allows the National Park Service (NPS) to extend long-term leases of federal property within the national parks without complying with competitive bidding requirements if the lessee entered into the lease no less than five years before the date on which the extension takes effect and is in compliance with…",
-  "v": "Introduced in House"
+  "checked": "2026-12-17",
+  "d": "2026-12-08",
+  "t": "This bill allows the National Park Service (NPS) to extend long-term leases of federal property within the national parks without complying with competitive bidding requirements if certain criteria are met.",
+  "v": "Passed Senate"
  },
  "119-hr495": {
   "checked": "2026-11-18",
@@ -2070,6 +2154,12 @@
   "t": "This bill reauthorizes through FY2028 the planning, design, and construction of the Assiniboine and Sioux Rural Water System and the Dry Prairie Rural Water System, both located in Montana.",
   "v": "Introduced in House"
  },
+ "119-hr7273": {
+  "checked": "2026-12-17",
+  "d": "2026-12-16",
+  "t": "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as introduced. NASA Authorization Act of 2026 This bill reauthorizes through FY2027 the programs and activities of the National Aeronautics and Space Administration (NASA).",
+  "v": "Other Summary Version, House"
+ },
  "119-hr736": {
   "checked": "2026-11-18",
   "d": "2025-01-24",
@@ -2107,10 +2197,10 @@
   "v": "Introduced in House"
  },
  "119-hr7613": {
-  "checked": "2026-12-11",
-  "d": "2026-04-09",
-  "t": "This bill addresses aviation safety by increasing requirements for aircraft tracking and communication using Automatic Dependent Surveillance-Broadcast (ADS-B) technology and expanding oversight.",
-  "v": "Reported to House"
+  "checked": "2026-12-17",
+  "d": "2026-12-11",
+  "t": "This bill strengthens aviation safety requirements for aircraft tracking and communication using Automatic Dependent Surveillance-Broadcast (ADS-B) technology and expands federal oversight.",
+  "v": "Passed Senate"
  },
  "119-hr7618": {
   "checked": "2026-12-15",
@@ -2271,6 +2361,12 @@
   "t": "This bill directs the Forest Service to convey specified property to Gila County, Arizona, upon the county's submission of a written request for such conveyance.",
   "v": "Introduced in House"
  },
+ "119-hr8409": {
+  "checked": "2026-12-17",
+  "d": "2026-04-21",
+  "t": "This bill extends from 60 days to 90 days the period during which an applicant for federal disaster assistance may appeal a decision relating to such assistance (e.g., eligibility or funding amounts). The period begins on the day the applicant receives notice of the decision.",
+  "v": "Introduced in House"
+ },
  "119-hr8428": {
   "checked": "2026-11-17",
   "d": "2026-04-22",
@@ -2410,7 +2506,7 @@
   "v": "Reported to House"
  },
  "119-hr9237": {
-  "checked": "2026-12-15",
+  "checked": "2026-12-17",
   "d": "2026-06-10",
   "t": "This bill addresses veterans’ benefits, health care, counseling, Department of Veterans Affairs (VA) personnel, VA infrastructure, and the Veterans Community Care Program (VCCP).",
   "v": "Introduced in House"
@@ -2432,6 +2528,12 @@
   "d": "2026-09-10",
   "t": "The bill requires state utility regulators and nonregulated utilities to consider implementing a standard to hold certain large-load customers responsible for the costs associated with any generation, transmission, or distribution upgrade of electric service necessary to serve such customers.",
   "v": "Reported to House"
+ },
+ "119-hr9342": {
+  "checked": "2026-12-17",
+  "d": "2026-06-18",
+  "t": "This bill revises certain programs and operations of the Government Publishing Office (GPO). The bill also revises a Library of Congress (LOC) requirement related to the publication of the Constitution Annotated.",
+  "v": "Introduced in House"
  },
  "119-hr9416": {
   "checked": "2026-12-15",
@@ -2589,6 +2691,12 @@
   "t": "This bill authorizes the Department of the Interior to acquire, by donation or exchange, approximately 6,100 acres of land or interests in land generally identified as Tracts to Include in Boundary on the map titled Big Bend National Park, Proposed Boundary Adjustment and dated November 2022.",
   "v": "Passed Senate"
  },
+ "119-s1135": {
+  "checked": "2026-12-17",
+  "d": "2026-11-19",
+  "t": "This bill requires the Forest Service to study the feasibility of designating the Bonneville Shoreline Trail as a national scenic trail. The trail extends approximately 280 miles along the shoreline of Lake Bonneville from the Idaho-Utah border to Nephi, Utah.",
+  "v": "Passed Senate"
+ },
  "119-s1157": {
   "checked": "2026-12-01",
   "d": "2026-06-08",
@@ -2600,6 +2708,12 @@
   "d": "2026-04-29",
   "t": "This bill reauthorizes Title VII of the Foreign Intelligence Surveillance Act (FISA) until April 30, 2029, and expands protections related to surveillance under Section 702 of FISA.",
   "v": "Passed House"
+ },
+ "119-s1353": {
+  "checked": "2026-12-17",
+  "d": "2025-04-08",
+  "t": "This bill extends through September 30, 2032, the authority to modify the Second Division Memorial located in President’s Park in the District of Columbia.",
+  "v": "Introduced in Senate"
  },
  "119-s1377": {
   "checked": "2026-12-10",
@@ -2649,6 +2763,12 @@
   "t": "This bill requires state plans for child welfare services to provide for the development and implementation of a family partnership plan to improve foster care placement stability, increase rates of kinship placements, and align the composition of foster and adoptive families with the needs of children in or entering…",
   "v": "Introduced in Senate"
  },
+ "119-s1744": {
+  "checked": "2026-12-17",
+  "d": "2025-12-11",
+  "t": "This bill modifies certification and reporting requirements under the Arms Export Control Act to include Taiwan among the countries with shorter certification and reporting periods related to the transfer or purchase of certain defense products.",
+  "v": "Passed Senate"
+ },
  "119-s1759": {
   "checked": "2026-12-15",
   "d": "2026-12-10",
@@ -2660,6 +2780,12 @@
   "d": "2026-04-13",
   "t": "This act permanently extends and expands judicial authority under the Holocaust Expropriated Art Recovery Act of 2016. The law allows and establishes procedures for civil claims and causes of action to recover artwork and other property lost between 1933 and 1945 because of Nazi persecution.",
   "v": "Public Law"
+ },
+ "119-s1939": {
+  "checked": "2026-12-17",
+  "d": "2026-12-09",
+  "t": "This bill provides civil and criminal liability protections for the donation of pet food and pet supplies to nonprofit organizations (e.g., animal shelters), states, or local governments.",
+  "v": "Passed Senate"
  },
  "119-s195": {
   "checked": "2026-11-16",
@@ -2695,6 +2821,12 @@
   "checked": "2026-12-10",
   "d": "2026-02-26",
   "t": "This bill reauthorizes through FY2030 the Digital Coast program managed by the National Oceanic and Atmospheric Administration (NOAA) and makes other changes to the program. Through the program, NOAA administers a digital platform with data, tools, training, and other information to support coastal management needs.",
+  "v": "Passed Senate"
+ },
+ "119-s2273": {
+  "checked": "2026-12-17",
+  "d": "2026-10-01",
+  "t": "This bill provides Wyoming with more flexibility to invest the principal of its permanent school fund by allowing the state to use earnings generated from investment of the fund rather than only interest.",
   "v": "Passed Senate"
  },
  "119-s2283": {
@@ -2744,6 +2876,12 @@
   "d": "2026-10-15",
   "t": "This act allows the fiduciary of an Employee Stock Ownership Plan (ESOP) to rely on a valuation provided by an independent valuation expert or business appraiser in determining the fair market value of the plan's assets if the assets are not securities for which there is a generally recognized market and the expert or…",
   "v": "Public Law"
+ },
+ "119-s2437": {
+  "checked": "2026-12-17",
+  "d": "2026-10-01",
+  "t": "This bill reauthorizes through FY2031 and modifies the Snow Water Supply Forecasting Program of the Bureau of Reclamation. Under the existing program, Reclamation implements activities to improve snowpack measurements used for water supply forecasts in certain western states.",
+  "v": "Passed Senate"
  },
  "119-s2503": {
   "checked": "2026-11-17",
@@ -2847,6 +2985,12 @@
   "t": "This bill makes a consumer product with a concentration of sodium nitrite of 10% or greater a banned hazardous product. The restriction does not apply to specified drugs, medical devices, cosmetics, or food products.",
   "v": "Passed Senate"
  },
+ "119-s2933": {
+  "checked": "2026-12-17",
+  "d": "2026-09-23",
+  "t": "This bill redesignates a playground in the New River Gorge National Park and Preserve in West Virginia as the Hearts of Gold Playground: In Honor of West Virginia Children and Families Impacted by Childhood Cancer.",
+  "v": "Passed Senate"
+ },
  "119-s2934": {
   "checked": "2026-12-09",
   "d": "2026-04-28",
@@ -2876,6 +3020,12 @@
   "d": "2026-09-16",
   "t": "This act adds College Station to the list of places where court must be held in the Galveston Division of the Southern District of Texas. Additionally, the act adds El Centro to the list of places where court must be held in the Southern District of California.",
   "v": "Public Law"
+ },
+ "119-s3219": {
+  "checked": "2026-12-17",
+  "d": "2026-09-29",
+  "t": "This bill takes three tracts of specified federal land (approximately 9.89 acres) in Albuquerque, New Mexico, into trust for the benefit of the 19 Pueblos of New Mexico.",
+  "v": "Passed Senate"
  },
  "119-s3257": {
   "checked": "2026-12-10",
@@ -2943,6 +3093,12 @@
   "t": "This act requires the Architect of the Capitol to create a congressional time capsule in honor of the 250 th anniversary of the Declaration of Independence to be buried in the Capitol Visitor Center on or before July 4, 2026.",
   "v": "Public Law"
  },
+ "119-s3798": {
+  "checked": "2026-12-17",
+  "d": "2026-09-30",
+  "t": "This bill establishes new federal criminal offenses for robberies involving automated teller machines (ATMs), including stand-alone ATMs. Specifically, the bill prohibits the robbery or attempted robbery of a person who is using or servicing an ATM.",
+  "v": "Passed Senate"
+ },
  "119-s380": {
   "checked": "2026-12-15",
   "d": "2025-02-04",
@@ -2967,6 +3123,12 @@
   "t": "This act reauthorizes through FY2031 and modifies the Small Business Innovation Research (SBIR) program, the Small Business Technology Transfer (STTR) program, and related pilot programs.",
   "v": "Public Law"
  },
+ "119-s4009": {
+  "checked": "2026-12-17",
+  "d": "2026-09-29",
+  "t": "This bill requires the President to impose visa- and property-blocking sanctions on foreign persons who knowingly and directly engage in or facilitate forced organ harvesting in China.",
+  "v": "Passed Senate"
+ },
  "119-s4138": {
   "checked": "2026-11-17",
   "d": "2026-03-20",
@@ -2980,7 +3142,7 @@
   "v": "Public Law"
  },
  "119-s432": {
-  "checked": "2026-12-10",
+  "checked": "2026-12-17",
   "d": "2026-11-12",
   "t": "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as passed by the Senate.",
   "v": "Passed Senate"
@@ -3025,7 +3187,7 @@
   "v": "Passed Senate"
  },
  "119-s4668": {
-  "checked": "2026-12-15",
+  "checked": "2026-12-17",
   "d": "2026-09-29",
   "t": "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as passed by the Senate.",
   "v": "Passed Senate"
@@ -3081,11 +3243,17 @@
  "119-s5948": {
   "checked": "2026-12-15"
  },
+ "119-s5985": {
+  "checked": "2026-12-17"
+ },
  "119-s6": {
   "checked": "2026-11-18",
   "d": "2025-01-15",
   "t": "This bill establishes requirements for the degree of care a health care practitioner must provide in the case of a child born alive following an abortion or attempted abortion.",
   "v": "Introduced in Senate"
+ },
+ "119-s6019": {
+  "checked": "2026-12-17"
  },
  "119-s603": {
   "checked": "2026-11-17",
@@ -3160,7 +3328,7 @@
   "v": "Introduced in Senate"
  },
  "119-s921": {
-  "checked": "2026-12-12",
+  "checked": "2026-12-17",
   "d": "2026-03-24",
   "t": "This bill requires the Substance Abuse and Mental Health Services Administration (SAMHSA) to complete a study and issue guidance on hospital emergency departments testing for fentanyl or fentanyl-related substances when a patient is experiencing an overdose.",
   "v": "Passed Senate"
