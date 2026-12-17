@@ -70947,7 +70947,7 @@
    }
   ]
  },
- "generatedAt": "2026-12-17T13:14:07+00:00",
+ "generatedAt": "2026-12-17T16:56:10+00:00",
  "meta": {
   "calendar": {
    "after": "2027 schedule not posted",
@@ -71253,6 +71253,72 @@
  "session": 2,
  "votes": {
   "house": [
+   {
+    "ch": "H",
+    "d": "2026-12-17",
+    "measure": "HR 8730",
+    "n": 380,
+    "n_": "7",
+    "p": {
+     "D": [
+      200,
+      3,
+      1,
+      9
+     ],
+     "I": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "R": [
+      204,
+      4,
+      0,
+      10
+     ]
+    },
+    "q": "On Motion to Suspend the Rules and Concur in the Senate Amendments",
+    "result": "Passed",
+    "title": "Connected Vehicle Security Act",
+    "type": "2/3 Yea-And-Nay",
+    "u": "https://clerk.house.gov/Votes/2026380",
+    "y": "405"
+   },
+   {
+    "ch": "H",
+    "d": "2026-12-17",
+    "measure": "HR 185",
+    "n": 379,
+    "n_": "5",
+    "p": {
+     "D": [
+      210,
+      0,
+      0,
+      3
+     ],
+     "I": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "R": [
+      204,
+      5,
+      0,
+      9
+     ]
+    },
+    "q": "Passage, Objections of the President To The Contrary Notwithstanding",
+    "result": "Passed",
+    "title": "Epstein Files Transparency Act II",
+    "type": "2/3 Yea-And-Nay",
+    "u": "https://clerk.house.gov/Votes/2026379",
+    "y": "415"
+   },
    {
     "ch": "H",
     "d": "2026-12-16",
@@ -73166,75 +73232,87 @@
     "type": "Yea-And-Nay",
     "u": "https://clerk.house.gov/Votes/2026321",
     "y": "295"
-   },
-   {
-    "ch": "H",
-    "d": "2026-11-11",
-    "measure": "HRES 1247",
-    "n": 320,
-    "n_": "175",
-    "p": {
-     "D": [
-      210,
-      0,
-      0,
-      4
-     ],
-     "I": [
-      1,
-      0,
-      0,
-      0
-     ],
-     "R": [
-      34,
-      175,
-      0,
-      9
-     ]
-    },
-    "q": "On Motion to Discharge",
-    "result": "Passed",
-    "title": "Providing for consideration of the bill (H.R. 2102) to amend title 10, United States Code, to provide for concurrent receipt of veterans’ disability compensation and retired pay for disability retirees with combat-related disabilities, and for other purposes",
-    "type": "Yea-And-Nay",
-    "u": "https://clerk.house.gov/Votes/2026320",
-    "y": "245"
-   },
-   {
-    "ch": "H",
-    "d": "2026-11-10",
-    "measure": "HRES 1650",
-    "n": 319,
-    "n_": "209",
-    "p": {
-     "D": [
-      0,
-      209,
-      0,
-      5
-     ],
-     "I": [
-      1,
-      0,
-      0,
-      0
-     ],
-     "R": [
-      214,
-      0,
-      0,
-      4
-     ]
-    },
-    "q": "On Agreeing to the Resolution",
-    "result": "Passed",
-    "title": "Providing for consideration of the bill (H.R. 1013) to amend the Federal securities laws to enhance 403(b) plans, and for other purposes",
-    "type": "Recorded Vote",
-    "u": "https://clerk.house.gov/Votes/2026319",
-    "y": "215"
    }
   ],
   "senate": [
+   {
+    "ch": "S",
+    "d": "2026-12-16",
+    "issue": "PN15052",
+    "measure": "PN15052",
+    "n": 314,
+    "n_": "41",
+    "q": "On the Nomination",
+    "result": "Nomination Confirmed",
+    "title": "William Grayson Lambert, of South Carolina, to be United States District Judge for the District of South Carolina",
+    "u": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00314.htm",
+    "y": "49"
+   },
+   {
+    "ch": "S",
+    "d": "2026-12-16",
+    "issue": "PN15052",
+    "measure": "PN15052",
+    "n": 313,
+    "n_": "46",
+    "q": "On the Cloture Motion",
+    "result": "Cloture Motion Agreed to",
+    "title": "William Grayson Lambert, of South Carolina, to be United States District Judge for the District of South Carolina",
+    "u": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00313.htm",
+    "y": "48"
+   },
+   {
+    "ch": "S",
+    "d": "2026-12-16",
+    "issue": "PN12721",
+    "measure": "PN12721",
+    "n": 312,
+    "n_": "46",
+    "q": "On the Nomination",
+    "result": "Nomination Confirmed",
+    "title": "Samuel D. Adkisson, of Tennessee, to be United States District Judge for the Eastern District of Tennessee",
+    "u": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00312.htm",
+    "y": "50"
+   },
+   {
+    "ch": "S",
+    "d": "2026-12-16",
+    "issue": "PN12721",
+    "measure": "PN12721",
+    "n": 311,
+    "n_": "47",
+    "q": "On the Cloture Motion",
+    "result": "Cloture Motion Agreed to",
+    "title": "Samuel D. Adkisson, of Tennessee, to be United States District Judge for the Eastern District of Tennessee",
+    "u": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00311.htm",
+    "y": "51"
+   },
+   {
+    "ch": "S",
+    "d": "2026-12-16",
+    "issue": "PN12722",
+    "measure": "PN12722",
+    "n": 310,
+    "n_": "47",
+    "q": "On the Nomination",
+    "result": "Nomination Confirmed",
+    "title": "Philip Axt, of North Dakota, to be United States District Judge for the District of North Dakota",
+    "u": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00310.htm",
+    "y": "51"
+   },
+   {
+    "ch": "S",
+    "d": "2026-12-16",
+    "issue": "PN12722",
+    "measure": "PN12722",
+    "n": 309,
+    "n_": "47",
+    "q": "On the Cloture Motion",
+    "result": "Cloture Motion Agreed to",
+    "title": "Philip Axt, of North Dakota, to be United States District Judge for the District of North Dakota",
+    "u": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00309.htm",
+    "y": "49"
+   },
    {
     "ch": "S",
     "d": "2026-12-15",
@@ -73936,84 +74014,6 @@
     "title": "Keith Sonderling, of Florida, to be Secretary of Labor",
     "u": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00255.htm",
     "y": "53"
-   },
-   {
-    "ch": "S",
-    "d": "2026-09-30",
-    "issue": "HR9340",
-    "measure": "HR9340",
-    "n": 254,
-    "n_": "43",
-    "q": "On Cloture on the Motion to Proceed",
-    "result": "Cloture on the Motion to Proceed Rejected",
-    "title": "A bill to amend the Public Utility Regulatory Policies Act of 1978 to establish a Federal standard relating to the recovery of the full, incremental costs of upgrades that serve large-load customers, and for other purposes.",
-    "u": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00254.htm",
-    "y": "57"
-   },
-   {
-    "ch": "S",
-    "d": "2026-09-30",
-    "issue": "HR7008",
-    "measure": "HR7008",
-    "n": 253,
-    "n_": "47",
-    "q": "On Cloture on the Motion to Proceed",
-    "result": "Cloture on the Motion to Proceed Rejected",
-    "title": "A bill to amend chapter 131 of title 5 to require certain restrictions on stocks for Members of Congress and their spouses and dependents, and for other purposes.",
-    "u": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00253.htm",
-    "y": "53"
-   },
-   {
-    "ch": "S",
-    "d": "2026-09-29",
-    "issue": "SRES852",
-    "measure": "SRES852",
-    "n": 252,
-    "n_": "51",
-    "q": "On the Motion to Discharge",
-    "result": "Motion to Discharge Rejected",
-    "title": "A resolution requesting information on Israel's human rights practices pursuant to section 502B(c) of the Foreign Assistance Act of 1961.",
-    "u": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00252.htm",
-    "y": "47"
-   },
-   {
-    "ch": "S",
-    "d": "2026-09-29",
-    "issue": "SJRES197",
-    "measure": "SJRES197",
-    "n": 251,
-    "n_": "51",
-    "q": "On the Motion to Proceed",
-    "result": "Motion to Proceed Rejected",
-    "title": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Centers for Medicare & Medicaid Services of the Department of Health and Human Services relating to \"Patient Protection and Affordable Care Act, HHS Notice of Benefit and Payment Parameters for 2027; and Basic Health Program\".",
-    "u": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00251.htm",
-    "y": "48"
-   },
-   {
-    "ch": "S",
-    "d": "2026-09-28",
-    "issue": "S4668",
-    "measure": "S4668",
-    "n": 250,
-    "n_": "22",
-    "q": "On Passage of the Bill",
-    "result": "Bill Passed",
-    "title": "A bill to protect the name, image, and likeness rights of, and provide protections for, student athletes and to promote fair competition among intercollegiate athletics, and for other purposes.",
-    "u": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00250.htm",
-    "y": "77"
-   },
-   {
-    "ch": "S",
-    "d": "2026-09-28",
-    "issue": "S4668",
-    "measure": "S4668",
-    "n": 249,
-    "n_": "52",
-    "q": "On the Amendment",
-    "result": "Amendment Rejected",
-    "title": "To establish certain standards with respect to coaches of varsity sports teams.",
-    "u": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00249.htm",
-    "y": "47"
    }
   ]
  },

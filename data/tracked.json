@@ -1264,72 +1264,6 @@
  "statusRule": "killed-v2",
  "outcomeRule": "outcome-v2",
  "clerkVotes": {
-  "2026-319": {
-   "ch": "H",
-   "n": 319,
-   "p": {
-    "R": [
-     214,
-     0,
-     0,
-     4
-    ],
-    "D": [
-     0,
-     209,
-     0,
-     5
-    ],
-    "I": [
-     1,
-     0,
-     0,
-     0
-    ]
-   },
-   "d": "2026-11-10",
-   "type": "Recorded Vote",
-   "q": "On Agreeing to the Resolution",
-   "measure": "HRES 1650",
-   "title": "Providing for consideration of the bill (H.R. 1013) to amend the Federal securities laws to enhance 403(b) plans, and for other purposes",
-   "result": "Passed",
-   "y": "215",
-   "n_": "209",
-   "u": "https://clerk.house.gov/Votes/2026319"
-  },
-  "2026-320": {
-   "ch": "H",
-   "n": 320,
-   "p": {
-    "R": [
-     34,
-     175,
-     0,
-     9
-    ],
-    "D": [
-     210,
-     0,
-     0,
-     4
-    ],
-    "I": [
-     1,
-     0,
-     0,
-     0
-    ]
-   },
-   "d": "2026-11-11",
-   "type": "Yea-And-Nay",
-   "q": "On Motion to Discharge",
-   "measure": "HRES 1247",
-   "title": "Providing for consideration of the bill (H.R. 2102) to amend title 10, United States Code, to provide for concurrent receipt of veterans\u2019 disability compensation and retired pay for disability retirees with combat-related disabilities, and for other purposes",
-   "result": "Passed",
-   "y": "245",
-   "n_": "175",
-   "u": "https://clerk.house.gov/Votes/2026320"
-  },
   "2026-321": {
    "ch": "H",
    "n": 321,
@@ -3243,6 +3177,72 @@
    "y": "372",
    "n_": "51",
    "u": "https://clerk.house.gov/Votes/2026378"
+  },
+  "2026-379": {
+   "ch": "H",
+   "n": 379,
+   "p": {
+    "R": [
+     204,
+     5,
+     0,
+     9
+    ],
+    "D": [
+     210,
+     0,
+     0,
+     3
+    ],
+    "I": [
+     1,
+     0,
+     0,
+     0
+    ]
+   },
+   "d": "2026-12-17",
+   "type": "2/3 Yea-And-Nay",
+   "q": "Passage, Objections of the President To The Contrary Notwithstanding",
+   "measure": "HR 185",
+   "title": "Epstein Files Transparency Act II",
+   "result": "Passed",
+   "y": "415",
+   "n_": "5",
+   "u": "https://clerk.house.gov/Votes/2026379"
+  },
+  "2026-380": {
+   "ch": "H",
+   "n": 380,
+   "p": {
+    "R": [
+     204,
+     4,
+     0,
+     10
+    ],
+    "D": [
+     200,
+     3,
+     1,
+     9
+    ],
+    "I": [
+     1,
+     0,
+     0,
+     0
+    ]
+   },
+   "d": "2026-12-17",
+   "type": "2/3 Yea-And-Nay",
+   "q": "On Motion to Suspend the Rules and Concur in the Senate Amendments",
+   "measure": "HR 8730",
+   "title": "Connected Vehicle Security Act",
+   "result": "Passed",
+   "y": "405",
+   "n_": "7",
+   "u": "https://clerk.house.gov/Votes/2026380"
   }
  },
  "rcSeen": {
