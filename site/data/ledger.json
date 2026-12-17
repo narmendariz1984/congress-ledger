@@ -14,7 +14,7 @@
     ],
     "t": 2
    },
-   "fetched": "2026-11-24T21:16:23+00:00",
+   "fetched": "2026-12-17T00:10:13+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -98,7 +98,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-11-24T21:16:23+00:00",
+   "fetched": "2026-12-17T00:10:13+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -240,7 +240,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-11-24T21:16:23+00:00",
+   "fetched": "2026-12-17T00:10:13+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -382,7 +382,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-11-24T21:16:23+00:00",
+   "fetched": "2026-12-17T00:10:13+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -530,7 +530,7 @@
     ],
     "t": 7
    },
-   "fetched": "2026-11-24T21:16:23+00:00",
+   "fetched": "2026-12-17T00:10:13+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -611,7 +611,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-11-24T21:16:23+00:00",
+   "fetched": "2026-12-17T00:10:13+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -746,7 +746,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-11-24T21:16:23+00:00",
+   "fetched": "2026-12-17T00:10:13+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -885,7 +885,7 @@
     ],
     "t": 3
    },
-   "fetched": "2026-11-24T21:16:23+00:00",
+   "fetched": "2026-12-17T00:10:13+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -1021,7 +1021,7 @@
     ],
     "t": 2
    },
-   "fetched": "2026-11-24T21:16:23+00:00",
+   "fetched": "2026-12-17T00:10:13+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -1936,7 +1936,7 @@
     ],
     "t": 9
    },
-   "fetched": "2026-11-21T21:53:05+00:00",
+   "fetched": "2026-12-17T00:10:13+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -3522,7 +3522,7 @@
      "who": "Susan Collins"
     }
    ],
-   "fetched": "2026-12-16T17:59:32+00:00",
+   "fetched": "2026-12-17T00:10:13+00:00",
    "fns": {
     "a": {
      "src": "House Budget Committee",
@@ -8758,7 +8758,7 @@
     ],
     "t": 28
    },
-   "fetched": "2026-12-16T17:59:32+00:00",
+   "fetched": "2026-12-17T00:10:13+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -8767,7 +8767,7 @@
     },
     "sig": {
      "src": "Congress.gov, all actions",
-     "t": "2026-12-12: Signed by President. Public Law 119-163.",
+     "t": "2026-12-12: Signed by President.; 2026-12-12: Became Public Law No: 119-163.",
      "u": "https://www.congress.gov/bill/119th-congress/house-bill/1520/all-actions"
     }
    },
@@ -8813,12 +8813,6 @@
     "v": "Other Summary Version, House"
    },
    "timeline": [
-    {
-     "ch": "S",
-     "d": "2026-12-09",
-     "e": "Cloture motion on the motion to concur in the House amendment to the Senate amendment to H.R. 1520 presented in Senate. (CR S6092)",
-     "fn": "cg"
-    },
     {
      "ch": "H",
      "d": "2026-12-09",
@@ -8876,6 +8870,14 @@
      "e": "Cloture on the motion to concur in the House amendment to the Senate amendment to H.R. 1520 invoked in Senate by Yea-Nay Vote. 85 - 14. Record Vote Number: 303.",
      "fn": "cg",
      "v": "85–14"
+    },
+    {
+     "ch": "—",
+     "d": "2026-12-12",
+     "e": "Became Public Law No: 119-163.",
+     "fn": "cg",
+     "k": "win",
+     "v": "119–163"
     }
    ],
    "title": "Further Continuing Appropriations, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2027",
@@ -10515,7 +10517,7 @@
     ],
     "t": 4
    },
-   "fetched": "2026-11-23T20:33:10+00:00",
+   "fetched": "2026-12-17T00:10:13+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -10609,7 +10611,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-11-23T20:33:10+00:00",
+   "fetched": "2026-12-17T00:10:13+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -16903,7 +16905,7 @@
     ],
     "t": 3
    },
-   "fetched": "2026-12-16T17:59:32+00:00",
+   "fetched": "2026-12-17T00:10:13+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -17088,7 +17090,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-11-21T21:53:05+00:00",
+   "fetched": "2026-12-17T00:10:13+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -26353,7 +26355,7 @@
     ],
     "t": 28
    },
-   "fetched": "2026-11-24T21:16:23+00:00",
+   "fetched": "2026-12-17T00:10:13+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -28599,7 +28601,7 @@
      "who": "Clay Higgins"
     }
    ],
-   "fetched": "2026-12-16T17:59:32+00:00",
+   "fetched": "2026-12-17T00:10:13+00:00",
    "fns": {
     "a": {
      "src": "Wikipedia",
@@ -31241,7 +31243,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-11-21T21:53:05+00:00",
+   "fetched": "2026-12-17T00:10:13+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -34847,7 +34849,7 @@
      "who": "Angus King"
     }
    ],
-   "fetched": "2026-12-16T17:59:32+00:00",
+   "fetched": "2026-12-17T00:10:13+00:00",
    "fns": {
     "a": {
      "src": "Washington Times",
@@ -41545,7 +41547,7 @@
     ],
     "t": 87
    },
-   "fetched": "2026-12-13T03:17:55+00:00",
+   "fetched": "2026-12-17T00:10:13+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -42802,7 +42804,7 @@
     ],
     "t": 3
    },
-   "fetched": "2026-11-20T18:49:10+00:00",
+   "fetched": "2026-12-17T00:10:13+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -43402,7 +43404,7 @@
     ],
     "t": 4
    },
-   "fetched": "2026-11-20T18:49:10+00:00",
+   "fetched": "2026-12-17T00:10:13+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -43487,7 +43489,7 @@
     ],
     "t": 5
    },
-   "fetched": "2026-11-20T18:49:10+00:00",
+   "fetched": "2026-12-17T00:10:13+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -44022,7 +44024,7 @@
     ],
     "t": 3
    },
-   "fetched": "2026-11-20T18:49:10+00:00",
+   "fetched": "2026-12-17T00:10:13+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -45285,7 +45287,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-11-24T21:16:23+00:00",
+   "fetched": "2026-12-17T00:10:13+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -48006,7 +48008,7 @@
     ],
     "t": 3
    },
-   "fetched": "2026-11-21T21:53:05+00:00",
+   "fetched": "2026-12-17T00:10:13+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -55764,7 +55766,7 @@
     ],
     "t": 5
    },
-   "fetched": "2026-12-16T17:59:32+00:00",
+   "fetched": "2026-12-17T00:10:13+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -57247,7 +57249,7 @@
      "who": "Dan Sullivan"
     }
    ],
-   "fetched": "2026-12-16T17:59:32+00:00",
+   "fetched": "2026-12-17T00:10:13+00:00",
    "fns": {
     "a": {
      "src": "Senate Democrats floor wrap-up",
@@ -57343,7 +57345,7 @@
      "who": "Rand Paul"
     }
    ],
-   "fetched": "2026-12-16T17:59:32+00:00",
+   "fetched": "2026-12-17T00:10:13+00:00",
    "fns": {
     "a": {
      "src": "Senate Democrats floor wrap-up",
@@ -58652,7 +58654,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-11T21:25:06+00:00",
+   "fetched": "2026-12-17T00:10:13+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -59560,7 +59562,7 @@
     ],
     "t": 9
    },
-   "fetched": "2026-12-16T12:52:55+00:00",
+   "fetched": "2026-12-17T00:10:13+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -59646,7 +59648,7 @@
     {
      "ch": "H",
      "d": "2026-12-15",
-     "e": "On passage Passed by the Yeas and Nays: 218 - 205 (Roll no. 364).",
+     "e": "On passage Passed by the Yeas and Nays: 218 - 205 (Roll no. 364). (text: CR H7204-7225)",
      "fn": "cg",
      "v": "218–205"
     },
@@ -61494,7 +61496,7 @@
     ],
     "t": 3
    },
-   "fetched": "2026-12-16T17:59:32+00:00",
+   "fetched": "2026-12-17T00:10:13+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -67903,7 +67905,7 @@
    }
   ]
  },
- "generatedAt": "2026-12-16T17:59:32+00:00",
+ "generatedAt": "2026-12-17T00:10:13+00:00",
  "meta": {
   "calendar": {
    "after": "2027 schedule not posted",
