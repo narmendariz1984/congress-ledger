@@ -629,7 +629,7 @@
   "119-s1353",
   "119-hr8730"
  ],
- "lastDiscovery": "2026-12-17T18:29:14+00:00",
+ "lastDiscovery": "2026-12-18T00:59:20+00:00",
  "senateBackoff": {
   "failures": 0,
   "nextTry": null
@@ -1260,7 +1260,8 @@
   "119-s638",
   "119-s855",
   "119-sjres222",
-  "119-hr390"
+  "119-hr390",
+  "119-hr4499"
  ],
  "statusRule": "killed-v2",
  "outcomeRule": "outcome-v2",
