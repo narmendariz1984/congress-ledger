@@ -288,7 +288,7 @@
   "v": "Introduced in House"
  },
  "119-hr11270": {
-  "checked": "2026-12-15",
+  "checked": "2026-12-18",
   "d": "2026-12-09",
   "t": "This bill (commonly known as the farm bill) reauthorizes through FY2031 and modifies Department of Agriculture programs that address commodity support, conservation, trade and international food aid, nutrition assistance, farm credit, rural development, research and extension activities, forestry, energy…",
   "v": "Introduced in House"
@@ -864,7 +864,7 @@
   "v": "Reported to House"
  },
  "119-hr2290": {
-  "checked": "2026-12-15",
+  "checked": "2026-12-18",
   "d": "2026-12-10",
   "t": "This bill requires the commemorative work for women who worked on the home front during World War II to be located in the Reserve, an area that generally extends from the U. S.",
   "v": "Passed Senate"
@@ -2050,7 +2050,10 @@
   "v": "Public Law"
  },
  "119-hr6703": {
-  "checked": "2026-12-16"
+  "checked": "2026-12-18",
+  "d": "2026-12-15",
+  "t": "This bill extends the National Parks and Public Land Legacy Restoration Fund, addresses entrance fees at national parks, increases the micro-purchase threshold, and provides for mineral leasing in Carlsbad, New Mexico, among other provisions.",
+  "v": "Passed Senate"
  },
  "119-hr6808": {
   "checked": "2026-12-09",
