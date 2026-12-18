@@ -71114,15 +71114,7 @@
    "u": "https://docs.house.gov/floor/Default.aspx?date=2026-12-14",
    "week": "2026-12-14"
   },
-  "senate": [
-   {
-    "expected": "2026-12-17",
-    "filed": "2026-12-15",
-    "id": "119-hr11270",
-    "num": "H.R. 11270",
-    "on": "the bill"
-   }
-  ]
+  "senate": []
  },
  "generatedAt": "2026-12-18T00:59:20+00:00",
  "meta": {
