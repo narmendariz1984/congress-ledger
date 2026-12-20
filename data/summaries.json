@@ -75,13 +75,13 @@
   "v": "Public Law"
  },
  "119-hjres210": {
-  "checked": "2026-12-09",
+  "checked": "2026-12-19",
   "d": "2026-09-15",
   "t": "Specifically, the joint resolution nullifies the EPA authorization decision titled California State Nonroad Engine Pollution Control Standards; Ocean-Going Vessels At-Berth; Notice of Decision .",
   "v": "Passed House"
  },
  "119-hjres213": {
-  "checked": "2026-12-09",
+  "checked": "2026-12-19",
   "d": "2026-08-10",
   "t": "Specifically, the joint resolution nullifies the EPA authorization decision titled California State Nonroad Engine Pollution Control Standards; Commercial Harbor Craft Regulations; Notice of Decision .",
   "v": "Introduced in House"
@@ -168,13 +168,13 @@
   "v": "Introduced in House"
  },
  "119-hr1008": {
-  "checked": "2026-12-09",
+  "checked": "2026-12-19",
   "d": "2025-02-05",
   "t": "This bill designates the facility of the U.S. Postal Service located at 298 Route 292 in Holmes, New York, as the Sheriff Adrian \"Butch\" Anderson Post Office Building.",
   "v": "Introduced in House"
  },
  "119-hr1009": {
-  "checked": "2026-12-09",
+  "checked": "2026-12-19",
   "d": "2025-02-05",
   "t": "This bill designates the facility of the U.S. Postal Service located at 86 Main Street in Haverstraw, New York, as the Paul Piperato Post Office Building.",
   "v": "Introduced in House"
@@ -405,7 +405,7 @@
   "v": "Reported to House"
  },
  "119-hr1372": {
-  "checked": "2026-12-09",
+  "checked": "2026-12-19",
   "d": "2025-02-14",
   "t": "This bill designates the facility of the United States Postal Service located at 300 Macedonia Lane in Knoxville, Tennessee, as the \"Reverend Harold Middlebrook Post Office Building\".",
   "v": "Introduced in House"
@@ -423,7 +423,7 @@
   "v": "Introduced in House"
  },
  "119-hr1431": {
-  "checked": "2026-12-09",
+  "checked": "2026-12-19",
   "d": "2025-02-18",
   "t": "This bill designates the facility of the United States Postal Service located at 2407 State Route 71, Suite 1, in Spring Lake, New Jersey, as the \"James J. Howard Post Office\".",
   "v": "Introduced in House"
@@ -447,7 +447,7 @@
   "v": "Public Law"
  },
  "119-hr1493": {
-  "checked": "2026-12-10",
+  "checked": "2026-12-19",
   "d": "2026-12-04",
   "t": "This bill reauthorizes from FY2027-FY2031 and expands Department of Health and Human Services (HHS) programs relating to traumatic brain injuries. It also requires HHS to conduct a study and report to Congress on traumatic brain injuries.",
   "v": "Passed Senate"
@@ -471,7 +471,7 @@
   "v": "Introduced in House"
  },
  "119-hr152": {
-  "checked": "2026-12-15",
+  "checked": "2026-12-19",
   "d": "2025-01-03",
   "t": "This bill requires the Federal Emergency Management Agency (FEMA) to streamline disaster information collection, convene a working group on preliminary damage assessments, and provide a report to Congress.",
   "v": "Introduced in House"
@@ -519,9 +519,15 @@
   "v": "Introduced in House"
  },
  "119-hr1612": {
-  "checked": "2026-12-15",
+  "checked": "2026-12-19",
   "d": "2025-02-26",
   "t": "This bill adds specified lands to the Flatside Wilderness in the Ouachita National Forest in Arkansas. The bill also redesignates the wilderness as the Flatside-Bethune Wilderness.",
+  "v": "Introduced in House"
+ },
+ "119-hr1628": {
+  "checked": "2026-12-19",
+  "d": "2025-02-26",
+  "t": "This bill provides for the award of a Congressional Gold Medal to the 761st Tank Battalion in recognition of their role in the success of Allied forces in Europe during World War II and for the example they set as the first Black soldiers to go to war as part of an American armored unit.",
   "v": "Introduced in House"
  },
  "119-hr164": {
@@ -549,7 +555,7 @@
   "v": "Introduced in House"
  },
  "119-hr1681": {
-  "checked": "2026-12-15",
+  "checked": "2026-12-19",
   "d": "2025-02-27",
   "t": "This bill establishes an interagency strike force to support federal land management agencies' review of requests for communications use authorizations.",
   "v": "Introduced in House"
@@ -567,7 +573,7 @@
   "v": "Introduced in House"
  },
  "119-hr1706": {
-  "checked": "2026-12-09",
+  "checked": "2026-12-19",
   "d": "2025-02-27",
   "t": "This bill designates the facility of the United States Postal Service located at 1200 William Street, Room 200, in Buffalo, New York, as the \"William J. Donovan Post Office Building\".",
   "v": "Introduced in House"
@@ -620,8 +626,14 @@
   "t": "This act requires the Government Accountability Office (GAO) to review and report on the circumstances and causes of the shortfall in funding of the Veterans Benefits Administration for FY2024 and the expected shortfall in funding of the Veterans Health Administration in FY2025.",
   "v": "Public Law"
  },
+ "119-hr1829": {
+  "checked": "2026-12-19",
+  "d": "2025-03-04",
+  "t": "This bill requires the Forest Service to convey certain lands within the Apache-Sitgreaves National Forest to Navajo County and Apache County, Arizona. The counties must use the land as cemeteries.",
+  "v": "Introduced in House"
+ },
  "119-hr1830": {
-  "checked": "2026-12-09",
+  "checked": "2026-12-19",
   "d": "2025-03-04",
   "t": "This bill designates the facility of the United States Postal Service located at 840 Front Street in Casselton, North Dakota, as the \"Commander Delbert Austin Olson Post Office\".",
   "v": "Introduced in House"
@@ -660,7 +672,7 @@
   "v": "Introduced in House"
  },
  "119-hr1919": {
-  "checked": "2026-11-17",
+  "checked": "2026-12-19",
   "d": "2025-03-06",
   "t": "This bill prohibits a Federal Reserve bank from offering products or services directly to an individual, maintaining an account on behalf of an individual, or issuing a central bank digital currency (i.e., a digital dollar).",
   "v": "Introduced in House"
@@ -689,6 +701,12 @@
   "t": "This bill makes certain acts related to public benefits fraud grounds for (1) barring a non-U.S. national ( alien under federal law) from admission into the United States, or (2) deporting the individual.",
   "v": "Reported to House"
  },
+ "119-hr1964": {
+  "checked": "2026-12-19",
+  "d": "2025-03-06",
+  "t": "This bill designates the community-based outpatient clinic of the Department of Veterans Affairs in Las Cruces, New Mexico, as the Las Cruces Bataan Memorial Clinic.",
+  "v": "Introduced in House"
+ },
  "119-hr1968": {
   "checked": "2026-11-18",
   "d": "2025-03-15",
@@ -702,7 +720,7 @@
   "v": "Introduced in House"
  },
  "119-hr1993": {
-  "checked": "2026-12-09",
+  "checked": "2026-12-19",
   "d": "2025-03-10",
   "t": "This bill directs the Department of the Treasury to mint and issue coins to commemorate the 25th anniversary of the September 11, 2001, terrorist attacks on the United States and the establishment of the National September 11 Memorial and Museum at the World Trade Center.",
   "v": "Introduced in House"
@@ -744,7 +762,7 @@
   "v": "Introduced in House"
  },
  "119-hr2071": {
-  "checked": "2026-11-17",
+  "checked": "2026-12-19",
   "d": "2025-03-11",
   "t": "This bill prohibits federal funds from being made available to international financial institutions (e.g., the International Monetary Fund) for financing activities related to foreign shrimp farms.",
   "v": "Introduced in House"
@@ -773,6 +791,12 @@
   "t": "This bill reauthorizes through FY2029 a diesel emissions reduction program under which the Environmental Protection Agency provides grants, rebates, or loans for replacing diesel engines or retrofitting the engines with pollution control technologies.",
   "v": "Introduced in House"
  },
+ "119-hr2159": {
+  "checked": "2026-12-19",
+  "d": "2025-03-14",
+  "t": "This bill establishes public databases of federal criminal offenses. Specifically, the bill requires the Department of Justice to report on and create a public database of all criminal statutory offenses.",
+  "v": "Introduced in House"
+ },
  "119-hr2170": {
   "checked": "2026-11-17",
   "d": "2025-09-05",
@@ -780,7 +804,7 @@
   "v": "Public Law"
  },
  "119-hr2175": {
-  "checked": "2026-12-09",
+  "checked": "2026-12-19",
   "d": "2025-03-18",
   "t": "This bill designates the facility of the United States Postal Service located at 130 South Patterson Avenue in Santa Barbara, California, as the \"Brigadier General Frederick R. Lopez Post Office Building\".",
   "v": "Introduced in House"
@@ -828,10 +852,16 @@
   "v": "Introduced in House"
  },
  "119-hr2247": {
-  "checked": "2026-12-16",
+  "checked": "2026-12-19",
   "d": "2025-03-21",
   "t": "This bill allows a pilot to present a digital copy of certain certificates (e.g., an airman certificate or a medical certificate) when required to present such documentation by a Federal Aviation Administration (FAA) inspector.",
   "v": "Introduced in House"
+ },
+ "119-hr2252": {
+  "checked": "2026-12-19",
+  "d": "2026-04-02",
+  "t": "This bill allows North Dakota to exchange certain state land grant parcels (e.g., lands granted to North Dakota by Congress when it became a state) located wholly or partially within an Indian reservation for certain federal land of substantially equivalent value.",
+  "v": "Reported to House"
  },
  "119-hr2255": {
   "checked": "2026-11-17",
@@ -840,7 +870,7 @@
   "v": "Introduced in House"
  },
  "119-hr226": {
-  "checked": "2026-12-15",
+  "checked": "2026-12-19",
   "d": "2025-01-07",
   "t": "This bill takes specified lands and easements in Monroe County, Tennessee, into trust for the use and benefit of the Eastern Band of Cherokee Indians. These lands include the Sequoyah Museum, the Chota Memorial, the Tanasi Memorial, and land to provide support for these properties and cultural programs.",
   "v": "Introduced in House"
@@ -862,6 +892,9 @@
   "d": "2025-12-18",
   "t": "This bill excludes the value of employer-funded child or dependent care from being used in calculating an eligible employee's overtime pay. Under current law, overtime hours must be paid at one and a half times an employee's regular rate of pay.",
   "v": "Reported to House"
+ },
+ "119-hr2280": {
+  "checked": "2026-12-19"
  },
  "119-hr2290": {
   "checked": "2026-12-18",
@@ -900,7 +933,7 @@
   "v": "Public Law"
  },
  "119-hr2317": {
-  "checked": "2026-12-17",
+  "checked": "2026-12-19",
   "d": "2026-12-04",
   "t": "This bill provides for the designation, conveyance, exchange, sale, or disposal of certain federal lands in Nevada. Additionally, federal land in Utah must be conveyed upon request to the city of St.",
   "v": "Passed Senate"
@@ -931,7 +964,7 @@
   "v": "Passed Senate"
  },
  "119-hr2466": {
-  "checked": "2026-12-09",
+  "checked": "2026-12-19",
   "d": "2025-03-27",
   "t": "This bill designates the facility of the United States Postal Service located at 5225 Harrison Avenue in Rockford, Illinois, as the \"Jay P. Larson Post Office Building\".",
   "v": "Introduced in House"
@@ -960,6 +993,12 @@
   "t": "This act reauthorizes and revises programs and activities relating to addressing substance use disorders, overdoses, and mental health.",
   "v": "Public Law"
  },
+ "119-hr2488": {
+  "checked": "2026-12-19",
+  "d": "2025-03-31",
+  "t": "This bill designates the facility of the United States Postal Service located at 3817 Marysville Boulevard in Sacramento, California, as the \"Grantland Johnson Post Office\".",
+  "v": "Introduced in House"
+ },
  "119-hr249": {
   "checked": "2026-11-17",
   "d": "2025-01-09",
@@ -967,7 +1006,7 @@
   "v": "Introduced in House"
  },
  "119-hr2493": {
-  "checked": "2026-12-15",
+  "checked": "2026-12-19",
   "d": "2025-03-31",
   "t": "This bill reauthorizes through FY2030 grant programs administered by the Health Resources and Services Administration (HRSA) that provide funding to health care service providers and related entities in rural areas.",
   "v": "Introduced in House"
@@ -1045,7 +1084,7 @@
   "v": "Reported to House"
  },
  "119-hr2785": {
-  "checked": "2026-12-15",
+  "checked": "2026-12-19",
   "d": "2025-04-09",
   "t": "This bill directs the Bureau of Land Management (BLM) and the Forest Service to enter a memorandum of understanding with the New Mexico Land Grant Council to describe existing processes that land grants-mercedes may use to obtain authorization for historical, traditional, or other uses of federal lands.",
   "v": "Introduced in House"
@@ -1099,7 +1138,7 @@
   "v": "Introduced in House"
  },
  "119-hr2916": {
-  "checked": "2026-12-15",
+  "checked": "2026-12-19",
   "d": "2025-04-14",
   "t": "The bill authorizes, ratifies, and confirms a specified settlement agreement entered into by the Saint Regis Mohawk Tribe (SRMT), the Mohawk Council of Akwesasne, the State of New York, Franklin and Saint Lawrence Counties in New York, the towns of Fort Covington and Bombay in New York, and the New York Power…",
   "v": "Introduced in House"
@@ -1165,7 +1204,7 @@
   "v": "Introduced in House"
  },
  "119-hr3100": {
-  "checked": "2026-12-01",
+  "checked": "2026-12-19",
   "d": "2026-11-05",
   "t": "This bill restores the authority for businesses and organizations that provide care or care placement services for children, the elderly, or individuals with disabilities (care-providing businesses and organizations) to request national criminal history background checks for contractors and for individuals they…",
   "v": "Reported to House"
@@ -1195,7 +1234,7 @@
   "v": "Reported to House"
  },
  "119-hr323": {
-  "checked": "2026-12-09",
+  "checked": "2026-12-19",
   "d": "2025-01-09",
   "t": "This bill designates the facility of the United States Postal Service located at 80 Prospect Street in Avon, New York, as the \"Officer Anthony Mazurkiewicz Memorial Post Office Building\".",
   "v": "Introduced in House"
@@ -1216,7 +1255,7 @@
   "checked": "2026-11-18"
  },
  "119-hr3350": {
-  "checked": "2026-12-09",
+  "checked": "2026-12-19",
   "d": "2025-05-13",
   "t": "This bill designates the facility of the United States Postal Service located at 340 East 1st Street in Tustin, California, as the \"Ursula Ellen Kennedy Post Office Building\".",
   "v": "Introduced in House"
@@ -1240,7 +1279,7 @@
   "v": "Reported to House"
  },
  "119-hr3393": {
-  "checked": "2026-12-09",
+  "checked": "2026-12-19",
   "d": "2025-05-14",
   "t": "This bill designates the facility of the United States Postal Service located at 12208 North 19th Avenue in Phoenix, Arizona, as the \"Officer Zane T. Coolidge Post Office\".",
   "v": "Introduced in House"
@@ -1288,7 +1327,7 @@
   "v": "Introduced in House"
  },
  "119-hr3491": {
-  "checked": "2026-12-09",
+  "checked": "2026-12-19",
   "d": "2026-07-02",
   "t": "This bill provides statutory authority for a program of the National Institutes of Health (NIH) that carries out research and training relating to Down syndrome, including with respect to co-occurring conditions and improving the quality of life of affected individuals.",
   "v": "Reported to House"
@@ -1384,7 +1423,7 @@
   "v": "Reported to House"
  },
  "119-hr375": {
-  "checked": "2026-11-18",
+  "checked": "2026-12-19",
   "d": "2025-01-13",
   "t": "This bill establishes requirements to research and control Rapid Ohia Death, which is the disease caused by the fungal pathogen known as Ceratocystis fimbriata that affects the tree of the species Metrosideros polymorpha .",
   "v": "Introduced in House"
@@ -1402,7 +1441,7 @@
   "v": "Introduced in House"
  },
  "119-hr3937": {
-  "checked": "2026-11-17",
+  "checked": "2026-12-19",
   "d": "2025-06-11",
   "t": "This bill requires the Forest Service to convey approximately 14 acres of federal land, including the mineral rights, in the Chequamegon-Nicolet National Forest, Wisconsin, to Tony's Wabeno Redi-Mix, LLC, upon receiving an offer to buy the land for market value.",
   "v": "Introduced in House"
@@ -1470,11 +1509,23 @@
  "119-hr4275": {
   "checked": "2026-11-17"
  },
+ "119-hr4283": {
+  "checked": "2026-12-19",
+  "d": "2025-07-02",
+  "t": "This bill designates the facility of the United States Postal Service located at 1157 West Mission Avenue in Escondido, California, as the \"Captain E. Royce Williams Post Office Building\".",
+  "v": "Introduced in House"
+ },
  "119-hr4284": {
-  "checked": "2026-12-15",
+  "checked": "2026-12-19",
   "d": "2026-01-14",
   "t": "This bill authorizes the Forest Service to convey, without a payment or exchange in land, a cemetery to a state government, local government, Indian tribe, or certain community land grant that has a bona fide interest or historic claim to the cemetery.",
   "v": "Reported to House"
+ },
+ "119-hr4288": {
+  "checked": "2026-12-19",
+  "d": "2025-07-02",
+  "t": "This bill designates the community-based outpatient clinic of the Department of Veterans Affairs in San Jose, California, as the Corporal Patrick D. Tillman Department of Veterans Affairs Clinic or the Pat Tillman VA Clinic.",
+  "v": "Introduced in House"
  },
  "119-hr4294": {
   "checked": "2026-11-17",
