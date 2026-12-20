@@ -86,6 +86,24 @@
   "t": "Specifically, the joint resolution nullifies the EPA authorization decision titled California State Nonroad Engine Pollution Control Standards; Commercial Harbor Craft Regulations; Notice of Decision .",
   "v": "Introduced in House"
  },
+ "119-hjres223": {
+  "checked": "2026-12-20"
+ },
+ "119-hjres224": {
+  "checked": "2026-12-20"
+ },
+ "119-hjres225": {
+  "checked": "2026-12-20"
+ },
+ "119-hjres226": {
+  "checked": "2026-12-20"
+ },
+ "119-hjres227": {
+  "checked": "2026-12-20"
+ },
+ "119-hjres228": {
+  "checked": "2026-12-20"
+ },
  "119-hjres24": {
   "checked": "2026-11-17",
   "d": "2025-05-09",
@@ -303,7 +321,7 @@
   "v": "Other Summary Version, House"
  },
  "119-hr11424": {
-  "checked": "2026-12-17",
+  "checked": "2026-12-20",
   "d": "2026-12-15",
   "t": "This bill authorizes or modifies certain water resource infrastructure projects and programs of the U.S. Army Corps of Engineers and a variety of programs of the Environmental Protection Agency (EPA).",
   "v": "Introduced in House"
@@ -897,7 +915,7 @@
   "checked": "2026-12-19"
  },
  "119-hr2290": {
-  "checked": "2026-12-18",
+  "checked": "2026-12-20",
   "d": "2026-12-10",
   "t": "This bill requires the commemorative work for women who worked on the home front during World War II to be located in the Reserve, an area that generally extends from the U. S.",
   "v": "Passed Senate"
@@ -1009,6 +1027,12 @@
   "checked": "2026-12-19",
   "d": "2025-03-31",
   "t": "This bill reauthorizes through FY2030 grant programs administered by the Health Resources and Services Administration (HRSA) that provide funding to health care service providers and related entities in rural areas.",
+  "v": "Introduced in House"
+ },
+ "119-hr255": {
+  "checked": "2026-12-20",
+  "d": "2025-01-09",
+  "t": "This bill designates the community-based outpatient clinic of the Department of Veterans Affairs in Lubbock, Texas, as the General Bernie Mittemeyer VA Clinic.",
   "v": "Introduced in House"
  },
  "119-hr2550": {
@@ -1253,6 +1277,12 @@
  },
  "119-hr33": {
   "checked": "2026-11-18"
+ },
+ "119-hr3307": {
+  "checked": "2026-12-20",
+  "d": "2025-05-08",
+  "t": "This bill requires the Department of State to prioritize the Eastern Mediterranean region in foreign policy, with a focus on energy security and defense cooperation with countries in that region.",
+  "v": "Introduced in House"
  },
  "119-hr3350": {
   "checked": "2026-12-19",
@@ -1567,7 +1597,7 @@
   "v": "Introduced in House"
  },
  "119-hr4382": {
-  "checked": "2026-12-16",
+  "checked": "2026-12-20",
   "d": "2025-07-14",
   "t": "This bill requires the Department of the Treasury to mint and issue coins in commemoration of the 2028 Olympic and Paralympic Games to be held in Los Angeles, California; and the 2034 Olympic and Paralympic Winter Games to be held in Salt Lake City, Utah.",
   "v": "Introduced in House"
@@ -1591,7 +1621,7 @@
   "v": "Public Law"
  },
  "119-hr4463": {
-  "checked": "2026-12-15",
+  "checked": "2026-12-20",
   "d": "2026-04-02",
   "t": "This bill revises tribal membership requirements for the Catawba Indian Nation (a tribe in South Carolina).",
   "v": "Reported to House"
@@ -1600,6 +1630,12 @@
   "checked": "2026-11-20",
   "d": "2025-07-16",
   "t": "This bill requires the Congressional Budget Office (CBO), upon receiving a request from Congress, to determine if proposed legislation would reduce spending outside of the 10-year budget window through the use of preventive health care.",
+  "v": "Introduced in House"
+ },
+ "119-hr4465": {
+  "checked": "2026-12-20",
+  "d": "2025-07-16",
+  "t": "This bill amends Chapter 4 (Inspectors General), Chapter 10 (Federal Advisory Committees), and Chapter 131 (Ethics in Government) of Title 5 of the U.S. Code .",
   "v": "Introduced in House"
  },
  "119-hr4467": {
@@ -1614,11 +1650,23 @@
   "t": "This bill authorizes the President to extend diplomatic immunities and privileges provided by the International Organizations Immunities Act, including immunity from certain lawsuits and exemption from property taxes, to specified international regional and research organizations.",
   "v": "Introduced in House"
  },
+ "119-hr4499": {
+  "checked": "2026-12-20",
+  "d": "2025-07-17",
+  "t": "This bill makes technical amendments to the U.S. Code to revise references to statutory provisions reclassified to Title 34 (Crime Control and Law Enforcement).",
+  "v": "Introduced in House"
+ },
  "119-hr452": {
   "checked": "2026-11-17",
   "d": "2025-12-12",
   "t": "This act provides for the award of Congressional Gold Medals to the members of the 1980 U.S. Olympic men's ice hockey team in recognition of the team's achievement at the 1980 Winter Olympic Games.",
   "v": "Public Law"
+ },
+ "119-hr4523": {
+  "checked": "2026-12-20",
+  "d": "2025-07-17",
+  "t": "This bill makes technical amendments to Title 49 (Transportation) of the U.S. Code , including amendments related to the Railroad Rehabilitation and Improvement Financing program.",
+  "v": "Introduced in House"
  },
  "119-hr4541": {
   "checked": "2026-11-17",
@@ -1637,6 +1685,12 @@
   "d": "2025-07-21",
   "t": "This bill provides FY2026 appropriations for U.S. Army Corps of Engineers civil works projects, the Department of the Interior's Bureau of Reclamation, the Department of Energy (DOE), and several independent agencies.",
   "v": "Reported to House"
+ },
+ "119-hr4584": {
+  "checked": "2026-12-20",
+  "d": "2025-07-22",
+  "t": "This bill updates references in the U.S. Code to certain provisions in Title 25 (Indians).",
+  "v": "Introduced in House"
  },
  "119-hr4593": {
   "checked": "2026-11-17",
@@ -1657,7 +1711,7 @@
   "v": "Reported to House"
  },
  "119-hr4635": {
-  "checked": "2026-12-09",
+  "checked": "2026-12-20",
   "d": "2025-07-23",
   "t": "This bill designates the facility of the United States Postal Service located at 890 East 152nd Street in Cleveland, Ohio, as the \"Technical Sergeant Alma Gladys Minter Post Office Building\".",
   "v": "Introduced in House"
@@ -1675,7 +1729,7 @@
   "v": "Reported to House"
  },
  "119-hr4662": {
-  "checked": "2026-12-09",
+  "checked": "2026-12-20",
   "d": "2025-07-23",
   "t": "This bill designates the facility of the United States Postal Service located at 6444 San Fernando Road in Glendale, California, as the \"Paul Ignatius Post Office\".",
   "v": "Introduced in House"
@@ -1687,7 +1741,7 @@
   "v": "Reported to House"
  },
  "119-hr4707": {
-  "checked": "2026-12-09",
+  "checked": "2026-12-20",
   "d": "2025-07-23",
   "t": "This bill designates the facility of the United States Postal Service located at 1019 Avenue H in Fort Madison, Iowa, as the \"Martin L. Graber Post Office\".",
   "v": "Introduced in House"
@@ -1759,7 +1813,7 @@
   "v": "Introduced in House"
  },
  "119-hr5058": {
-  "checked": "2026-12-09",
+  "checked": "2026-12-20",
   "d": "2025-08-26",
   "t": "This bill designates the facility of the United States Postal Service located at 46164 Westlake Drive in Sterling, Virginia, as the \"Firefighter Trevor Brown Post Office Building\".",
   "v": "Introduced in House"
@@ -1800,6 +1854,18 @@
   "t": "This act authorizes the Internal Revenue Service (IRS) to postpone federal tax deadlines for taxpayers affected by a qualified state declared disaster, upon written request by the state governor. The act also increases the automatic extension of federal tax deadlines for certain taxpayers.",
   "v": "Public Law"
  },
+ "119-hr5174": {
+  "checked": "2026-12-20",
+  "d": "2025-09-08",
+  "t": "This bill restates current law concerning specified U.S. space programs and related activities. Those provisions are consolidated into title 51 of the United States Code (National and Commercial Space Programs).",
+  "v": "Introduced in House"
+ },
+ "119-hr5182": {
+  "checked": "2026-12-20",
+  "d": "2025-09-08",
+  "t": "This bill makes technical corrections and other modifications to Title 54 of the U.S. Code and related laws.",
+  "v": "Introduced in House"
+ },
  "119-hr5184": {
   "checked": "2026-11-17",
   "d": "2025-12-30",
@@ -1817,6 +1883,12 @@
   "d": "2026-03-26",
   "t": "This bill requires the Federal Communications Commission (FCC) to publish a report on the enforcement of Kari’s Law, which requires multiline telephone systems to be preconfigured to allow users to dial 9-1-1 directly from any phone without dialing any additional code or prefix.",
   "v": "Reported to House"
+ },
+ "119-hr5210": {
+  "checked": "2026-12-20",
+  "d": "2025-09-08",
+  "t": "This bill makes technical amendments to various titles of the U.S. Code to reflect reclassification of provisions of Title 2 (The Congress), Title 50 (War And National Defense), and Title 52 (Voting And Elections).",
+  "v": "Introduced in House"
  },
  "119-hr5214": {
   "checked": "2026-11-17",
@@ -1885,7 +1957,7 @@
   "v": "Introduced in House"
  },
  "119-hr5362": {
-  "checked": "2026-12-11",
+  "checked": "2026-12-20",
   "d": "2025-09-15",
   "t": "This bill designates the multispecialty clinic of the Department of Veterans Affairs in Marietta, Georgia, as the Colonel Michael H. Boyce Department of Veterans Affairs Multispecialty Clinic or the Colonel Michael H.",
   "v": "Introduced in House"
@@ -1909,7 +1981,7 @@
   "v": "Passed House"
  },
  "119-hr5517": {
-  "checked": "2026-12-09",
+  "checked": "2026-12-20",
   "d": "2025-09-19",
   "t": "This bill requires the Department of Homeland Security (DHS) to regularly perform a threat analysis of the northern U.S. border.",
   "v": "Introduced in House"
@@ -1932,8 +2004,14 @@
   "t": "This bill requires the Department of Justice to publish annually a list of state and local governments that permit individuals who are charged with certain criminal offenses that pose a clear threat to public safety and order to be released pending trial on personal recognizance or upon execution of an unsecured…",
   "v": "Reported to House"
  },
+ "119-hr5645": {
+  "checked": "2026-12-20",
+  "d": "2025-09-30",
+  "t": "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as introduced.",
+  "v": "Introduced in House"
+ },
  "119-hr5682": {
-  "checked": "2026-12-15",
+  "checked": "2026-12-20",
   "d": "2026-04-02",
   "t": "This bill takes approximately 860 acres of land in Riverside County, California, into trust for the benefit of the Pechanga Band of Indians. The land is currently administered by the Bureau of Land Management.",
   "v": "Reported to House"
@@ -1951,13 +2029,13 @@
   "v": "Reported to House"
  },
  "119-hr5773": {
-  "checked": "2026-12-09",
+  "checked": "2026-12-20",
   "d": "2025-10-17",
   "t": "This bill designates the facility of the United States Postal Service at 1300 East Northwest Highway in Palatine, Illinois, as the \"Bernie Bluestein Post Office Building\".",
   "v": "Introduced in House"
  },
  "119-hr5831": {
-  "checked": "2026-12-09",
+  "checked": "2026-12-20",
   "d": "2025-10-24",
   "t": "This bill designates the facility of the United States Postal Service located at 306 South Main Street in Waupaca, Wisconsin, as the \"Master Sergeant Melvin O. Handrich Post Office Building\".",
   "v": "Introduced in House"
@@ -1968,8 +2046,14 @@
   "t": "This bill requires the Department of Veterans Affairs (VA) to conduct an epidemiological study and report on the prevalence of cholangiocarcinoma (bile duct cancer) in veterans who served in the Vietnam theater of operations during the Vietnam era.",
   "v": "Introduced in House"
  },
+ "119-hr6006": {
+  "checked": "2026-12-20",
+  "d": "2025-11-10",
+  "t": "This bill designates the facility of the United States Postal Service located at 401 North Elm Street in Tuskegee, Alabama, as the \"Tuskegee Airmen Memorial Post Office\".",
+  "v": "Introduced in House"
+ },
  "119-hr6007": {
-  "checked": "2026-12-11",
+  "checked": "2026-12-20",
   "d": "2025-11-10",
   "t": "This bill designates the community-based outpatient clinic of the Department of Veterans Affairs in Newton, New Jersey, as the Anthony “Tony” J. Gallopo VA Clinic.",
   "v": "Introduced in House"
@@ -1981,7 +2065,7 @@
   "v": "Introduced in House"
  },
  "119-hr6020": {
-  "checked": "2026-12-09",
+  "checked": "2026-12-20",
   "d": "2025-11-12",
   "t": "This bill designates the facility of the United States Postal Service located at 14855 South Van Dyke Road in Plainfield, Illinois, as the \"Staff Sergeant Jose Dueñez Jr. Post Office Building\".",
   "v": "Introduced in House"
@@ -1992,6 +2076,12 @@
   "t": "This bill expands specified benefits programs for veterans and their survivors and establishes a supplemental monthly allowance for certain disabled veterans.",
   "v": "Reported to House"
  },
+ "119-hr6099": {
+  "checked": "2026-12-20",
+  "d": "2025-11-18",
+  "t": "This bill designates the facility of the United States Postal Service located at 2200 South Salina Street in Syracuse, New York, as the \"Wallie Howard Jr. Post Office Building\".",
+  "v": "Introduced in House"
+ },
  "119-hr618": {
   "checked": "2026-11-17",
   "d": "2025-07-15",
@@ -1999,7 +2089,7 @@
   "v": "Public Law"
  },
  "119-hr6247": {
-  "checked": "2026-12-09",
+  "checked": "2026-12-20",
   "d": "2025-11-21",
   "t": "This bill designates the facility of the United States Postal Service located at 13355 North Lon Adams Road in Marana, Arizona, as the \"Mayor Ed Honea Memorial Post Office\".",
   "v": "Introduced in House"
@@ -2011,13 +2101,13 @@
   "v": "Reported to House"
  },
  "119-hr6310": {
-  "checked": "2026-12-09",
+  "checked": "2026-12-20",
   "d": "2025-11-25",
   "t": "This bill designates the facility of the United States Postal Service located at 3570 Olney Laytonsville Road in Olney, Maryland, as the \"Edward L. Ramsey Olney Post Office Building\".",
   "v": "Introduced in House"
  },
  "119-hr6317": {
-  "checked": "2026-12-09",
+  "checked": "2026-12-20",
   "d": "2025-11-25",
   "t": "This bill designates the facility of the United States Postal Service located at 12109 New Kent Highway in New Kent, Virginia, as the \"Patricia Paige Post Office\".",
   "v": "Introduced in House"
@@ -2644,7 +2734,7 @@
   "v": "Introduced in House"
  },
  "119-hr9600": {
-  "checked": "2026-11-18",
+  "checked": "2026-12-20",
   "d": "2026-10-29",
   "t": "This bill requires the authorized monument honoring Thomas Paine to be located in Area 1 of the National Mall, which is reserved for commemorative works of preeminent historical and lasting significance to the United States.",
   "v": "Reported to House"
@@ -2770,7 +2860,7 @@
   "v": "Passed House"
  },
  "119-s1353": {
-  "checked": "2026-12-17",
+  "checked": "2026-12-20",
   "d": "2025-04-08",
   "t": "This bill extends through September 30, 2032, the authority to modify the Second Division Memorial located in President’s Park in the District of Columbia.",
   "v": "Introduced in Senate"
@@ -3247,13 +3337,13 @@
   "v": "Passed Senate"
  },
  "119-s4668": {
-  "checked": "2026-12-17",
+  "checked": "2026-12-20",
   "d": "2026-09-29",
   "t": "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as passed by the Senate.",
   "v": "Passed Senate"
  },
  "119-s4784": {
-  "checked": "2026-11-17",
+  "checked": "2026-12-20",
   "d": "2026-06-15",
   "t": "This bill sets forth policies and authorities for FY2027 for Department of Defense (DOD) programs, activities, and military construction as well as the national security programs of the Department of Energy (DOE).",
   "v": "Reported to Senate"

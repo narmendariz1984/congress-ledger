@@ -1847,6 +1847,608 @@
    "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/213"
   },
   {
+   "area": "Arts, Culture, Religion",
+   "auto": true,
+   "congress": 119,
+   "cosponsors": {
+    "d": 1,
+    "i": 0,
+    "r": 1,
+    "st": [
+     "CA",
+     "FL"
+    ],
+    "t": 2
+   },
+   "fetched": "2026-12-20T21:55:35+00:00",
+   "fns": {
+    "cg": {
+     "src": "Congress.gov",
+     "t": "Bill text, actions and cosponsors.",
+     "u": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/223"
+    }
+   },
+   "id": "119-hjres223",
+   "introduced": "2026-12-04",
+   "latest": {
+    "actionDate": "2026-12-20",
+    "text": "Passed Senate without amendment by Unanimous Consent."
+   },
+   "num": "H.J.Res. 223",
+   "number": 223,
+   "passed": {
+    "S": {
+     "d": "2026-12-20",
+     "how": "uc"
+    }
+   },
+   "reached": 4,
+   "sponsor": {
+    "n": "Adrian Smith",
+    "p": "R",
+    "s": "NE-3"
+   },
+   "status": "passed1",
+   "timeline": [
+    {
+     "ch": "H",
+     "d": "2026-12-04",
+     "e": "Introduced in House",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-12-16",
+     "e": "Motion to reconsider laid on the table Agreed to without objection.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-12-16",
+     "e": "On passage Passed without objection.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-12-16",
+     "e": "Passed House: On passage Passed without objection.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-12-16",
+     "e": "Committee on House Administration discharged.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-12-16",
+     "e": "Mr. Smith (NE) asked unanimous consent to discharge from committee and consider.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-20",
+     "e": "Passed Senate without amendment by Unanimous Consent.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-20",
+     "e": "Passed Senate: Passed Senate without amendment by Unanimous Consent.",
+     "fn": "cg"
+    }
+   ],
+   "title": "Providing for the appointment of Christine Udvar-Hazy as a citizen regent of the Board of Regents of the Smithsonian Institution.",
+   "type": "hjres",
+   "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/223"
+  },
+  {
+   "area": "Arts, Culture, Religion",
+   "auto": true,
+   "congress": 119,
+   "cosponsors": {
+    "d": 1,
+    "i": 0,
+    "r": 1,
+    "st": [
+     "CA",
+     "FL"
+    ],
+    "t": 2
+   },
+   "fetched": "2026-12-20T21:55:35+00:00",
+   "fns": {
+    "cg": {
+     "src": "Congress.gov",
+     "t": "Bill text, actions and cosponsors.",
+     "u": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/224"
+    }
+   },
+   "id": "119-hjres224",
+   "introduced": "2026-12-04",
+   "latest": {
+    "actionDate": "2026-12-20",
+    "text": "Passed Senate without amendment by Unanimous Consent."
+   },
+   "num": "H.J.Res. 224",
+   "number": 224,
+   "passed": {
+    "H": {
+     "d": "2026-12-16",
+     "how": "uc"
+    },
+    "S": {
+     "d": "2026-12-20",
+     "how": "uc"
+    }
+   },
+   "reached": 4,
+   "sponsor": {
+    "n": "Adrian Smith",
+    "p": "R",
+    "s": "NE-3"
+   },
+   "status": "passed1",
+   "timeline": [
+    {
+     "ch": "H",
+     "d": "2026-12-04",
+     "e": "Introduced in House",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-12-16",
+     "e": "Motion to reconsider laid on the table Agreed to without objection.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-12-16",
+     "e": "On passage Passed without objection.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-12-16",
+     "e": "Passed/agreed to in House: On passage Passed without objection.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-12-16",
+     "e": "Committee on House Administration discharged.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-12-16",
+     "e": "Mr. Smith (NE) asked unanimous consent to discharge from committee and consider.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-20",
+     "e": "Passed Senate without amendment by Unanimous Consent.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-20",
+     "e": "Passed Senate: Passed Senate without amendment by Unanimous Consent.",
+     "fn": "cg"
+    }
+   ],
+   "title": "Providing for the appointment of Rachel Brand as a citizen regent of the Board of Regents of the Smithsonian Institution.",
+   "type": "hjres",
+   "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/224"
+  },
+  {
+   "area": "Arts, Culture, Religion",
+   "auto": true,
+   "congress": 119,
+   "cosponsors": {
+    "d": 1,
+    "i": 0,
+    "r": 1,
+    "st": [
+     "CA",
+     "FL"
+    ],
+    "t": 2
+   },
+   "fetched": "2026-12-20T21:55:35+00:00",
+   "fns": {
+    "cg": {
+     "src": "Congress.gov",
+     "t": "Bill text, actions and cosponsors.",
+     "u": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/225"
+    }
+   },
+   "id": "119-hjres225",
+   "introduced": "2026-12-04",
+   "latest": {
+    "actionDate": "2026-12-20",
+    "text": "Passed Senate without amendment by Unanimous Consent."
+   },
+   "num": "H.J.Res. 225",
+   "number": 225,
+   "passed": {
+    "H": {
+     "d": "2026-12-16",
+     "how": "uc"
+    },
+    "S": {
+     "d": "2026-12-20",
+     "how": "uc"
+    }
+   },
+   "reached": 4,
+   "sponsor": {
+    "n": "Adrian Smith",
+    "p": "R",
+    "s": "NE-3"
+   },
+   "status": "passed1",
+   "timeline": [
+    {
+     "ch": "H",
+     "d": "2026-12-04",
+     "e": "Introduced in House",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-12-16",
+     "e": "Motion to reconsider laid on the table Agreed to without objection.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-12-16",
+     "e": "On passage Passed without objection.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-12-16",
+     "e": "Passed/agreed to in House: On passage Passed without objection.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-12-16",
+     "e": "Committee on House Administration discharged.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-12-16",
+     "e": "Mr. Smith (NE) asked unanimous consent to discharge from committee and consider.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-20",
+     "e": "Passed Senate without amendment by Unanimous Consent.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-20",
+     "e": "Passed Senate: Passed Senate without amendment by Unanimous Consent.",
+     "fn": "cg"
+    }
+   ],
+   "title": "Providing for the appointment of James Dicke II as a citizen regent of the Board of Regents of the Smithsonian Institution.",
+   "type": "hjres",
+   "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/225"
+  },
+  {
+   "area": "Arts, Culture, Religion",
+   "auto": true,
+   "congress": 119,
+   "cosponsors": {
+    "d": 1,
+    "i": 0,
+    "r": 1,
+    "st": [
+     "CA",
+     "FL"
+    ],
+    "t": 2
+   },
+   "fetched": "2026-12-20T21:55:35+00:00",
+   "fns": {
+    "cg": {
+     "src": "Congress.gov",
+     "t": "Bill text, actions and cosponsors.",
+     "u": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/226"
+    }
+   },
+   "id": "119-hjres226",
+   "introduced": "2026-12-04",
+   "latest": {
+    "actionDate": "2026-12-20",
+    "text": "Passed Senate without amendment by Unanimous Consent."
+   },
+   "num": "H.J.Res. 226",
+   "number": 226,
+   "passed": {
+    "H": {
+     "d": "2026-12-16",
+     "how": "uc"
+    },
+    "S": {
+     "d": "2026-12-20",
+     "how": "uc"
+    }
+   },
+   "reached": 4,
+   "sponsor": {
+    "n": "Adrian Smith",
+    "p": "R",
+    "s": "NE-3"
+   },
+   "status": "passed1",
+   "timeline": [
+    {
+     "ch": "H",
+     "d": "2026-12-04",
+     "e": "Introduced in House",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-12-16",
+     "e": "Motion to reconsider laid on the table Agreed to without objection.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-12-16",
+     "e": "On passage Passed without objection.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-12-16",
+     "e": "Passed/agreed to in House: On passage Passed without objection.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-12-16",
+     "e": "Committee on House Administration discharged.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-12-16",
+     "e": "Mr. Smith (NE) asked unanimous consent to discharge from committee and consider.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-20",
+     "e": "Passed Senate without amendment by Unanimous Consent.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-20",
+     "e": "Passed Senate: Passed Senate without amendment by Unanimous Consent.",
+     "fn": "cg"
+    }
+   ],
+   "title": "Providing for the appointment of Hope Eccles as a citizen regent of the Board of Regents of the Smithsonian Institution.",
+   "type": "hjres",
+   "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/226"
+  },
+  {
+   "area": "Arts, Culture, Religion",
+   "auto": true,
+   "congress": 119,
+   "cosponsors": {
+    "d": 1,
+    "i": 0,
+    "r": 1,
+    "st": [
+     "CA",
+     "FL"
+    ],
+    "t": 2
+   },
+   "fetched": "2026-12-20T21:55:35+00:00",
+   "fns": {
+    "cg": {
+     "src": "Congress.gov",
+     "t": "Bill text, actions and cosponsors.",
+     "u": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/227"
+    }
+   },
+   "id": "119-hjres227",
+   "introduced": "2026-12-04",
+   "latest": {
+    "actionDate": "2026-12-20",
+    "text": "Passed Senate without amendment by Unanimous Consent."
+   },
+   "num": "H.J.Res. 227",
+   "number": 227,
+   "passed": {
+    "H": {
+     "d": "2026-12-16",
+     "how": "uc"
+    },
+    "S": {
+     "d": "2026-12-20",
+     "how": "uc"
+    }
+   },
+   "reached": 4,
+   "sponsor": {
+    "n": "Adrian Smith",
+    "p": "R",
+    "s": "NE-3"
+   },
+   "status": "passed1",
+   "timeline": [
+    {
+     "ch": "H",
+     "d": "2026-12-04",
+     "e": "Introduced in House",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-12-16",
+     "e": "Motion to reconsider laid on the table Agreed to without objection.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-12-16",
+     "e": "On passage Passed without objection.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-12-16",
+     "e": "Passed/agreed to in House: On passage Passed without objection.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-12-16",
+     "e": "Committee on House Administration discharged.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-12-16",
+     "e": "Mr. Smith (NE) asked unanimous consent to discharge from committee and consider.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-20",
+     "e": "Passed Senate without amendment by Unanimous Consent.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-20",
+     "e": "Passed Senate: Passed Senate without amendment by Unanimous Consent.",
+     "fn": "cg"
+    }
+   ],
+   "title": "Providing for the reappointment of Franklin D. Raines as a citizen Regent of the Board of Regents of the Smithsonian Institution.",
+   "type": "hjres",
+   "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/227"
+  },
+  {
+   "area": "Arts, Culture, Religion",
+   "auto": true,
+   "congress": 119,
+   "cosponsors": {
+    "d": 1,
+    "i": 0,
+    "r": 1,
+    "st": [
+     "CA",
+     "FL"
+    ],
+    "t": 2
+   },
+   "fetched": "2026-12-20T21:55:35+00:00",
+   "fns": {
+    "cg": {
+     "src": "Congress.gov",
+     "t": "Bill text, actions and cosponsors.",
+     "u": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/228"
+    }
+   },
+   "id": "119-hjres228",
+   "introduced": "2026-12-04",
+   "latest": {
+    "actionDate": "2026-12-20",
+    "text": "Passed Senate without amendment by Unanimous Consent."
+   },
+   "num": "H.J.Res. 228",
+   "number": 228,
+   "passed": {
+    "H": {
+     "d": "2026-12-16",
+     "how": "uc"
+    },
+    "S": {
+     "d": "2026-12-20",
+     "how": "uc"
+    }
+   },
+   "reached": 4,
+   "sponsor": {
+    "n": "Adrian Smith",
+    "p": "R",
+    "s": "NE-3"
+   },
+   "status": "passed1",
+   "timeline": [
+    {
+     "ch": "H",
+     "d": "2026-12-04",
+     "e": "Introduced in House",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-12-16",
+     "e": "Motion to reconsider laid on the table Agreed to without objection.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-12-16",
+     "e": "On passage Passed without objection.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-12-16",
+     "e": "Passed/agreed to in House: On passage Passed without objection.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-12-16",
+     "e": "Committee on House Administration discharged.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-12-16",
+     "e": "Mr. Smith (NE) asked unanimous consent to discharge from committee and consider.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-20",
+     "e": "Passed Senate without amendment by Unanimous Consent.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-20",
+     "e": "Passed Senate: Passed Senate without amendment by Unanimous Consent.",
+     "fn": "cg"
+    }
+   ],
+   "title": "Providing for the reappointment of Denise O’Leary as a citizen Regent of the Board of Regents of the Smithsonian Institution.",
+   "type": "hjres",
+   "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/228"
+  },
+  {
    "area": "Climate & energy",
    "auto": true,
    "congress": 119,
@@ -2017,7 +2619,7 @@
     ],
     "t": 9
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-20T21:55:35+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -3603,7 +4205,7 @@
      "who": "Susan Collins"
     }
    ],
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-20T21:55:35+00:00",
    "fns": {
     "a": {
      "src": "House Budget Committee",
@@ -5890,7 +6492,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-20T21:55:35+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -6173,7 +6775,7 @@
     ],
     "t": 3
    },
-   "fetched": "2026-12-18T21:09:52+00:00",
+   "fetched": "2026-12-20T21:55:35+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -6184,8 +6786,8 @@
    "id": "119-hr11424",
    "introduced": "2026-12-15",
    "latest": {
-    "actionDate": "2026-12-17",
-    "text": "Received in the Senate."
+    "actionDate": "2026-12-19",
+    "text": "Passed Senate without amendment by Unanimous Consent."
    },
    "num": "H.R. 11424",
    "number": 11424,
@@ -6195,9 +6797,13 @@
      "how": "roll",
      "roll": 368,
      "v": "416–4"
+    },
+    "S": {
+     "d": "2026-12-19",
+     "how": "uc"
     }
    },
-   "reached": 3,
+   "reached": 4,
    "sponsor": {
     "n": "Sam Graves",
     "p": "R",
@@ -6235,6 +6841,18 @@
      "e": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 416 - 4 (Roll no. 368).",
      "fn": "cg",
      "v": "416–4"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-19",
+     "e": "Passed Senate without amendment by Unanimous Consent.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-19",
+     "e": "Passed Senate: Passed Senate without amendment by Unanimous Consent.",
+     "fn": "cg"
     }
    ],
    "title": "Sam Graves Water Resources Development Act of 2026",
@@ -7162,7 +7780,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-20T21:55:35+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -7927,7 +8545,7 @@
     ],
     "t": 55
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-20T21:55:35+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -9605,7 +10223,7 @@
     ],
     "t": 14
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-20T21:55:35+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -10563,7 +11181,7 @@
     ],
     "t": 5
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-20T21:55:35+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -10899,7 +11517,7 @@
     ],
     "t": 2
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-20T21:55:35+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -11926,7 +12544,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-20T21:55:35+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -13210,7 +13828,7 @@
     ],
     "t": 135
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-20T21:55:35+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -13550,7 +14168,7 @@
     ],
     "t": 43
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-20T21:55:35+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -13671,7 +14289,7 @@
     ],
     "t": 34
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-20T21:55:35+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -14005,7 +14623,7 @@
     ],
     "t": 2
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-20T21:55:35+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -15086,7 +15704,7 @@
     ],
     "t": 3
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-20T21:55:35+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -15550,7 +16168,7 @@
     ],
     "t": 4
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-20T21:55:35+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -15945,7 +16563,7 @@
     ],
     "t": 95
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-20T21:55:35+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -16930,7 +17548,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-20T21:55:35+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -17370,7 +17988,7 @@
     ],
     "t": 21
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-20T21:55:35+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -17685,7 +18303,7 @@
     ],
     "t": 42
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-20T21:55:35+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -17696,8 +18314,8 @@
    "id": "119-hr2290",
    "introduced": "2025-03-24",
    "latest": {
-    "actionDate": "2026-12-17",
-    "text": "Motion by Senator Thune to refer to Senate Committee on Energy and Natural Resources the House message to accompany H.R. 2290 with instructions to report back forthwith with the following amendment (SA 7127) made in Senate."
+    "actionDate": "2026-12-20",
+    "text": "Senate agreed to the House amendments to Senate amendments 1 and 3 to H.R. 2290 by Voice Vote."
    },
    "num": "H.R. 2290",
    "number": 2290,
@@ -17707,8 +18325,8 @@
      "how": ""
     },
     "S": {
-     "d": "2026-12-10",
-     "how": "uc"
+     "d": "2026-12-20",
+     "how": "voice"
     }
    },
    "reached": 4,
@@ -17724,25 +18342,6 @@
     "v": "Passed Senate"
    },
    "timeline": [
-    {
-     "ch": "H",
-     "d": "2025-09-15",
-     "e": "Reported (Amended) by the Committee on Natural Resources. H. Rept. 119-284.",
-     "fn": "cg",
-     "v": "119–284"
-    },
-    {
-     "ch": "H",
-     "d": "2025-12-09",
-     "e": "Motion to reconsider laid on the table Agreed to without objection.",
-     "fn": "cg"
-    },
-    {
-     "ch": "H",
-     "d": "2025-12-09",
-     "e": "On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H5082)",
-     "fn": "cg"
-    },
     {
      "ch": "H",
      "d": "2025-12-09",
@@ -17783,6 +18382,24 @@
      "ch": "S",
      "d": "2026-12-17",
      "e": "Cloture motion on the motion to concur in the House amendments to Senate amendments numbered 1 and 3 to H.R. 2290 presented in Senate.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-20",
+     "e": "Senate agreed to the House amendments to Senate amendments 1 and 3 to H.R. 2290 by Voice Vote.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-12-20",
+     "e": "Resolving differences -- Senate actions: Senate agreed to the House amendments to Senate amendments 1 and 3 to H.R. 2290 by Voice Vote.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-20",
+     "e": "Cloture motion on the motion to concur in the House amendments to Senate amendments numbered 1 and 3 to H.R. 2290 withdrawn by unanimous consent in Senate.",
      "fn": "cg"
     }
    ],
@@ -18182,7 +18799,7 @@
     ],
     "t": 6
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-20T21:55:35+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -18655,7 +19272,7 @@
     ],
     "t": 3
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-20T21:55:35+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -18840,7 +19457,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-20T21:55:35+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -18975,7 +19592,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-20T21:55:35+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -19234,7 +19851,7 @@
     ],
     "t": 11
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-20T21:55:35+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -19963,7 +20580,7 @@
     ],
     "t": 5
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-20T21:55:35+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -20060,6 +20677,117 @@
    "title": "Improving Care in Rural America Reauthorization Act of 2025",
    "type": "hr",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/2493"
+  },
+  {
+   "area": "Armed Forces and National Security",
+   "auto": true,
+   "congress": 119,
+   "cosponsors": {
+    "d": 6,
+    "i": 0,
+    "r": 24,
+    "st": [
+     "TX"
+    ],
+    "t": 30
+   },
+   "fetched": "2026-12-20T21:55:35+00:00",
+   "fns": {
+    "cg": {
+     "src": "Congress.gov",
+     "t": "Bill text, actions and cosponsors.",
+     "u": "https://www.congress.gov/bill/119th-congress/house-bill/255"
+    }
+   },
+   "id": "119-hr255",
+   "introduced": "2025-01-09",
+   "latest": {
+    "actionDate": "2026-12-20",
+    "text": "Passed Senate without amendment by Unanimous Consent."
+   },
+   "num": "H.R. 255",
+   "number": 255,
+   "passed": {
+    "H": {
+     "d": "2026-12-14",
+     "how": "voice"
+    },
+    "S": {
+     "d": "2026-12-20",
+     "how": "uc"
+    }
+   },
+   "reached": 4,
+   "sponsor": {
+    "n": "Jodey C. Arrington",
+    "p": "R",
+    "s": "TX-19"
+   },
+   "status": "passed1",
+   "sum": {
+    "d": "2025-01-09",
+    "t": "This bill designates the community-based outpatient clinic of the Department of Veterans Affairs in Lubbock, Texas, as the General Bernie Mittemeyer VA Clinic.",
+    "v": "Introduced in House"
+   },
+   "timeline": [
+    {
+     "ch": "H",
+     "d": "2025-01-09",
+     "e": "Introduced in House",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-12-14",
+     "e": "UNANIMOUS CONSENT REQUEST - Mr. Bost asked unanimous consent that the Clerk be directed to make the change in the engrossment of the bill that was placed at the",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-12-14",
+     "e": "The title of the measure was amended. Agreed to without objection.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-12-14",
+     "e": "Motion to reconsider laid on the table Agreed to without objection.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-12-14",
+     "e": "On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H7056)",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-12-14",
+     "e": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H7056)",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-20",
+     "e": "Passed Senate without amendment by Unanimous Consent.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-20",
+     "e": "Passed Senate: Passed Senate without amendment by Unanimous Consent.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-20",
+     "e": "Senate Committee on Veterans' Affairs discharged by Unanimous Consent.",
+     "fn": "cg"
+    }
+   ],
+   "title": "To name the Department of Veterans Affairs community-based outpatient clinic in Lubbock, Texas, as the \"Lieutenant General Bernie Mittemeyer VA Clinic\".",
+   "type": "hr",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/255"
   },
   {
    "area": "Labor & wages",
@@ -20299,7 +21027,7 @@
     ],
     "t": 7
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-20T21:55:35+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -22113,7 +22841,7 @@
     ],
     "t": 206
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-20T21:55:35+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -22207,7 +22935,7 @@
     ],
     "t": 6
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-20T21:55:35+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -22763,7 +23491,7 @@
     ],
     "t": 5
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-20T21:55:35+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -23423,7 +24151,7 @@
     ],
     "t": 5
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-20T21:55:35+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -23525,7 +24253,7 @@
     ],
     "t": 2
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-20T21:55:35+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -24175,7 +24903,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-20T21:55:35+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -24714,6 +25442,122 @@
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/33"
   },
   {
+   "area": "International Affairs",
+   "auto": true,
+   "congress": 119,
+   "cosponsors": {
+    "d": 25,
+    "i": 0,
+    "r": 19,
+    "st": [
+     "CA",
+     "DE",
+     "FL",
+     "IA",
+     "IN",
+     "MA",
+     "MI",
+     "MO",
+     "NE",
+     "NH",
+     "NJ",
+     "NV",
+     "NY",
+     "OH",
+     "PA",
+     "RI",
+     "TX"
+    ],
+    "t": 44
+   },
+   "fetched": "2026-12-20T21:55:35+00:00",
+   "fns": {
+    "cg": {
+     "src": "Congress.gov",
+     "t": "Bill text, actions and cosponsors.",
+     "u": "https://www.congress.gov/bill/119th-congress/house-bill/3307"
+    }
+   },
+   "id": "119-hr3307",
+   "introduced": "2025-05-08",
+   "latest": {
+    "actionDate": "2026-12-20",
+    "text": "Passed Senate without amendment by Voice Vote."
+   },
+   "num": "H.R. 3307",
+   "number": 3307,
+   "passed": {
+    "H": {
+     "d": "2026-12-16",
+     "how": "voice"
+    },
+    "S": {
+     "d": "2026-12-20",
+     "how": "voice"
+    }
+   },
+   "reached": 4,
+   "sponsor": {
+    "n": "Bradley Scott Schneider",
+    "p": "D",
+    "s": "IL-10"
+   },
+   "status": "passed1",
+   "sum": {
+    "d": "2025-05-08",
+    "t": "This bill requires the Department of State to prioritize the Eastern Mediterranean region in foreign policy, with a focus on energy security and defense cooperation with countries in that region.",
+    "v": "Introduced in House"
+   },
+   "timeline": [
+    {
+     "ch": "H",
+     "d": "2025-05-08",
+     "e": "Introduced in House",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-01-21",
+     "e": "Ordered to be Reported by the Yeas and Nays: 45 - 2.",
+     "fn": "cg",
+     "v": "45–2"
+    },
+    {
+     "ch": "H",
+     "d": "2026-12-16",
+     "e": "Motion to reconsider laid on the table Agreed to without objection.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-12-16",
+     "e": "On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-12-16",
+     "e": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-20",
+     "e": "Passed Senate without amendment by Voice Vote.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-20",
+     "e": "Passed Senate: Passed Senate without amendment by Voice Vote.",
+     "fn": "cg"
+    }
+   ],
+   "title": "Eastern Mediterranean Gateway Act",
+   "type": "hr",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/3307"
+  },
+  {
    "area": "Accountability & oversight",
    "auto": true,
    "congress": 119,
@@ -24842,7 +25686,7 @@
     ],
     "t": 3
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-20T21:55:35+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -24941,7 +25785,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-20T21:55:35+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -25038,7 +25882,7 @@
     ],
     "t": 4
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-20T21:55:35+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -27195,7 +28039,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-20T21:55:35+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -27299,7 +28143,7 @@
     ],
     "t": 4
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-20T21:55:35+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -27787,7 +28631,7 @@
     ],
     "t": 3
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-20T21:55:35+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -28249,7 +29093,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-20T21:55:35+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -28261,7 +29105,7 @@
    "introduced": "2025-06-11",
    "latest": {
     "actionDate": "2026-12-18",
-    "text": "Passed Senate with an amendment by Unanimous Consent."
+    "text": "Passed Senate with amendments by Unanimous Consent."
    },
    "num": "H.R. 3937",
    "number": 3937,
@@ -28344,13 +29188,13 @@
     {
      "ch": "S",
      "d": "2026-12-18",
-     "e": "Passed Senate with an amendment by Unanimous Consent.",
+     "e": "Passed Senate with amendments by Unanimous Consent.",
      "fn": "cg"
     },
     {
      "ch": "S",
      "d": "2026-12-18",
-     "e": "Passed Senate: Passed Senate with an amendment by Unanimous Consent.",
+     "e": "Passed Senate: Passed Senate with amendments by Unanimous Consent.",
      "fn": "cg"
     }
    ],
@@ -29438,7 +30282,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-20T21:55:35+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -29738,7 +30582,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-20T21:55:35+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -30953,7 +31797,7 @@
      "who": "Clay Higgins"
     }
    ],
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-20T21:55:35+00:00",
    "fns": {
     "a": {
      "src": "Wikipedia",
@@ -31105,7 +31949,7 @@
     ],
     "t": 3
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-20T21:55:35+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -31338,7 +32182,7 @@
     ],
     "t": 2
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-20T21:55:35+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -31551,6 +32395,109 @@
    "title": "Preventive Health Savings Act",
    "type": "hr",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/4464"
+  },
+  {
+   "area": "Accountability & oversight",
+   "auto": true,
+   "congress": 119,
+   "cosponsors": {
+    "d": 0,
+    "i": 0,
+    "r": 0,
+    "st": [],
+    "t": 0
+   },
+   "fetched": "2026-12-20T21:55:35+00:00",
+   "fns": {
+    "cg": {
+     "src": "Congress.gov",
+     "t": "Bill text, actions and cosponsors.",
+     "u": "https://www.congress.gov/bill/119th-congress/house-bill/4465"
+    }
+   },
+   "id": "119-hr4465",
+   "introduced": "2025-07-16",
+   "latest": {
+    "actionDate": "2026-12-20",
+    "text": "Passed Senate without amendment by Unanimous Consent."
+   },
+   "num": "H.R. 4465",
+   "number": 4465,
+   "passed": {
+    "H": {
+     "d": "2026-08-31",
+     "how": "voice"
+    },
+    "S": {
+     "d": "2026-12-20",
+     "how": "uc"
+    }
+   },
+   "reached": 4,
+   "sponsor": {
+    "n": "Derek Schmidt",
+    "p": "R",
+    "s": "KS-2"
+   },
+   "status": "passed1",
+   "sum": {
+    "d": "2025-07-16",
+    "t": "This bill amends Chapter 4 (Inspectors General), Chapter 10 (Federal Advisory Committees), and Chapter 131 (Ethics in Government) of Title 5 of the U.S. Code .",
+    "v": "Introduced in House"
+   },
+   "timeline": [
+    {
+     "ch": "H",
+     "d": "2025-07-16",
+     "e": "Introduced in House",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2025-09-10",
+     "e": "Ordered to be Reported by Voice Vote.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-08-31",
+     "e": "Motion to reconsider laid on the table Agreed to without objection.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-08-31",
+     "e": "On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H5282-5295)",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-08-31",
+     "e": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-20",
+     "e": "Passed Senate without amendment by Unanimous Consent.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-20",
+     "e": "Passed Senate: Passed Senate without amendment by Unanimous Consent.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-20",
+     "e": "Senate Committee on the Judiciary discharged by Unanimous Consent.",
+     "fn": "cg"
+    }
+   ],
+   "title": "To amend chapters 4, 10, and 131 of title 5, United States Code, as necessary to keep those chapters current and to correct related technical errors.",
+   "type": "hr",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/4465"
   },
   {
    "area": "Public Lands and Natural Resources",
@@ -31807,6 +32754,109 @@
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/4490"
   },
   {
+   "area": "Courts & justice",
+   "auto": true,
+   "congress": 119,
+   "cosponsors": {
+    "d": 0,
+    "i": 0,
+    "r": 0,
+    "st": [],
+    "t": 0
+   },
+   "fetched": "2026-12-20T21:55:35+00:00",
+   "fns": {
+    "cg": {
+     "src": "Congress.gov",
+     "t": "Bill text, actions and cosponsors.",
+     "u": "https://www.congress.gov/bill/119th-congress/house-bill/4499"
+    }
+   },
+   "id": "119-hr4499",
+   "introduced": "2025-07-17",
+   "latest": {
+    "actionDate": "2026-12-20",
+    "text": "Passed Senate without amendment by Unanimous Consent."
+   },
+   "num": "H.R. 4499",
+   "number": 4499,
+   "passed": {
+    "H": {
+     "d": "2026-08-31",
+     "how": "voice"
+    },
+    "S": {
+     "d": "2026-12-20",
+     "how": "uc"
+    }
+   },
+   "reached": 4,
+   "sponsor": {
+    "n": "Mark Harris",
+    "p": "R",
+    "s": "NC-8"
+   },
+   "status": "passed1",
+   "sum": {
+    "d": "2025-07-17",
+    "t": "This bill makes technical amendments to the U.S. Code to revise references to statutory provisions reclassified to Title 34 (Crime Control and Law Enforcement).",
+    "v": "Introduced in House"
+   },
+   "timeline": [
+    {
+     "ch": "H",
+     "d": "2025-07-17",
+     "e": "Introduced in House",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2025-09-10",
+     "e": "Ordered to be Reported by Voice Vote.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-08-31",
+     "e": "Motion to reconsider laid on the table Agreed to without objection.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-08-31",
+     "e": "On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H5275-5280)",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-08-31",
+     "e": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-20",
+     "e": "Passed Senate without amendment by Unanimous Consent.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-20",
+     "e": "Passed Senate: Passed Senate without amendment by Unanimous Consent.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-20",
+     "e": "Senate Committee on the Judiciary discharged by Unanimous Consent.",
+     "fn": "cg"
+    }
+   ],
+   "title": "To make technical amendments to update statutory references to provisions reclassified to title 34, United States Code, and to correct related technical errors.",
+   "type": "hr",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/4499"
+  },
+  {
    "area": "Sports and Recreation",
    "auto": true,
    "congress": 119,
@@ -31992,6 +33042,109 @@
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/452"
   },
   {
+   "area": "Transportation and Public Works",
+   "auto": true,
+   "congress": 119,
+   "cosponsors": {
+    "d": 0,
+    "i": 0,
+    "r": 0,
+    "st": [],
+    "t": 0
+   },
+   "fetched": "2026-12-20T21:55:35+00:00",
+   "fns": {
+    "cg": {
+     "src": "Congress.gov",
+     "t": "Bill text, actions and cosponsors.",
+     "u": "https://www.congress.gov/bill/119th-congress/house-bill/4523"
+    }
+   },
+   "id": "119-hr4523",
+   "introduced": "2025-07-17",
+   "latest": {
+    "actionDate": "2026-12-20",
+    "text": "Passed Senate without amendment by Unanimous Consent."
+   },
+   "num": "H.R. 4523",
+   "number": 4523,
+   "passed": {
+    "H": {
+     "d": "2026-08-31",
+     "how": "voice"
+    },
+    "S": {
+     "d": "2026-12-20",
+     "how": "uc"
+    }
+   },
+   "reached": 4,
+   "sponsor": {
+    "n": "Robert F. Onder",
+    "p": "R",
+    "s": "MO-3"
+   },
+   "status": "passed1",
+   "sum": {
+    "d": "2025-07-17",
+    "t": "This bill makes technical amendments to Title 49 (Transportation) of the U.S. Code , including amendments related to the Railroad Rehabilitation and Improvement Financing program.",
+    "v": "Introduced in House"
+   },
+   "timeline": [
+    {
+     "ch": "H",
+     "d": "2025-07-17",
+     "e": "Introduced in House",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2025-09-10",
+     "e": "Ordered to be Reported by Voice Vote.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-08-31",
+     "e": "Motion to reconsider laid on the table Agreed to without objection.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-08-31",
+     "e": "On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H5281-5282)",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-08-31",
+     "e": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-20",
+     "e": "Passed Senate without amendment by Unanimous Consent.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-20",
+     "e": "Passed Senate: Passed Senate without amendment by Unanimous Consent.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-20",
+     "e": "Senate Committee on the Judiciary discharged by Unanimous Consent.",
+     "fn": "cg"
+    }
+   ],
+   "title": "To make technical amendments to title 49, United States Code, as necessary to improve the Code.",
+   "type": "hr",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/4523"
+  },
+  {
    "area": "Health care",
    "auto": true,
    "congress": 119,
@@ -32109,7 +33262,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-20T21:55:35+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -32297,6 +33450,109 @@
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/4553"
   },
   {
+   "area": "Native Americans",
+   "auto": true,
+   "congress": 119,
+   "cosponsors": {
+    "d": 0,
+    "i": 0,
+    "r": 0,
+    "st": [],
+    "t": 0
+   },
+   "fetched": "2026-12-20T21:55:35+00:00",
+   "fns": {
+    "cg": {
+     "src": "Congress.gov",
+     "t": "Bill text, actions and cosponsors.",
+     "u": "https://www.congress.gov/bill/119th-congress/house-bill/4584"
+    }
+   },
+   "id": "119-hr4584",
+   "introduced": "2025-07-22",
+   "latest": {
+    "actionDate": "2026-12-20",
+    "text": "Passed Senate without amendment by Unanimous Consent."
+   },
+   "num": "H.R. 4584",
+   "number": 4584,
+   "passed": {
+    "H": {
+     "d": "2026-08-31",
+     "how": "voice"
+    },
+    "S": {
+     "d": "2026-12-20",
+     "how": "uc"
+    }
+   },
+   "reached": 4,
+   "sponsor": {
+    "n": "Michael Baumgartner",
+    "p": "R",
+    "s": "WA-5"
+   },
+   "status": "passed1",
+   "sum": {
+    "d": "2025-07-22",
+    "t": "This bill updates references in the U.S. Code to certain provisions in Title 25 (Indians).",
+    "v": "Introduced in House"
+   },
+   "timeline": [
+    {
+     "ch": "H",
+     "d": "2025-07-22",
+     "e": "Introduced in House",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2025-09-10",
+     "e": "Ordered to be Reported by Voice Vote.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-08-31",
+     "e": "Motion to reconsider laid on the table Agreed to without objection.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-08-31",
+     "e": "On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H5338-5346)",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-08-31",
+     "e": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-20",
+     "e": "Passed Senate without amendment by Unanimous Consent.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-20",
+     "e": "Passed Senate: Passed Senate without amendment by Unanimous Consent.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-20",
+     "e": "Senate Committee on the Judiciary discharged by Unanimous Consent.",
+     "fn": "cg"
+    }
+   ],
+   "title": "To make technical amendments to update statutory references to certain provisions which were formerly classified to chapters 14 and 19 of title 25, United States Code, and to correct related technical errors.",
+   "type": "hr",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/4584"
+  },
+  {
    "area": "Climate & energy",
    "auto": true,
    "congress": 119,
@@ -32309,7 +33565,7 @@
     ],
     "t": 2
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-20T21:55:35+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -32424,7 +33680,7 @@
     ],
     "t": 13
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-20T21:55:35+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -32557,7 +33813,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-20T21:55:35+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -32796,7 +34052,7 @@
     ],
     "t": 19
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-20T21:55:35+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -33715,7 +34971,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-20T21:55:35+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -35341,6 +36597,212 @@
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/517"
   },
   {
+   "area": "Science, Technology, Communications",
+   "auto": true,
+   "congress": 119,
+   "cosponsors": {
+    "d": 0,
+    "i": 0,
+    "r": 0,
+    "st": [],
+    "t": 0
+   },
+   "fetched": "2026-12-20T21:55:35+00:00",
+   "fns": {
+    "cg": {
+     "src": "Congress.gov",
+     "t": "Bill text, actions and cosponsors.",
+     "u": "https://www.congress.gov/bill/119th-congress/house-bill/5174"
+    }
+   },
+   "id": "119-hr5174",
+   "introduced": "2025-09-08",
+   "latest": {
+    "actionDate": "2026-12-20",
+    "text": "Passed Senate without amendment by Unanimous Consent."
+   },
+   "num": "H.R. 5174",
+   "number": 5174,
+   "passed": {
+    "H": {
+     "d": "2026-08-31",
+     "how": "voice"
+    },
+    "S": {
+     "d": "2026-12-20",
+     "how": "uc"
+    }
+   },
+   "reached": 4,
+   "sponsor": {
+    "n": "Jasmine Crockett",
+    "p": "D",
+    "s": "TX-30"
+   },
+   "status": "passed1",
+   "sum": {
+    "d": "2025-09-08",
+    "t": "This bill restates current law concerning specified U.S. space programs and related activities. Those provisions are consolidated into title 51 of the United States Code (National and Commercial Space Programs).",
+    "v": "Introduced in House"
+   },
+   "timeline": [
+    {
+     "ch": "H",
+     "d": "2025-09-08",
+     "e": "Introduced in House",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2025-09-10",
+     "e": "Ordered to be Reported by Voice Vote.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-08-31",
+     "e": "Motion to reconsider laid on the table Agreed to without objection.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-08-31",
+     "e": "On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H5319-5335)",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-08-31",
+     "e": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-20",
+     "e": "Passed Senate without amendment by Unanimous Consent.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-20",
+     "e": "Passed Senate: Passed Senate without amendment by Unanimous Consent.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-20",
+     "e": "Senate Committee on the Judiciary discharged by Unanimous Consent.",
+     "fn": "cg"
+    }
+   ],
+   "title": "To make revisions in title 51, United States Code, as necessary to keep the title current, and to make technical amendments to improve the United States Code.",
+   "type": "hr",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/5174"
+  },
+  {
+   "area": "Public Lands and Natural Resources",
+   "auto": true,
+   "congress": 119,
+   "cosponsors": {
+    "d": 0,
+    "i": 0,
+    "r": 0,
+    "st": [],
+    "t": 0
+   },
+   "fetched": "2026-12-20T21:55:35+00:00",
+   "fns": {
+    "cg": {
+     "src": "Congress.gov",
+     "t": "Bill text, actions and cosponsors.",
+     "u": "https://www.congress.gov/bill/119th-congress/house-bill/5182"
+    }
+   },
+   "id": "119-hr5182",
+   "introduced": "2025-09-08",
+   "latest": {
+    "actionDate": "2026-12-20",
+    "text": "Passed Senate without amendment by Unanimous Consent."
+   },
+   "num": "H.R. 5182",
+   "number": 5182,
+   "passed": {
+    "H": {
+     "d": "2026-08-31",
+     "how": "voice"
+    },
+    "S": {
+     "d": "2026-12-20",
+     "how": "uc"
+    }
+   },
+   "reached": 4,
+   "sponsor": {
+    "n": "Daniel S. Goldman",
+    "p": "D",
+    "s": "NY-10"
+   },
+   "status": "passed1",
+   "sum": {
+    "d": "2025-09-08",
+    "t": "This bill makes technical corrections and other modifications to Title 54 of the U.S. Code and related laws.",
+    "v": "Introduced in House"
+   },
+   "timeline": [
+    {
+     "ch": "H",
+     "d": "2025-09-08",
+     "e": "Introduced in House",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2025-09-10",
+     "e": "Ordered to be Reported by Voice Vote.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-08-31",
+     "e": "Motion to reconsider laid on the table Agreed to without objection.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-08-31",
+     "e": "On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H5335-5338)",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-08-31",
+     "e": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-20",
+     "e": "Passed Senate without amendment by Unanimous Consent.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-20",
+     "e": "Passed Senate: Passed Senate without amendment by Unanimous Consent.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-20",
+     "e": "Senate Committee on the Judiciary discharged by Unanimous Consent.",
+     "fn": "cg"
+    }
+   ],
+   "title": "To make improvements in the enactment of title 54, United States Code, into a positive law title and to correct related technical errors.",
+   "type": "hr",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/5182"
+  },
+  {
    "area": "Climate & energy",
    "auto": true,
    "congress": 119,
@@ -35357,7 +36819,7 @@
     ],
     "t": 5
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-20T21:55:35+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -35630,6 +37092,109 @@
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/5201"
   },
   {
+   "area": "Congress",
+   "auto": true,
+   "congress": 119,
+   "cosponsors": {
+    "d": 0,
+    "i": 0,
+    "r": 0,
+    "st": [],
+    "t": 0
+   },
+   "fetched": "2026-12-20T21:55:35+00:00",
+   "fns": {
+    "cg": {
+     "src": "Congress.gov",
+     "t": "Bill text, actions and cosponsors.",
+     "u": "https://www.congress.gov/bill/119th-congress/house-bill/5210"
+    }
+   },
+   "id": "119-hr5210",
+   "introduced": "2025-09-08",
+   "latest": {
+    "actionDate": "2026-12-20",
+    "text": "Passed Senate without amendment by Unanimous Consent."
+   },
+   "num": "H.R. 5210",
+   "number": 5210,
+   "passed": {
+    "H": {
+     "d": "2026-08-31",
+     "how": "voice"
+    },
+    "S": {
+     "d": "2026-12-20",
+     "how": "uc"
+    }
+   },
+   "reached": 4,
+   "sponsor": {
+    "n": "Jamie Raskin",
+    "p": "D",
+    "s": "MD-8"
+   },
+   "status": "passed1",
+   "sum": {
+    "d": "2025-09-08",
+    "t": "This bill makes technical amendments to various titles of the U.S. Code to reflect reclassification of provisions of Title 2 (The Congress), Title 50 (War And National Defense), and Title 52 (Voting And Elections).",
+    "v": "Introduced in House"
+   },
+   "timeline": [
+    {
+     "ch": "H",
+     "d": "2025-09-08",
+     "e": "Introduced in House",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2025-09-10",
+     "e": "Ordered to be Reported by Voice Vote.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-08-31",
+     "e": "Motion to reconsider laid on the table Agreed to without objection.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-08-31",
+     "e": "On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H5295-5303)",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-08-31",
+     "e": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-20",
+     "e": "Passed Senate without amendment by Unanimous Consent.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-20",
+     "e": "Passed Senate: Passed Senate without amendment by Unanimous Consent.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-20",
+     "e": "Senate Committee on the Judiciary discharged by Unanimous Consent.",
+     "fn": "cg"
+    }
+   ],
+   "title": "To make technical amendments to update statutory references to certain provisions classified to title 2, United States Code, title 50, United States Code, and title 52, United States Code, and to correct related technical errors.",
+   "type": "hr",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/5210"
+  },
+  {
    "area": "Courts & justice",
    "auto": true,
    "congress": 119,
@@ -35752,7 +37317,7 @@
     ],
     "t": 2
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-20T21:55:35+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -36065,7 +37630,7 @@
     ],
     "t": 158
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-20T21:55:35+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -36527,7 +38092,7 @@
     ],
     "t": 23
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-20T21:55:35+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -36904,7 +38469,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-20T21:55:35+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -37127,7 +38692,7 @@
     ],
     "t": 14
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-20T21:55:35+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -37332,7 +38897,7 @@
      "who": "Angus King"
     }
    ],
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-20T21:55:35+00:00",
    "fns": {
     "a": {
      "src": "Washington Times",
@@ -37723,7 +39288,7 @@
     ],
     "t": 83
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-20T21:55:35+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -38112,6 +39677,11 @@
     "s": "NY-6"
    },
    "status": "passed1",
+   "sum": {
+    "d": "2025-09-30",
+    "t": "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as introduced.",
+    "v": "Introduced in House"
+   },
    "timeline": [
     {
      "ch": "H",
@@ -38853,6 +40423,11 @@
     "s": "AL-2"
    },
    "status": "passed1",
+   "sum": {
+    "d": "2025-11-10",
+    "t": "This bill designates the facility of the United States Postal Service located at 401 North Elm Street in Tuskegee, Alabama, as the \"Tuskegee Airmen Memorial Post Office\".",
+    "v": "Introduced in House"
+   },
    "timeline": [
     {
      "ch": "H",
@@ -39380,6 +40955,11 @@
     "s": "NY-22"
    },
    "status": "passed1",
+   "sum": {
+    "d": "2025-11-18",
+    "t": "This bill designates the facility of the United States Postal Service located at 2200 South Salina Street in Syracuse, New York, as the \"Wallie Howard Jr. Post Office Building\".",
+    "v": "Introduced in House"
+   },
    "timeline": [
     {
      "ch": "H",
@@ -40592,7 +42172,7 @@
     ],
     "t": 9
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-20T21:55:35+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -42829,7 +44409,7 @@
     ],
     "t": 93
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-20T21:55:35+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -44148,7 +45728,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-20T21:55:35+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -44372,7 +45952,7 @@
     ],
     "t": 9
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-20T21:55:35+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -44471,7 +46051,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-20T21:55:35+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -44706,7 +46286,7 @@
     ],
     "t": 87
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-20T21:55:35+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -44834,7 +46414,7 @@
     ],
     "t": 6
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-20T21:55:35+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -45058,7 +46638,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-20T21:55:35+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -47080,7 +48660,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-20T21:55:35+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -47175,7 +48755,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-20T21:55:35+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -47962,7 +49542,7 @@
     ],
     "t": 17
    },
-   "fetched": "2026-12-18T21:09:52+00:00",
+   "fetched": "2026-12-20T21:55:35+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -48655,7 +50235,7 @@
     ],
     "t": 2
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-20T21:55:35+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -50091,7 +51671,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-20T21:55:35+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -50424,7 +52004,7 @@
     ],
     "t": 14
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-20T21:55:35+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -50525,7 +52105,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-20T21:55:35+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -51109,7 +52689,7 @@
     ],
     "t": 3
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-20T21:55:35+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -52775,7 +54355,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-16T01:32:53+00:00",
+   "fetched": "2026-12-20T21:55:35+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -52786,8 +54366,8 @@
    "id": "119-hr9600",
    "introduced": "2026-07-06",
    "latest": {
-    "actionDate": "2026-11-18",
-    "text": "Received in the Senate and Read twice and referred to the Committee on Energy and Natural Resources."
+    "actionDate": "2026-12-20",
+    "text": "Passed Senate with an amendment by Unanimous Consent."
    },
    "num": "H.R. 9600",
    "number": 9600,
@@ -52797,9 +54377,13 @@
      "how": "roll",
      "roll": 325,
      "v": "365–36"
+    },
+    "S": {
+     "d": "2026-12-20",
+     "how": "uc"
     }
    },
-   "reached": 3,
+   "reached": 4,
    "sponsor": {
     "n": "Jamie Raskin",
     "p": "D",
@@ -52856,6 +54440,24 @@
      "e": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by the Yeas and Nays: (2/3 required): 365 - 36 (Roll no. 325). (text: CR H",
      "fn": "cg",
      "v": "365–36"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-20",
+     "e": "Passed Senate with an amendment by Unanimous Consent.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-20",
+     "e": "Passed Senate: Passed Senate with an amendment by Unanimous Consent.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-20",
+     "e": "Senate Committee on Energy and Natural Resources discharged by Unanimous Consent.",
+     "fn": "cg"
     }
    ],
    "title": "Common Sense 250 Act of 2026",
@@ -52980,7 +54582,7 @@
     ],
     "t": 8
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-20T21:55:35+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -55273,7 +56875,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-20T21:55:35+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -55284,8 +56886,8 @@
    "id": "119-s1353",
    "introduced": "2025-04-08",
    "latest": {
-    "actionDate": "2026-12-17",
-    "text": "Motion by Senator Thune to refer to Senate Committee on Energy and Natural Resources the House message to accompany S. 1353 with instructions to report back forthwith with the following amendment (SA 7122) made in Senate."
+    "actionDate": "2026-12-20",
+    "text": "Senate agreed, under the order of 12/20/2026, having achieved 60 votes in the affirmative, to the House amendment to S. 1353 by Yea-Nay Vote. 73 - 25. Record Vote Number: 339."
    },
    "num": "S. 1353",
    "number": 1353,
@@ -55297,8 +56899,10 @@
      "v": "333–88"
     },
     "S": {
-     "d": "2026-11-12",
-     "how": "uc"
+     "d": "2026-12-20",
+     "how": "roll",
+     "roll": 339,
+     "v": "73–25"
     }
    },
    "reached": 4,
@@ -55368,6 +56972,12 @@
      "ch": "S",
      "d": "2026-12-17",
      "e": "Cloture motion on the motion to concur in the House amendment to S. 1353 presented in Senate.",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-20",
+     "e": "Cloture motion on the motion to concur in the House amendment to S. 1353 withdrawn by unanimous consent in Senate.",
      "fn": "cg"
     }
    ],
@@ -56402,7 +58012,7 @@
     ],
     "t": 6
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-20T21:55:35+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -57016,7 +58626,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-20T21:55:35+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -57438,7 +59048,7 @@
     ],
     "t": 16
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-20T21:55:35+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -57915,7 +59525,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-20T21:55:35+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -58453,7 +60063,7 @@
     ],
     "t": 23
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-20T21:55:35+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -58863,7 +60473,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-20T21:55:35+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -60515,7 +62125,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-20T21:55:35+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -62187,7 +63797,7 @@
     ],
     "t": 31
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-20T21:55:35+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -62471,7 +64081,7 @@
      "who": "Dan Sullivan"
     }
    ],
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-20T21:55:35+00:00",
    "fns": {
     "a": {
      "src": "Senate Democrats floor wrap-up",
@@ -62567,7 +64177,7 @@
      "who": "Rand Paul"
     }
    ],
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-20T21:55:35+00:00",
    "fns": {
     "a": {
      "src": "Senate Democrats floor wrap-up",
@@ -63147,7 +64757,7 @@
     ],
     "t": 2
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-20T21:55:35+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -63731,7 +65341,7 @@
     ],
     "t": 11
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-20T21:55:35+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -65024,7 +66634,7 @@
     ],
     "t": 9
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-20T21:55:35+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -65035,8 +66645,8 @@
    "id": "119-s4668",
    "introduced": "2026-06-02",
    "latest": {
-    "actionDate": "2026-12-17",
-    "text": "Motion by Senator Thune to refer to Senate Committee on Commerce, Science, and Transportation the House message to accompany S. 4668 with instructions to report back forthwith with the following amendment (SA 7117) made in Senate."
+    "actionDate": "2026-12-20",
+    "text": "Senate agreed to the House amendments to S. 4668 by Yea-Nay Vote. 71 - 27. Record Vote Number: 333."
    },
    "num": "S. 4668",
    "number": 4668,
@@ -65048,10 +66658,10 @@
      "v": "218–205"
     },
     "S": {
-     "d": "2026-09-28",
+     "d": "2026-12-20",
      "how": "roll",
-     "roll": 250,
-     "v": "77–22"
+     "roll": 333,
+     "v": "71–27"
     }
    },
    "reached": 4,
@@ -65067,26 +66677,6 @@
     "v": "Passed Senate"
    },
    "timeline": [
-    {
-     "ch": "S",
-     "d": "2026-09-28",
-     "e": "Passed/agreed to in Senate: Passed Senate with an amendment by Yea-Nay Vote. 77 - 22. Record Vote Number: 250. (text: CR S5044-5063)",
-     "fn": "cg",
-     "v": "77–22"
-    },
-    {
-     "ch": "H",
-     "d": "2026-12-09",
-     "e": "Rules Committee Resolution H. Res. 1692 Reported to House. Rule provides for consideration of S. 4668 with 1 hour of general debate. Motion to recommit allowed.",
-     "fn": "cg"
-    },
-    {
-     "ch": "H",
-     "d": "2026-12-10",
-     "e": "Rule H. Res. 1692 failed passage of House.",
-     "fn": "cg",
-     "k": "kill"
-    },
     {
      "ch": "H",
      "d": "2026-12-14",
@@ -65131,6 +66721,27 @@
      "d": "2026-12-17",
      "e": "Cloture motion on the motion to concur in the House amendments to S. 4668 presented in Senate.",
      "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-20",
+     "e": "Senate agreed to the House amendments to S. 4668 by Yea-Nay Vote. 71 - 27. Record Vote Number: 333.",
+     "fn": "cg",
+     "v": "71–27"
+    },
+    {
+     "ch": "H",
+     "d": "2026-12-20",
+     "e": "Resolving differences -- Senate actions: Senate agreed to the House amendments to S. 4668 by Yea-Nay Vote. 71 - 27. Record Vote Number: 333.",
+     "fn": "cg",
+     "v": "71–27"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-20",
+     "e": "Cloture on the motion to concur in the House amendments to S. 4668 invoked in Senate by Yea-Nay Vote. 71 - 27. Record Vote Number: 332.",
+     "fn": "cg",
+     "v": "71–27"
     }
    ],
    "title": "Protect College Sports Act of 2026",
@@ -65148,7 +66759,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-20T21:55:35+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -65159,8 +66770,8 @@
    "id": "119-s4784",
    "introduced": "2026-06-15",
    "latest": {
-    "actionDate": "2026-07-27",
-    "text": "Motion to proceed to consideration of measure made in Senate. (CR S4276)"
+    "actionDate": "2026-12-20",
+    "text": "Upon reconsideration, cloture on the motion to proceed to the measure not invoked in Senate by Yea-Nay Vote. 56 - 42. Record Vote Number: 340."
    },
    "num": "S. 4784",
    "number": 4784,
@@ -65170,26 +66781,13 @@
     "p": "R",
     "s": "MS"
    },
-   "status": "moving",
+   "status": "killed",
    "sum": {
     "d": "2026-06-15",
     "t": "This bill sets forth policies and authorities for FY2027 for Department of Defense (DOD) programs, activities, and military construction as well as the national security programs of the Department of Energy (DOE).",
     "v": "Reported to Senate"
    },
    "timeline": [
-    {
-     "ch": "S",
-     "d": "2026-06-15",
-     "e": "Committee on Armed Services. Original measure reported to Senate by Senator Wicker. With written report No. 119-127.",
-     "fn": "cg",
-     "v": "119–127"
-    },
-    {
-     "ch": "S",
-     "d": "2026-06-24",
-     "e": "Cloture motion on the motion to proceed to the measure presented in Senate. (CR S3193)",
-     "fn": "cg"
-    },
     {
      "ch": "S",
      "d": "2026-06-24",
@@ -65238,6 +66836,20 @@
      "ch": "S",
      "d": "2026-07-27",
      "e": "Motion to proceed to consideration of measure made in Senate. (CR S4276)",
+     "fn": "cg"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-20",
+     "e": "Upon reconsideration, cloture on the motion to proceed to the measure not invoked in Senate by Yea-Nay Vote. 56 - 42. Record Vote Number: 340.",
+     "fn": "cg",
+     "k": "kill",
+     "v": "56–42"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-20",
+     "e": "Motion by Senator Thune to reconsider the vote (Record Vote No. 195) by which cloture was not invoked on the motion to proceed to the measure agreed to in Senat",
      "fn": "cg"
     }
    ],
@@ -73515,7 +75127,7 @@
   },
   "senate": []
  },
- "generatedAt": "2026-12-20T01:01:40+00:00",
+ "generatedAt": "2026-12-20T21:55:35+00:00",
  "meta": {
   "calendar": {
    "after": "2027 schedule not posted",
