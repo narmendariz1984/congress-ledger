@@ -2143,7 +2143,7 @@
   "v": "Reported to House"
  },
  "119-hr6392": {
-  "checked": "2026-12-09",
+  "checked": "2026-12-21",
   "d": "2026-02-10",
   "t": "This bill clarifies that students who complete their secondary education in a home school setting recognized under state law are high school graduates for purposes of eligibility for federal student aid.",
   "v": "Reported to House"
@@ -2197,13 +2197,13 @@
   "v": "Passed Senate"
  },
  "119-hr6808": {
-  "checked": "2026-12-09",
+  "checked": "2026-12-21",
   "d": "2025-12-17",
   "t": "This bill designates the facility of the United States Postal Service located at 417 West 7th Street in Columbia, Tennessee, as the \"Pharmacist's Mate First Class John Harlan Willis Post Office Building\".",
   "v": "Introduced in House"
  },
  "119-hr6869": {
-  "checked": "2026-12-15",
+  "checked": "2026-12-21",
   "d": "2025-12-18",
   "t": "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as introduced.",
   "v": "Introduced in House"
@@ -2238,8 +2238,14 @@
   "t": "This bill lessens and otherwise modifies banking regulations, including those regarding institution formation, supervision by federal financial regulators, and bank merger requirements. Under the bill, new banks have a three-year phase-in period to meet certain capital requirements.",
   "v": "Reported to House"
  },
+ "119-hr6963": {
+  "checked": "2026-12-21",
+  "d": "2026-01-07",
+  "t": "This bill designates the community-based outpatient clinic of the Department of Veterans Affairs in Lafayette, Louisiana, as the Rodney C. Hamilton Sr.",
+  "v": "Introduced in House"
+ },
  "119-hr6995": {
-  "checked": "2026-12-09",
+  "checked": "2026-12-21",
   "d": "2026-01-09",
   "t": "This bill designates the facility of the United States Postal Service located at 825 Highway 198 in Beaumont, Mississippi, as the \"Jeremy Malone Post Office\".",
   "v": "Introduced in House"
@@ -2299,7 +2305,7 @@
   "v": "Introduced in House"
  },
  "119-hr7273": {
-  "checked": "2026-12-17",
+  "checked": "2026-12-21",
   "d": "2026-12-16",
   "t": "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as introduced. NASA Authorization Act of 2026 This bill reauthorizes through FY2027 the programs and activities of the National Aeronautics and Space Administration (NASA).",
   "v": "Other Summary Version, House"
@@ -2308,6 +2314,12 @@
   "checked": "2026-11-18",
   "d": "2025-01-24",
   "t": "This bill extends the deadline for certain companies that are required to file beneficial ownership information with the Financial Crimes Enforcement Network (FinCEN).",
+  "v": "Introduced in House"
+ },
+ "119-hr7365": {
+  "checked": "2026-12-21",
+  "d": "2026-02-04",
+  "t": "This bill designates the facility of the United States Postal Service located at 1225 Kempsville Road in Virginia Beach, Virginia, as the \"Colonel Edward Shames Post Office Building\".",
   "v": "Introduced in House"
  },
  "119-hr7401": {
@@ -2347,7 +2359,7 @@
   "v": "Passed Senate"
  },
  "119-hr7618": {
-  "checked": "2026-12-15",
+  "checked": "2026-12-21",
   "d": "2026-05-20",
   "t": "This bill extends through FY2036 three National Park Service (NPS) grant programs that preserve U.S. battlefields and requires the NPS to study additional sites for potential preservation.",
   "v": "Reported to House"
@@ -2389,7 +2401,7 @@
   "v": "Introduced in House"
  },
  "119-hr7809": {
-  "checked": "2026-12-09",
+  "checked": "2026-12-21",
   "d": "2026-03-04",
   "t": "This bill designates the facility of the United States Postal Service located at 201 East Grant Avenue in Georgetown, Ohio, as the \"Ulysses S. Grant Post Office Building\".",
   "v": "Introduced in House"
@@ -2419,13 +2431,13 @@
   "v": "Reported to House"
  },
  "119-hr7934": {
-  "checked": "2026-12-15",
+  "checked": "2026-12-21",
   "d": "2026-03-16",
   "t": "This bill requires federal agencies to publish a searchable, online database of information about certain settlement agreements entered into by the agency.",
   "v": "Introduced in House"
  },
  "119-hr7954": {
-  "checked": "2026-12-15",
+  "checked": "2026-12-21",
   "d": "2026-10-29",
   "t": "This bill directs the Department of the Interior to work with Indian Tribes and tribal organizations to develop and promote tribal ownership and management of buffalo and buffalo habitat on Indian lands.",
   "v": "Reported to House"
@@ -2460,6 +2472,12 @@
   "t": "This act reauthorizes through FY2031 and revises programs that support research and development of drugs and other therapies to address amyotrophic lateral sclerosis (also known as ALS or Lou Gehrig's disease) and other neurodegenerative diseases.",
   "v": "Public Law"
  },
+ "119-hr8225": {
+  "checked": "2026-12-21",
+  "d": "2026-04-09",
+  "t": "This bill designates the facility of the United States Postal Service located at 111 South Tremont Street in Tremonton, Utah, as the \"Sorensen-Estrada Post Office\".",
+  "v": "Introduced in House"
+ },
  "119-hr825": {
   "checked": "2026-11-18",
   "d": "2025-01-28",
@@ -2487,6 +2505,12 @@
  "119-hr8322": {
   "checked": "2026-11-17"
  },
+ "119-hr8326": {
+  "checked": "2026-12-21",
+  "d": "2026-04-16",
+  "t": "This bill designates the facility of the United States Postal Service located at 16 Rev Dr Martin Luther King Jr Drive in Willingboro, New Jersey, as the \"James A. Cotten Post Office\".",
+  "v": "Introduced in House"
+ },
  "119-hr8352": {
   "checked": "2026-11-23",
   "d": "2026-05-04",
@@ -2511,6 +2535,12 @@
   "t": "This bill extends from 60 days to 90 days the period during which an applicant for federal disaster assistance may appeal a decision relating to such assistance (e.g., eligibility or funding amounts). The period begins on the day the applicant receives notice of the decision.",
   "v": "Introduced in House"
  },
+ "119-hr8419": {
+  "checked": "2026-12-21",
+  "d": "2026-04-21",
+  "t": "This bill designates the facility of the United States Postal Service located at 3255 Northwest 94th Avenue in Coral Springs, Florida, as the \"Nancy Metayer Post Office Building\".",
+  "v": "Introduced in House"
+ },
  "119-hr8428": {
   "checked": "2026-11-17",
   "d": "2026-04-22",
@@ -2530,7 +2560,7 @@
   "v": "Introduced in House"
  },
  "119-hr8463": {
-  "checked": "2026-12-10",
+  "checked": "2026-12-21",
   "d": "2026-12-04",
   "t": "This bill expands the Do Not Pay system and related efforts to identify, prevent, and recover improper payments of federal funds (e.g., overpayments, underpayments, and payments to ineligible recipients). The bill also establishes security protections related to the use of federal payment systems.",
   "v": "Passed Senate"
@@ -2552,6 +2582,12 @@
   "d": "2026-04-23",
   "t": "This bill provides FY2027 appropriations for military construction, the Department of Veterans Affairs (VA), and related agencies.",
   "v": "Introduced in House"
+ },
+ "119-hr8481": {
+  "checked": "2026-12-21",
+  "d": "2026-07-06",
+  "t": "This bill establishes a federal statutory framework to require federal courts to issue an order prohibiting contact with a victim (i.e., a no-contact order) in the case of a defendant who is convicted of certain violent crimes or sex crimes.",
+  "v": "Reported to House"
  },
  "119-hr8483": {
   "checked": "2026-11-18",
@@ -2590,7 +2626,7 @@
   "v": "Passed House"
  },
  "119-hr8658": {
-  "checked": "2026-12-15",
+  "checked": "2026-12-21",
   "d": "2026-05-04",
   "t": "This bill extends from 72 hours to not less than 15 days the time period to notify the Purchased/Referred Care (PRC) program of emergency medical care received from a non-Indian Health Service (IHS) medical provider or at a non-IHS medical facility.",
   "v": "Introduced in House"
@@ -2641,6 +2677,12 @@
   "checked": "2026-11-17",
   "d": "2026-05-19",
   "t": "This bill directs the Transportation Security Administration (TSA) to establish a pilot program to implement alternative security screenings for passengers traveling with children who are 12 years old and younger.",
+  "v": "Introduced in House"
+ },
+ "119-hr8945": {
+  "checked": "2026-12-21",
+  "d": "2026-05-20",
+  "t": "This bill designates the facility of the United States Postal Service located at 86-014 Farrington Highway in Wai'anae, Hawai'i, as the \"U.S Representative Colleen Hanabusa Post Office Building\".",
   "v": "Introduced in House"
  },
  "119-hr901": {

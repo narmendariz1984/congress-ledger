@@ -666,7 +666,7 @@
   "119-hjres227",
   "119-hjres224"
  ],
- "lastDiscovery": "2026-12-20T21:55:35+00:00",
+ "lastDiscovery": "2026-12-21T18:12:50+00:00",
  "senateBackoff": {
   "failures": 0,
   "nextTry": null
@@ -680,7 +680,7 @@
  },
  "rule": "recorded-vote-v3",
  "schema": 3,
- "voteDiscovery": "2026-12-20T21:55:35+00:00",
+ "voteDiscovery": "2026-12-21T18:12:50+00:00",
  "houseVotes": {
   "119-2-74": {
    "q": "On Agreeing to the Resolution",

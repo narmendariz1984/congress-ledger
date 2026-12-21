@@ -1401,7 +1401,7 @@
     ],
     "t": 15
    },
-   "fetched": "2026-12-18T00:59:20+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -1860,7 +1860,7 @@
     ],
     "t": 2
    },
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -1905,7 +1905,7 @@
     {
      "ch": "H",
      "d": "2026-12-16",
-     "e": "On passage Passed without objection.",
+     "e": "On passage Passed without objection. (text: CR H7515)",
      "fn": "cg"
     },
     {
@@ -1957,7 +1957,7 @@
     ],
     "t": 2
    },
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -2006,7 +2006,7 @@
     {
      "ch": "H",
      "d": "2026-12-16",
-     "e": "On passage Passed without objection.",
+     "e": "On passage Passed without objection. (text: CR H7515)",
      "fn": "cg"
     },
     {
@@ -2058,7 +2058,7 @@
     ],
     "t": 2
    },
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -2107,7 +2107,7 @@
     {
      "ch": "H",
      "d": "2026-12-16",
-     "e": "On passage Passed without objection.",
+     "e": "On passage Passed without objection. (text: CR H7515)",
      "fn": "cg"
     },
     {
@@ -2159,7 +2159,7 @@
     ],
     "t": 2
    },
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -2208,7 +2208,7 @@
     {
      "ch": "H",
      "d": "2026-12-16",
-     "e": "On passage Passed without objection.",
+     "e": "On passage Passed without objection. (text: CR H7515)",
      "fn": "cg"
     },
     {
@@ -2260,7 +2260,7 @@
     ],
     "t": 2
    },
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -2309,7 +2309,7 @@
     {
      "ch": "H",
      "d": "2026-12-16",
-     "e": "On passage Passed without objection.",
+     "e": "On passage Passed without objection. (text: CR H7515-7516)",
      "fn": "cg"
     },
     {
@@ -2361,7 +2361,7 @@
     ],
     "t": 2
    },
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -2410,7 +2410,7 @@
     {
      "ch": "H",
      "d": "2026-12-16",
-     "e": "On passage Passed without objection.",
+     "e": "On passage Passed without objection. (text: CR H7516)",
      "fn": "cg"
     },
     {
@@ -2619,7 +2619,7 @@
     ],
     "t": 9
    },
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -4205,7 +4205,7 @@
      "who": "Susan Collins"
     }
    ],
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "a": {
      "src": "House Budget Committee",
@@ -6016,7 +6016,7 @@
     ],
     "t": 2
    },
-   "fetched": "2026-12-17T18:29:14+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -6084,7 +6084,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-17T18:29:14+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -6403,7 +6403,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -6492,7 +6492,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -6599,7 +6599,7 @@
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/11270"
   },
   {
-   "area": "Other",
+   "area": "Courts & justice",
    "auto": true,
    "congress": 119,
    "cosponsors": {
@@ -6609,7 +6609,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -6775,7 +6775,7 @@
     ],
     "t": 3
    },
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -6831,7 +6831,7 @@
     {
      "ch": "H",
      "d": "2026-12-16",
-     "e": "On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 416 - 4 (Roll no. 368).",
+     "e": "On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 416 - 4 (Roll no. 368). (text: CR H7327-7390)",
      "fn": "cg",
      "v": "416–4"
     },
@@ -6888,7 +6888,7 @@
     ],
     "t": 25
    },
-   "fetched": "2026-12-18T21:09:52+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -6946,7 +6946,7 @@
     {
      "ch": "H",
      "d": "2026-12-16",
-     "e": "On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 376 - 44 (Roll no. 369).",
+     "e": "On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 376 - 44 (Roll no. 369). (text: CR H7283-7285)",
      "fn": "cg",
      "v": "376–44"
     },
@@ -7780,7 +7780,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -8545,7 +8545,7 @@
     ],
     "t": 55
    },
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -10223,7 +10223,7 @@
     ],
     "t": 14
    },
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -11181,7 +11181,7 @@
     ],
     "t": 5
    },
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -11517,7 +11517,7 @@
     ],
     "t": 2
    },
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -12544,7 +12544,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -13828,7 +13828,7 @@
     ],
     "t": 135
    },
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -14168,7 +14168,7 @@
     ],
     "t": 43
    },
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -14289,7 +14289,7 @@
     ],
     "t": 34
    },
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -14623,7 +14623,7 @@
     ],
     "t": 2
    },
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -15704,7 +15704,7 @@
     ],
     "t": 3
    },
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -16168,7 +16168,7 @@
     ],
     "t": 4
    },
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -16563,7 +16563,7 @@
     ],
     "t": 95
    },
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -17988,7 +17988,7 @@
     ],
     "t": 21
    },
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -18303,7 +18303,7 @@
     ],
     "t": 42
    },
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -18676,7 +18676,7 @@
     ],
     "t": 8
    },
-   "fetched": "2026-12-17T18:29:14+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -18767,7 +18767,7 @@
     {
      "ch": "H",
      "d": "2026-12-16",
-     "e": "On motion that the House suspend the rules and agree to the Senate amendment Agreed to by voice vote.",
+     "e": "On motion that the House suspend the rules and agree to the Senate amendment Agreed to by voice vote. (text: CR H7302-7303)",
      "fn": "cg"
     },
     {
@@ -18799,7 +18799,7 @@
     ],
     "t": 6
    },
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -19272,7 +19272,7 @@
     ],
     "t": 3
    },
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -19457,7 +19457,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -19592,7 +19592,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -19851,7 +19851,7 @@
     ],
     "t": 11
    },
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -20580,7 +20580,7 @@
     ],
     "t": 5
    },
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -21027,7 +21027,7 @@
     ],
     "t": 7
    },
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -22841,7 +22841,7 @@
     ],
     "t": 206
    },
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -22935,7 +22935,7 @@
     ],
     "t": 6
    },
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -23491,7 +23491,7 @@
     ],
     "t": 5
    },
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -24151,7 +24151,7 @@
     ],
     "t": 5
    },
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -24253,7 +24253,7 @@
     ],
     "t": 2
    },
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -24903,7 +24903,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -25470,7 +25470,7 @@
     ],
     "t": 44
    },
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -25531,7 +25531,7 @@
     {
      "ch": "H",
      "d": "2026-12-16",
-     "e": "On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote.",
+     "e": "On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H7287-7288)",
      "fn": "cg"
     },
     {
@@ -25686,7 +25686,7 @@
     ],
     "t": 3
    },
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -25785,7 +25785,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -25882,7 +25882,7 @@
     ],
     "t": 4
    },
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -28039,7 +28039,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -28143,7 +28143,7 @@
     ],
     "t": 4
    },
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -28631,7 +28631,7 @@
     ],
     "t": 3
    },
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -29093,7 +29093,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -30282,7 +30282,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -30582,7 +30582,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -31797,7 +31797,7 @@
      "who": "Clay Higgins"
     }
    ],
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "a": {
      "src": "Wikipedia",
@@ -31949,7 +31949,7 @@
     ],
     "t": 3
    },
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -32182,7 +32182,7 @@
     ],
     "t": 2
    },
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -33262,7 +33262,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -33565,7 +33565,7 @@
     ],
     "t": 2
    },
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -33680,7 +33680,7 @@
     ],
     "t": 13
    },
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -33813,7 +33813,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -34052,7 +34052,7 @@
     ],
     "t": 19
    },
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -34971,7 +34971,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -35378,7 +35378,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-17T18:29:14+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -36819,7 +36819,7 @@
     ],
     "t": 5
    },
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -37317,7 +37317,7 @@
     ],
     "t": 2
    },
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -37630,7 +37630,7 @@
     ],
     "t": 158
    },
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -38092,7 +38092,7 @@
     ],
     "t": 23
    },
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -38469,7 +38469,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -38692,7 +38692,7 @@
     ],
     "t": 14
    },
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -38897,7 +38897,7 @@
      "who": "Angus King"
     }
    ],
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "a": {
      "src": "Washington Times",
@@ -39288,7 +39288,7 @@
     ],
     "t": 83
    },
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -42172,7 +42172,7 @@
     ],
     "t": 9
    },
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -44105,6 +44105,11 @@
     "s": "LA-3"
    },
    "status": "passed1",
+   "sum": {
+    "d": "2026-01-07",
+    "t": "This bill designates the community-based outpatient clinic of the Department of Veterans Affairs in Lafayette, Louisiana, as the Rodney C. Hamilton Sr.",
+    "v": "Introduced in House"
+   },
    "timeline": [
     {
      "ch": "H",
@@ -44409,7 +44414,7 @@
     ],
     "t": 93
    },
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -45424,7 +45429,7 @@
     ],
     "t": 3
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -45487,7 +45492,7 @@
     {
      "ch": "H",
      "d": "2026-12-16",
-     "e": "On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 413 - 10 (Roll no. 377).",
+     "e": "On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 413 - 10 (Roll no. 377). (text: CR H7407-7436)",
      "fn": "cg",
      "v": "413–10"
     },
@@ -45661,6 +45666,11 @@
     "s": "VA-2"
    },
    "status": "passed1",
+   "sum": {
+    "d": "2026-02-04",
+    "t": "This bill designates the facility of the United States Postal Service located at 1225 Kempsville Road in Virginia Beach, Virginia, as the \"Colonel Edward Shames Post Office Building\".",
+    "v": "Introduced in House"
+   },
    "timeline": [
     {
      "ch": "H",
@@ -45728,7 +45738,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -45952,7 +45962,7 @@
     ],
     "t": 9
    },
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -46051,7 +46061,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -46286,7 +46296,7 @@
     ],
     "t": 87
    },
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -46381,7 +46391,7 @@
     {
      "ch": "H",
      "d": "2026-12-16",
-     "e": "On motion that the House suspend the rules and agree to the Senate amendment Agreed to by the Yeas and Nays: (2/3 required): 413 - 9 (Roll no. 367).",
+     "e": "On motion that the House suspend the rules and agree to the Senate amendment Agreed to by the Yeas and Nays: (2/3 required): 413 - 9 (Roll no. 367). (text: CR H",
      "fn": "cg",
      "v": "413–9"
     },
@@ -46414,7 +46424,7 @@
     ],
     "t": 6
    },
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -46638,7 +46648,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -48516,6 +48526,11 @@
     "s": "UT-1"
    },
    "status": "passed1",
+   "sum": {
+    "d": "2026-04-09",
+    "t": "This bill designates the facility of the United States Postal Service located at 111 South Tremont Street in Tremonton, Utah, as the \"Sorensen-Estrada Post Office\".",
+    "v": "Introduced in House"
+   },
    "timeline": [
     {
      "ch": "H",
@@ -48660,7 +48675,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -48755,7 +48770,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -49101,6 +49116,11 @@
     "s": "NJ-3"
    },
    "status": "passed1",
+   "sum": {
+    "d": "2026-04-16",
+    "t": "This bill designates the facility of the United States Postal Service located at 16 Rev Dr Martin Luther King Jr Drive in Willingboro, New Jersey, as the \"James A. Cotten Post Office\".",
+    "v": "Introduced in House"
+   },
    "timeline": [
     {
      "ch": "H",
@@ -49693,6 +49713,11 @@
     "s": "FL-23"
    },
    "status": "passed1",
+   "sum": {
+    "d": "2026-04-21",
+    "t": "This bill designates the facility of the United States Postal Service located at 3255 Northwest 94th Avenue in Coral Springs, Florida, as the \"Nancy Metayer Post Office Building\".",
+    "v": "Introduced in House"
+   },
    "timeline": [
     {
      "ch": "H",
@@ -50235,7 +50260,7 @@
     ],
     "t": 2
    },
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -50587,6 +50612,11 @@
     "s": "AZ-8"
    },
    "status": "passed1",
+   "sum": {
+    "d": "2026-07-06",
+    "t": "This bill establishes a federal statutory framework to require federal courts to issue an order prohibiting contact with a victim (i.e., a no-contact order) in the case of a defendant who is convicted of certain violent crimes or sex crimes.",
+    "v": "Reported to House"
+   },
    "timeline": [
     {
      "ch": "H",
@@ -51432,7 +51462,7 @@
     ],
     "t": 176
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -51671,7 +51701,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -52004,7 +52034,7 @@
     ],
     "t": 14
    },
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -52105,7 +52135,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -52356,6 +52386,11 @@
     "s": "HI-2"
    },
    "status": "passed1",
+   "sum": {
+    "d": "2026-05-20",
+    "t": "This bill designates the facility of the United States Postal Service located at 86-014 Farrington Highway in Wai'anae, Hawai'i, as the \"U.S Representative Colleen Hanabusa Post Office Building\".",
+    "v": "Introduced in House"
+   },
    "timeline": [
     {
      "ch": "H",
@@ -52689,7 +52724,7 @@
     ],
     "t": 3
    },
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -52803,7 +52838,7 @@
     ],
     "t": 30
    },
-   "fetched": "2026-12-17T18:29:14+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -52897,7 +52932,7 @@
     {
      "ch": "H",
      "d": "2026-12-16",
-     "e": "On motion that the House suspend the rules and agree to the Senate amendment Agreed to by the Yeas and Nays: (2/3 required): 372 - 51 (Roll no. 378).",
+     "e": "On motion that the House suspend the rules and agree to the Senate amendment Agreed to by the Yeas and Nays: (2/3 required): 372 - 51 (Roll no. 378). (text: CR ",
      "fn": "cg",
      "v": "372–51"
     },
@@ -54355,7 +54390,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -54582,7 +54617,7 @@
     ],
     "t": 8
    },
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -56514,7 +56549,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -56588,7 +56623,7 @@
     {
      "ch": "H",
      "d": "2026-12-16",
-     "e": "On motion to suspend the rules and pass the bill Agreed to by voice vote.",
+     "e": "On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H7304)",
      "fn": "cg"
     },
     {
@@ -56875,7 +56910,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -56957,7 +56992,7 @@
     {
      "ch": "H",
      "d": "2026-12-16",
-     "e": "On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 333 - 88 (Roll no. 365).",
+     "e": "On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 333 - 88 (Roll no. 365). (text: CR H7500-7501)",
      "fn": "cg",
      "v": "333–88"
     },
@@ -58012,7 +58047,7 @@
     ],
     "t": 6
    },
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -58086,7 +58121,7 @@
     {
      "ch": "H",
      "d": "2026-12-16",
-     "e": "On motion to suspend the rules and pass the bill Agreed to by voice vote.",
+     "e": "On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H7290-7291)",
      "fn": "cg"
     },
     {
@@ -58387,7 +58422,7 @@
     ],
     "t": 4
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -58455,7 +58490,7 @@
     {
      "ch": "H",
      "d": "2026-12-16",
-     "e": "On motion to suspend the rules and pass the bill Agreed to by voice vote.",
+     "e": "On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H7279)",
      "fn": "cg"
     },
     {
@@ -58626,7 +58661,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -59048,7 +59083,7 @@
     ],
     "t": 16
    },
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -59291,7 +59326,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -59365,7 +59400,7 @@
     {
      "ch": "H",
      "d": "2026-12-16",
-     "e": "On motion to suspend the rules and pass the bill Agreed to by voice vote.",
+     "e": "On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H7299)",
      "fn": "cg"
     },
     {
@@ -59525,7 +59560,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -60063,7 +60098,7 @@
     ],
     "t": 23
    },
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -60473,7 +60508,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -60547,7 +60582,7 @@
     {
      "ch": "H",
      "d": "2026-12-16",
-     "e": "On motion to suspend the rules and pass the bill Agreed to by voice vote.",
+     "e": "On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H7300-7301)",
      "fn": "cg"
     },
     {
@@ -62125,7 +62160,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -62592,7 +62627,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -62666,7 +62701,7 @@
     {
      "ch": "H",
      "d": "2026-12-16",
-     "e": "On motion to suspend the rules and pass the bill Agreed to by voice vote.",
+     "e": "On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H7302)",
      "fn": "cg"
     },
     {
@@ -63298,7 +63333,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -63373,7 +63408,7 @@
     {
      "ch": "H",
      "d": "2026-12-16",
-     "e": "On motion to suspend the rules and pass the bill Agreed to by voice vote.",
+     "e": "On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H7298)",
      "fn": "cg"
     },
     {
@@ -63797,7 +63832,7 @@
     ],
     "t": 31
    },
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -64081,7 +64116,7 @@
      "who": "Dan Sullivan"
     }
    ],
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "a": {
      "src": "Senate Democrats floor wrap-up",
@@ -64177,7 +64212,7 @@
      "who": "Rand Paul"
     }
    ],
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "a": {
      "src": "Senate Democrats floor wrap-up",
@@ -64757,7 +64792,7 @@
     ],
     "t": 2
    },
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -64831,7 +64866,7 @@
     {
      "ch": "H",
      "d": "2026-12-16",
-     "e": "On motion to suspend the rules and pass the bill Agreed to by voice vote.",
+     "e": "On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H7281)",
      "fn": "cg"
     },
     {
@@ -65341,7 +65376,7 @@
     ],
     "t": 11
    },
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -65415,7 +65450,7 @@
     {
      "ch": "H",
      "d": "2026-12-16",
-     "e": "On motion to suspend the rules and pass the bill Agreed to by voice vote.",
+     "e": "On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H7292-7293)",
      "fn": "cg"
     },
     {
@@ -66634,7 +66669,7 @@
     ],
     "t": 9
    },
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -66759,7 +66794,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -66771,7 +66806,7 @@
    "introduced": "2026-06-15",
    "latest": {
     "actionDate": "2026-12-20",
-    "text": "Upon reconsideration, cloture on the motion to proceed to the measure not invoked in Senate by Yea-Nay Vote. 56 - 42. Record Vote Number: 340."
+    "text": "Motion by Senator Thune to reconsider the vote (Record Vote No. 195) by which cloture was not invoked on the motion to proceed to the measure agreed to in Senate by Voice Vote."
    },
    "num": "S. 4784",
    "number": 4784,
@@ -66781,13 +66816,19 @@
     "p": "R",
     "s": "MS"
    },
-   "status": "killed",
+   "status": "moving",
    "sum": {
     "d": "2026-06-15",
     "t": "This bill sets forth policies and authorities for FY2027 for Department of Defense (DOD) programs, activities, and military construction as well as the national security programs of the Department of Energy (DOE).",
     "v": "Reported to Senate"
    },
    "timeline": [
+    {
+     "ch": "S",
+     "d": "2026-06-24",
+     "e": "Cloture motion on the motion to proceed to the measure presented in Senate. (CR S3193)",
+     "fn": "cg"
+    },
     {
      "ch": "S",
      "d": "2026-06-24",
@@ -66837,14 +66878,6 @@
      "d": "2026-07-27",
      "e": "Motion to proceed to consideration of measure made in Senate. (CR S4276)",
      "fn": "cg"
-    },
-    {
-     "ch": "S",
-     "d": "2026-12-20",
-     "e": "Upon reconsideration, cloture on the motion to proceed to the measure not invoked in Senate by Yea-Nay Vote. 56 - 42. Record Vote Number: 340.",
-     "fn": "cg",
-     "k": "kill",
-     "v": "56–42"
     },
     {
      "ch": "S",
@@ -67792,7 +67825,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -67831,7 +67864,7 @@
     {
      "ch": "H",
      "d": "2026-12-16",
-     "e": "On motion to suspend the rules and pass the bill Agreed to by voice vote.",
+     "e": "On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H7401-7405)",
      "fn": "cg"
     },
     {
@@ -67999,7 +68032,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-21T18:12:50+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -68038,7 +68071,7 @@
     {
      "ch": "H",
      "d": "2026-12-16",
-     "e": "On motion to suspend the rules and pass the bill Agreed to by the Yeas and Nays: (2/3 required): 423 - 0 (Roll no. 375).",
+     "e": "On motion to suspend the rules and pass the bill Agreed to by the Yeas and Nays: (2/3 required): 423 - 0 (Roll no. 375). (text: CR H7497-7499)",
      "fn": "cg",
      "v": "423–0"
     },
@@ -75127,7 +75160,7 @@
   },
   "senate": []
  },
- "generatedAt": "2026-12-20T21:55:35+00:00",
+ "generatedAt": "2026-12-21T18:12:50+00:00",
  "meta": {
   "calendar": {
    "after": "2027 schedule not posted",
