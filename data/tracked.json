@@ -689,15 +689,13 @@
   "119-s620",
   "119-sjres222"
  ],
- "lastDiscovery": "2026-12-22T16:19:55+00:00",
+ "lastDiscovery": "2026-12-22T16:29:44+00:00",
  "senateBackoff": {
   "failures": 0,
   "nextTry": null
  },
  "backfill": {
   "queue": [
-   "119-s5985",
-   "119-s6019",
    "119-s6084",
    "119-s6085",
    "119-s6088",

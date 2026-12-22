@@ -994,7 +994,7 @@
   "v": "Passed Senate"
  },
  "119-hr2480": {
-  "checked": "2026-12-15",
+  "checked": "2026-12-22",
   "d": "2025-03-31",
   "t": "This bill requires the SelectUSA program to solicit comments from state economic development organizations regarding federal efforts to increase foreign direct investment in semiconductor-related manufacturing and production.",
   "v": "Introduced in House"
@@ -2179,7 +2179,7 @@
   "v": "Public Law"
  },
  "119-hr6504": {
-  "checked": "2026-12-15",
+  "checked": "2026-12-22",
   "d": "2025-12-30",
   "t": "This bill extends through December 31, 2028, the special duty-free rules for various apparel products imported from Haiti, including the duty-free treatment provided for a limited amount (referred to as tariff preference levels) of certain apparel products assembled in and imported from Haiti.",
   "v": "Reported to House"
@@ -2643,6 +2643,12 @@
   "t": "This bill makes driving while intoxicated or impaired a ground for (1) barring a non-U.S. national ( alien under federal law) from admission into the United States, or (2) deporting the individual.",
   "v": "Passed House"
  },
+ "119-hr8770": {
+  "checked": "2026-12-22",
+  "d": "2026-05-12",
+  "t": "This bill allocates additional funding for the Transportation Security Administration (TSA) for aviation security, including checked baggage explosives detection equipment and security checkpoint technology.",
+  "v": "Introduced in House"
+ },
  "119-hr8800": {
   "checked": "2026-11-17",
   "d": "2026-06-15",
@@ -2685,10 +2691,22 @@
   "t": "This bill designates the facility of the United States Postal Service located at 86-014 Farrington Highway in Wai'anae, Hawai'i, as the \"U.S Representative Colleen Hanabusa Post Office Building\".",
   "v": "Introduced in House"
  },
+ "119-hr8999": {
+  "checked": "2026-12-22",
+  "d": "2026-05-21",
+  "t": "This bill designates the facility of the United States Postal Service located at 324 Washington Avenue, Suite 1 in Grand Haven, Michigan, as the \"Ell Thomas Simantz Post Office Building\".",
+  "v": "Introduced in House"
+ },
  "119-hr901": {
   "checked": "2026-11-18",
   "d": "2025-01-31",
   "t": "This bill requires the Science and Technology Directorate in the Department of Homeland Security (DHS) to develop a department-wide policy for safeguarding research and development from unauthorized access or disclosures of sensitive information in related acquisitions.",
+  "v": "Introduced in House"
+ },
+ "119-hr9026": {
+  "checked": "2026-12-22",
+  "d": "2026-05-26",
+  "t": "This bill designates the facility of the United States Postal Service located at 80 Atlantic Avenue in Oceanside, New York, as the \"Detective Luis G. Alvarez Post Office\".",
   "v": "Introduced in House"
  },
  "119-hr915": {
@@ -2698,10 +2716,10 @@
   "v": "Reported to House"
  },
  "119-hr9237": {
-  "checked": "2026-12-17",
-  "d": "2026-06-10",
+  "checked": "2026-12-22",
+  "d": "2026-12-12",
   "t": "This bill addresses veterans’ benefits, health care, counseling, Department of Veterans Affairs (VA) personnel, VA infrastructure, and the Veterans Community Care Program (VCCP).",
-  "v": "Introduced in House"
+  "v": "Passed Senate"
  },
  "119-hr9238": {
   "checked": "2026-11-17",
@@ -2710,7 +2728,7 @@
   "v": "Introduced in House"
  },
  "119-hr9327": {
-  "checked": "2026-12-16",
+  "checked": "2026-12-22",
   "d": "2026-06-18",
   "t": "This bill requires U.S. Customs and Border Protection (CBP) to establish a pilot program to adopt dogs from local animal shelters to be trained as support dogs for CBP’s Support Canine Program.",
   "v": "Introduced in House"
@@ -2769,6 +2787,12 @@
   "t": "This bill directs the Bureau of Land Management (BLM) to offer to sell the reversionary interest of the United States in approximately 8.43 acres of land in Sacramento, California, as generally depicted on a specified map dated November 7, 2022.",
   "v": "Introduced in House"
  },
+ "119-hr9570": {
+  "checked": "2026-12-22",
+  "d": "2026-07-02",
+  "t": "This bill designates the facility of the United States Postal Service located at 117 West Lovett Street in Charlotte, Michigan, as the \"Francis C. Flaherty Post Office Building\".",
+  "v": "Introduced in House"
+ },
  "119-hr9576": {
   "checked": "2026-11-17",
   "d": "2026-07-02",
@@ -2776,7 +2800,7 @@
   "v": "Introduced in House"
  },
  "119-hr9600": {
-  "checked": "2026-12-20",
+  "checked": "2026-12-22",
   "d": "2026-10-29",
   "t": "This bill requires the authorized monument honoring Thomas Paine to be located in Area 1 of the National Mall, which is reserved for commemorative works of preeminent historical and lasting significance to the United States.",
   "v": "Reported to House"
@@ -2895,6 +2919,12 @@
   "t": "This bill requires the Department of Health and Human Services (HHS) to conduct an interagency review and, as necessary, update federal activities related to lung cancer research, prevention, diagnosis, and treatment with respect to women and certain other populations (e.g., individuals aged 50-80 with a history of…",
   "v": "Passed Senate"
  },
+ "119-s1262": {
+  "checked": "2026-12-22",
+  "d": "2025-10-27",
+  "t": "This bill directs the Forest Service to release its reversionary interest in approximately 31.83 acres in the Black River State Forest if the State of Wisconsin offers to exchange those acres for approximately 37.27 acres of land owned by Deli, Inc., a sphagnum moss production business located in Millston, Wisconsin.",
+  "v": "Reported to Senate"
+ },
  "119-s1318": {
   "checked": "2026-11-17",
   "d": "2026-04-29",
@@ -2902,7 +2932,7 @@
   "v": "Passed House"
  },
  "119-s1353": {
-  "checked": "2026-12-20",
+  "checked": "2026-12-22",
   "d": "2025-04-08",
   "t": "This bill extends through September 30, 2032, the authority to modify the Second Division Memorial located in President’s Park in the District of Columbia.",
   "v": "Introduced in Senate"
@@ -2930,6 +2960,12 @@
   "d": "2025-12-15",
   "t": "This bill extends for four additional years the authority of the Civil Rights Cold Case Records Review Board, which oversees the review and release of government-held records related to unsolved civil rights cases from 1940 to 1979.",
   "v": "Passed Senate"
+ },
+ "119-s1514": {
+  "checked": "2026-12-22",
+  "d": "2025-04-29",
+  "t": "This bill administratively transfers approximately 72 acres of specified lands in Washington from the U.S. Forest Service to the Department of the Interior.",
+  "v": "Introduced in Senate"
  },
  "119-s1582": {
   "checked": "2026-11-17",
@@ -3075,6 +3111,12 @@
   "t": "This bill reauthorizes through FY2031 and modifies the Snow Water Supply Forecasting Program of the Bureau of Reclamation. Under the existing program, Reclamation implements activities to improve snowpack measurements used for water supply forecasts in certain western states.",
   "v": "Passed Senate"
  },
+ "119-s2440": {
+  "checked": "2026-12-22",
+  "d": "2025-10-27",
+  "t": "This bill directs the Forest Service to convey approximately 310.7 acres of land within the Homochitto National Forest in Franklin County, Mississippi, to the Scenic Rivers Development Alliance, an instrumentality of the State of Mississippi.",
+  "v": "Reported to Senate"
+ },
  "119-s2503": {
   "checked": "2026-11-17",
   "d": "2025-12-17",
@@ -3135,11 +3177,23 @@
   "t": "This bill directs the Forest Service to convey specified property and water rights in Ouray County, Colorado, to the City of Ouray, Colorado, for use as open space for recreational activities (such as fishing) at no cost to the public.",
   "v": "Passed Senate"
  },
+ "119-s277": {
+  "checked": "2026-12-22",
+  "d": "2025-10-27",
+  "t": "This bill provides for the transfer of the Forest Service's interest in the approximately 0.62-acre parcel of land within the Chickasaw State Forest to the state of Tennessee in order to resolve the encroachment of Bethel Baptist Church on that parcel.",
+  "v": "Reported to Senate"
+ },
  "119-s2806": {
   "checked": "2026-11-17",
   "d": "2025-09-15",
   "t": "This bill provides continuing appropriations to prevent a government shutdown if the appropriations bills for a fiscal year have not been enacted before the fiscal year begins and continuing appropriations are not in effect.",
   "v": "Introduced in Senate"
+ },
+ "119-s282": {
+  "checked": "2026-12-22",
+  "d": "2025-06-18",
+  "t": "This bill permits the Department of the Interior to acquire specified land to expand the boundaries of the Katahdin Woods and Waters National Monument in Maine. Interior may not use eminent domain to acquire such land.",
+  "v": "Passed Senate"
  },
  "119-s283": {
   "checked": "2026-11-16",
@@ -3188,6 +3242,12 @@
   "d": "2026-04-28",
   "t": "This bill generally prohibits private parties from filing civil claims in federal or state court to enforce certain judgments or arbitration awards issued by foreign courts.",
   "v": "Passed Senate"
+ },
+ "119-s296": {
+  "checked": "2026-12-22",
+  "d": "2025-01-29",
+  "t": "This bill reduces payments that communities within the Arkansas River Valley must pay to the Bureau of Reclamation for the construction of the Arkansas Valley Conduit, a pipeline in Colorado for delivering water from the Pueblo Reservoir to such communities.",
+  "v": "Introduced in Senate"
  },
  "119-s3012": {
   "checked": "2026-11-17",
@@ -3267,6 +3327,12 @@
   "t": "This act makes several changes to the administration of bankruptcy cases, particularly by increasing amounts received by certain trustees, extending the sunset date of various fees, and extending the term of specified bankruptcy judgeships.",
   "v": "Public Law"
  },
+ "119-s3467": {
+  "checked": "2026-12-22",
+  "d": "2026-12-12",
+  "t": "This bill reauthorizes through FY2030 and expands the Pool Safely Grant Program and related education and awareness activities.",
+  "v": "Passed Senate"
+ },
  "119-s356": {
   "checked": "2026-11-17",
   "d": "2025-12-18",
@@ -3309,6 +3375,12 @@
   "t": "This bill establishes processing timelines and expands claims assistance, outreach, and reporting requirements pertaining to claims for benefits under the Public Safety Officers' Benefits (PSOB) program.",
   "v": "Passed Senate"
  },
+ "119-s3923": {
+  "checked": "2026-12-22",
+  "d": "2026-11-11",
+  "t": "This bill reauthorizes, revises, and establishes several programs related to weather forecasting, monitoring, and research. The bill reauthorizes through FY2031 programs that are administered by the National Oceanic and Atmospheric Administration (NOAA), including the U.S.",
+  "v": "Passed Senate"
+ },
  "119-s3971": {
   "checked": "2026-11-17",
   "d": "2026-04-13",
@@ -3319,6 +3391,12 @@
   "checked": "2026-12-17",
   "d": "2026-09-29",
   "t": "This bill requires the President to impose visa- and property-blocking sanctions on foreign persons who knowingly and directly engage in or facilitate forced organ harvesting in China.",
+  "v": "Passed Senate"
+ },
+ "119-s4035": {
+  "checked": "2026-12-22",
+  "d": "2026-11-20",
+  "t": "This bill prohibits entities registered with the Commodity Futures Trading Commission from listing or accepting an agreement, contract, transaction, or swap (1) that references terrorism, assassination, war, a U.S.",
   "v": "Passed Senate"
  },
  "119-s4138": {
@@ -3379,7 +3457,7 @@
   "v": "Passed Senate"
  },
  "119-s4668": {
-  "checked": "2026-12-20",
+  "checked": "2026-12-22",
   "d": "2026-09-29",
   "t": "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as passed by the Senate.",
   "v": "Passed Senate"
@@ -3425,6 +3503,12 @@
   "d": "2025-02-12",
   "t": "This bill confers jurisdiction to the U.S. Court of Federal Claims for the Miami Tribe of Oklahoma's land claim arising under the Treaty of Grouseland.",
   "v": "Introduced in Senate"
+ },
+ "119-s5691": {
+  "checked": "2026-12-22",
+  "d": "2026-12-09",
+  "t": "This bill authorizes the use of the Peace Corps name and logo on any death announcement, gravestone, plaque, or other grave marker for a person who served as a Peace Corps volunteer, officer, or employee.",
+  "v": "Passed Senate"
  },
  "119-s5848": {
   "checked": "2026-12-10",
