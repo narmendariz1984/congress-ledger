@@ -2746,10 +2746,10 @@
   "v": "Introduced in House"
  },
  "119-hr9416": {
-  "checked": "2026-12-15",
-  "d": "2026-06-24",
-  "t": "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as introduced. Ocmulgee Mounds National Park Redesignation Act This bill redesignates the Ocmulgee Mounds National Historical Park in Georgia as the Ocmulgee Mounds National Park.",
-  "v": "Introduced in House"
+  "checked": "2026-12-22",
+  "d": "2026-12-10",
+  "t": "This bill redesignates the Ocmulgee Mounds National Historical Park in Georgia as the Ocmulgee Mounds National Park. Additionally, the bill provides for land to be taken into trust for the benefit of the Muscogee (Creek) Nation.",
+  "v": "Passed House"
  },
  "119-hr9436": {
   "checked": "2026-11-17",
@@ -2758,10 +2758,10 @@
   "v": "Reported to House"
  },
  "119-hr9489": {
-  "checked": "2026-12-15",
-  "d": "2026-06-25",
-  "t": "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as introduced.",
-  "v": "Introduced in House"
+  "checked": "2026-12-22",
+  "d": "2026-12-09",
+  "t": "This bill extends the period of time by which a military death gratuity or Servicemembers’ Group Life Insurance (SGLI) payment may be contributed to a Roth individual retirement account (Roth IRA) or Coverdell education savings account from one year to three years.",
+  "v": "Passed House"
  },
  "119-hr9496": {
   "checked": "2026-12-10",
@@ -2884,7 +2884,7 @@
   "v": "Public Law"
  },
  "119-s1051": {
-  "checked": "2026-12-11",
+  "checked": "2026-12-22",
   "d": "2025-05-22",
   "t": "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as passed by the Senate.",
   "v": "Passed Senate"
@@ -2896,25 +2896,25 @@
   "v": "Passed House"
  },
  "119-s1092": {
-  "checked": "2026-12-15",
+  "checked": "2026-12-22",
   "d": "2026-03-22",
   "t": "This bill requires entities responsible for the labeling or retail packaging of certain premoistened, nonwoven wipes (e.g., baby wipes, cleaning wipes, or personal care wipes) to label such products with the phrase Do Not Flush and accompanying symbol as depicted under specified industry guidelines.",
   "v": "Passed Senate"
  },
  "119-s1112": {
-  "checked": "2026-12-10",
+  "checked": "2026-12-22",
   "d": "2025-06-19",
   "t": "This bill authorizes the Department of the Interior to acquire, by donation or exchange, approximately 6,100 acres of land or interests in land generally identified as Tracts to Include in Boundary on the map titled Big Bend National Park, Proposed Boundary Adjustment and dated November 2022.",
   "v": "Passed Senate"
  },
  "119-s1135": {
-  "checked": "2026-12-17",
+  "checked": "2026-12-22",
   "d": "2026-11-19",
   "t": "This bill requires the Forest Service to study the feasibility of designating the Bonneville Shoreline Trail as a national scenic trail. The trail extends approximately 280 miles along the shoreline of Lake Bonneville from the Idaho-Utah border to Nephi, Utah.",
   "v": "Passed Senate"
  },
  "119-s1157": {
-  "checked": "2026-12-01",
+  "checked": "2026-12-22",
   "d": "2026-06-08",
   "t": "This bill requires the Department of Health and Human Services (HHS) to conduct an interagency review and, as necessary, update federal activities related to lung cancer research, prevention, diagnosis, and treatment with respect to women and certain other populations (e.g., individuals aged 50-80 with a history of…",
   "v": "Passed Senate"
@@ -2938,7 +2938,7 @@
   "v": "Introduced in Senate"
  },
  "119-s1377": {
-  "checked": "2026-12-10",
+  "checked": "2026-12-22",
   "d": "2026-06-11",
   "t": "This bill directs the Department of the Interior to maintain a genetically diverse herd of horses, with a population of no fewer than 150 horses, in the South Unit of Theodore Roosevelt National Park in North Dakota.",
   "v": "Passed Senate"
@@ -3537,11 +3537,20 @@
   "t": "The bill designates the George C. Marshall International Center as the management entity for the affiliated area.",
   "v": "Passed Senate"
  },
+ "119-s6088": {
+  "checked": "2026-12-22"
+ },
  "119-s616": {
   "checked": "2026-11-17",
   "d": "2025-12-12",
   "t": "This act revises the federal charter for the Foundation of the Federal Bar Association to shift authority from the charter to the bylaws.",
   "v": "Public Law"
+ },
+ "119-s620": {
+  "checked": "2026-12-22",
+  "d": "2025-02-18",
+  "t": "This bill expands support for public health veterinary services (e.g., disease surveillance or vaccination) in tribal communities to address zoonotic infectious diseases (i.e., diseases that spread between humans and animals).",
+  "v": "Introduced in Senate"
  },
  "119-s629": {
   "checked": "2026-11-17",
@@ -3560,6 +3569,12 @@
   "d": "2026-06-22",
   "t": "This bill authorizes the Department of the Interior to provide grants and loan objects to the Theodore Roosevelt Presidential Library Foundation to establish a presidential library.",
   "v": "Passed Senate"
+ },
+ "119-s71": {
+  "checked": "2026-12-22",
+  "d": "2025-01-13",
+  "t": "This bill requires Amtrak passenger rail trains to have a baby changing table in at least one restroom in each car, including in an Americans with Disabilities Act of 1990-compliant restroom.",
+  "v": "Introduced in Senate"
  },
  "119-s723": {
   "checked": "2026-11-17",
