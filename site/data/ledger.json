@@ -1860,7 +1860,7 @@
     ],
     "t": 2
    },
-   "fetched": "2026-12-21T18:12:50+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -1871,8 +1871,8 @@
    "id": "119-hjres223",
    "introduced": "2026-12-04",
    "latest": {
-    "actionDate": "2026-12-20",
-    "text": "Passed Senate without amendment by Unanimous Consent."
+    "actionDate": "2026-12-21",
+    "text": "Message on Senate action sent to the House."
    },
    "num": "H.J.Res. 223",
    "number": 223,
@@ -1957,7 +1957,7 @@
     ],
     "t": 2
    },
-   "fetched": "2026-12-21T18:12:50+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -1968,8 +1968,8 @@
    "id": "119-hjres224",
    "introduced": "2026-12-04",
    "latest": {
-    "actionDate": "2026-12-20",
-    "text": "Passed Senate without amendment by Unanimous Consent."
+    "actionDate": "2026-12-21",
+    "text": "Message on Senate action sent to the House."
    },
    "num": "H.J.Res. 224",
    "number": 224,
@@ -2058,7 +2058,7 @@
     ],
     "t": 2
    },
-   "fetched": "2026-12-21T18:12:50+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -2069,8 +2069,8 @@
    "id": "119-hjres225",
    "introduced": "2026-12-04",
    "latest": {
-    "actionDate": "2026-12-20",
-    "text": "Passed Senate without amendment by Unanimous Consent."
+    "actionDate": "2026-12-21",
+    "text": "Message on Senate action sent to the House."
    },
    "num": "H.J.Res. 225",
    "number": 225,
@@ -2159,7 +2159,7 @@
     ],
     "t": 2
    },
-   "fetched": "2026-12-21T18:12:50+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -2170,8 +2170,8 @@
    "id": "119-hjres226",
    "introduced": "2026-12-04",
    "latest": {
-    "actionDate": "2026-12-20",
-    "text": "Passed Senate without amendment by Unanimous Consent."
+    "actionDate": "2026-12-21",
+    "text": "Message on Senate action sent to the House."
    },
    "num": "H.J.Res. 226",
    "number": 226,
@@ -2260,7 +2260,7 @@
     ],
     "t": 2
    },
-   "fetched": "2026-12-21T18:12:50+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -2271,8 +2271,8 @@
    "id": "119-hjres227",
    "introduced": "2026-12-04",
    "latest": {
-    "actionDate": "2026-12-20",
-    "text": "Passed Senate without amendment by Unanimous Consent."
+    "actionDate": "2026-12-21",
+    "text": "Message on Senate action sent to the House."
    },
    "num": "H.J.Res. 227",
    "number": 227,
@@ -2361,7 +2361,7 @@
     ],
     "t": 2
    },
-   "fetched": "2026-12-21T18:12:50+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -2372,8 +2372,8 @@
    "id": "119-hjres228",
    "introduced": "2026-12-04",
    "latest": {
-    "actionDate": "2026-12-20",
-    "text": "Passed Senate without amendment by Unanimous Consent."
+    "actionDate": "2026-12-21",
+    "text": "Message on Senate action sent to the House."
    },
    "num": "H.J.Res. 228",
    "number": 228,
@@ -2619,7 +2619,7 @@
     ],
     "t": 9
    },
-   "fetched": "2026-12-21T18:12:50+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -4205,7 +4205,7 @@
      "who": "Susan Collins"
     }
    ],
-   "fetched": "2026-12-21T18:12:50+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "a": {
      "src": "House Budget Committee",
@@ -4765,7 +4765,7 @@
     ],
     "t": 24
    },
-   "fetched": "2026-12-15T05:40:03+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -4870,7 +4870,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-18T21:09:52+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -4955,7 +4955,7 @@
     {
      "ch": "S",
      "d": "2026-12-17",
-     "e": "Passed Senate without amendment by Unanimous Consent.",
+     "e": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6631-6632)",
      "fn": "cg"
     },
     {
@@ -6403,7 +6403,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-21T18:12:50+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -6492,7 +6492,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-21T18:12:50+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -6569,7 +6569,7 @@
     {
      "ch": "S",
      "d": "2026-12-17",
-     "e": "Cloture invoked in Senate by Yea-Nay Vote. 92 - 7. Record Vote Number: 315.",
+     "e": "Cloture invoked in Senate by Yea-Nay Vote. 92 - 7. Record Vote Number: 315. (CR S6641)",
      "fn": "cg",
      "v": "92–7"
     },
@@ -6609,7 +6609,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-21T18:12:50+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -6676,7 +6676,7 @@
     ],
     "t": 3
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -6746,7 +6746,7 @@
     {
      "ch": "S",
      "d": "2026-12-16",
-     "e": "Passed Senate without amendment by Unanimous Consent.",
+     "e": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6604-6605)",
      "fn": "cg"
     },
     {
@@ -6775,7 +6775,7 @@
     ],
     "t": 3
    },
-   "fetched": "2026-12-21T18:12:50+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -6786,8 +6786,8 @@
    "id": "119-hr11424",
    "introduced": "2026-12-15",
    "latest": {
-    "actionDate": "2026-12-19",
-    "text": "Passed Senate without amendment by Unanimous Consent."
+    "actionDate": "2026-12-21",
+    "text": "Message on Senate action sent to the House."
    },
    "num": "H.R. 11424",
    "number": 11424,
@@ -7780,7 +7780,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-21T18:12:50+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -8545,7 +8545,7 @@
     ],
     "t": 55
    },
-   "fetched": "2026-12-21T18:12:50+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -10223,7 +10223,7 @@
     ],
     "t": 14
    },
-   "fetched": "2026-12-21T18:12:50+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -10997,7 +10997,7 @@
     ],
     "t": 290
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -11008,8 +11008,8 @@
    "id": "119-hr1628",
    "introduced": "2025-02-26",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Passed Senate without amendment by Unanimous Consent."
+    "actionDate": "2026-12-21",
+    "text": "Message on Senate action sent to the House."
    },
    "num": "H.R. 1628",
    "number": 1628,
@@ -11181,7 +11181,7 @@
     ],
     "t": 5
    },
-   "fetched": "2026-12-21T18:12:50+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -11517,7 +11517,7 @@
     ],
     "t": 2
    },
-   "fetched": "2026-12-21T18:12:50+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -12544,7 +12544,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-21T18:12:50+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -12907,7 +12907,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -12918,8 +12918,8 @@
    "id": "119-hr1829",
    "introduced": "2025-03-04",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Passed Senate with an amendment by Unanimous Consent."
+    "actionDate": "2026-12-21",
+    "text": "Message on Senate action sent to the House."
    },
    "num": "H.R. 1829",
    "number": 1829,
@@ -13196,7 +13196,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -13828,7 +13828,7 @@
     ],
     "t": 135
    },
-   "fetched": "2026-12-21T18:12:50+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -14168,7 +14168,7 @@
     ],
     "t": 43
    },
-   "fetched": "2026-12-21T18:12:50+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -14289,7 +14289,7 @@
     ],
     "t": 34
    },
-   "fetched": "2026-12-21T18:12:50+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -14390,7 +14390,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -14401,8 +14401,8 @@
    "id": "119-hr1964",
    "introduced": "2025-03-06",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Passed Senate without amendment by Unanimous Consent."
+    "actionDate": "2026-12-21",
+    "text": "Message on Senate action sent to the House."
    },
    "num": "H.R. 1964",
    "number": 1964,
@@ -14623,7 +14623,7 @@
     ],
     "t": 2
    },
-   "fetched": "2026-12-21T18:12:50+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -14701,7 +14701,7 @@
     {
      "ch": "S",
      "d": "2026-12-17",
-     "e": "Passed Senate without amendment by Unanimous Consent.",
+     "e": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6632)",
      "fn": "cg"
     },
     {
@@ -15579,7 +15579,7 @@
     ],
     "t": 20
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -15590,8 +15590,8 @@
    "id": "119-hr2071",
    "introduced": "2025-03-11",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Passed Senate without amendment by Unanimous Consent."
+    "actionDate": "2026-12-21",
+    "text": "Message on Senate action sent to the House."
    },
    "num": "H.R. 2071",
    "number": 2071,
@@ -15704,7 +15704,7 @@
     ],
     "t": 3
    },
-   "fetched": "2026-12-21T18:12:50+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -16168,7 +16168,7 @@
     ],
     "t": 4
    },
-   "fetched": "2026-12-21T18:12:50+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -16179,8 +16179,8 @@
    "id": "119-hr2159",
    "introduced": "2025-03-14",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Passed Senate without amendment by Unanimous Consent."
+    "actionDate": "2026-12-21",
+    "text": "Message on Senate action sent to the House."
    },
    "num": "H.R. 2159",
    "number": 2159,
@@ -16563,7 +16563,7 @@
     ],
     "t": 95
    },
-   "fetched": "2026-12-21T18:12:50+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -17548,7 +17548,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -17559,8 +17559,8 @@
    "id": "119-hr2252",
    "introduced": "2025-03-21",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Passed Senate with an amendment by Unanimous Consent."
+    "actionDate": "2026-12-21",
+    "text": "Message on Senate action sent to the House."
    },
    "num": "H.R. 2252",
    "number": 2252,
@@ -17872,7 +17872,7 @@
     ],
     "t": 2
    },
-   "fetched": "2026-12-10T19:47:23+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -18136,7 +18136,7 @@
     ],
     "t": 8
    },
-   "fetched": "2026-12-18T14:23:44+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -18303,7 +18303,7 @@
     ],
     "t": 42
    },
-   "fetched": "2026-12-21T18:12:50+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -18314,8 +18314,8 @@
    "id": "119-hr2290",
    "introduced": "2025-03-24",
    "latest": {
-    "actionDate": "2026-12-20",
-    "text": "Senate agreed to the House amendments to Senate amendments 1 and 3 to H.R. 2290 by Voice Vote."
+    "actionDate": "2026-12-21",
+    "text": "Message on Senate action sent to the House."
    },
    "num": "H.R. 2290",
    "number": 2290,
@@ -18381,7 +18381,7 @@
     {
      "ch": "S",
      "d": "2026-12-17",
-     "e": "Cloture motion on the motion to concur in the House amendments to Senate amendments numbered 1 and 3 to H.R. 2290 presented in Senate.",
+     "e": "Cloture motion on the motion to concur in the House amendments to Senate amendments numbered 1 and 3 to H.R. 2290 presented in Senate. (CR S6638)",
      "fn": "cg"
     },
     {
@@ -18676,7 +18676,7 @@
     ],
     "t": 8
    },
-   "fetched": "2026-12-21T18:12:50+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -18799,7 +18799,7 @@
     ],
     "t": 6
    },
-   "fetched": "2026-12-21T18:12:50+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -18882,7 +18882,7 @@
     ],
     "t": 3
    },
-   "fetched": "2026-11-29T19:19:06+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -19016,7 +19016,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -19027,8 +19027,8 @@
    "id": "119-hr2317",
    "introduced": "2025-03-25",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Senate agreed to the House amendment to Senate amendment to H.R. 2317 by Unanimous Consent."
+    "actionDate": "2026-12-21",
+    "text": "Message on Senate action sent to the House."
    },
    "num": "H.R. 2317",
    "number": 2317,
@@ -19151,7 +19151,7 @@
     ],
     "t": 29
    },
-   "fetched": "2026-12-18T21:09:52+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -19237,7 +19237,7 @@
     {
      "ch": "S",
      "d": "2026-12-17",
-     "e": "Passed Senate without amendment by Unanimous Consent.",
+     "e": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6634)",
      "fn": "cg"
     },
     {
@@ -19272,7 +19272,7 @@
     ],
     "t": 3
    },
-   "fetched": "2026-12-21T18:12:50+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -19457,7 +19457,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-21T18:12:50+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -19592,7 +19592,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-21T18:12:50+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -19851,7 +19851,7 @@
     ],
     "t": 11
    },
-   "fetched": "2026-12-21T18:12:50+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -19993,7 +19993,7 @@
     ],
     "t": 2
    },
-   "fetched": "2026-12-18T00:59:20+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -20004,22 +20004,18 @@
    "id": "119-hr2480",
    "introduced": "2025-03-31",
    "latest": {
-    "actionDate": "2026-12-15",
-    "text": "Message on Senate action sent to the House."
+    "actionDate": "2026-12-18",
+    "text": "Presented to President."
    },
    "num": "H.R. 2480",
    "number": 2480,
    "passed": {
-    "H": {
-     "d": "2025-04-28",
-     "how": "voice"
-    },
     "S": {
      "d": "2026-12-14",
      "how": "uc"
     }
    },
-   "reached": 4,
+   "reached": 5,
    "sponsor": {
     "n": "Greg Landsman",
     "p": "D",
@@ -20066,7 +20062,7 @@
     {
      "ch": "H",
      "d": "2025-04-28",
-     "e": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H1650)",
+     "e": "Passed House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H1650)",
      "fn": "cg"
     },
     {
@@ -20079,6 +20075,12 @@
      "ch": "S",
      "d": "2026-12-14",
      "e": "Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.",
+     "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-12-18",
+     "e": "Presented to President.",
      "fn": "cg"
     }
    ],
@@ -20383,7 +20385,7 @@
     ],
     "t": 50
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -20394,8 +20396,8 @@
    "id": "119-hr2488",
    "introduced": "2025-03-31",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Passed Senate without amendment by Unanimous Consent."
+    "actionDate": "2026-12-21",
+    "text": "Message on Senate action sent to the House."
    },
    "num": "H.R. 2488",
    "number": 2488,
@@ -20580,7 +20582,7 @@
     ],
     "t": 5
    },
-   "fetched": "2026-12-21T18:12:50+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -20691,7 +20693,7 @@
     ],
     "t": 30
    },
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -20702,8 +20704,8 @@
    "id": "119-hr255",
    "introduced": "2025-01-09",
    "latest": {
-    "actionDate": "2026-12-20",
-    "text": "Passed Senate without amendment by Unanimous Consent."
+    "actionDate": "2026-12-21",
+    "text": "Message on Senate action sent to the House."
    },
    "num": "H.R. 255",
    "number": 255,
@@ -21027,7 +21029,7 @@
     ],
     "t": 7
    },
-   "fetched": "2026-12-21T18:12:50+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -21150,7 +21152,7 @@
     ],
     "t": 4
    },
-   "fetched": "2026-11-29T19:19:06+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -21260,7 +21262,7 @@
     ],
     "t": 3
    },
-   "fetched": "2026-12-18T21:09:52+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -21339,7 +21341,7 @@
     {
      "ch": "S",
      "d": "2026-12-17",
-     "e": "Passed Senate without amendment by Unanimous Consent.",
+     "e": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6632)",
      "fn": "cg"
     },
     {
@@ -22042,7 +22044,7 @@
     ],
     "t": 3
    },
-   "fetched": "2026-12-18T21:09:52+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -22121,7 +22123,7 @@
     {
      "ch": "S",
      "d": "2026-12-17",
-     "e": "Passed Senate without amendment by Unanimous Consent.",
+     "e": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6632)",
      "fn": "cg"
     },
     {
@@ -22841,7 +22843,7 @@
     ],
     "t": 206
    },
-   "fetched": "2026-12-21T18:12:50+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -22935,7 +22937,7 @@
     ],
     "t": 6
    },
-   "fetched": "2026-12-21T18:12:50+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -23491,7 +23493,7 @@
     ],
     "t": 5
    },
-   "fetched": "2026-12-21T18:12:50+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -24151,7 +24153,7 @@
     ],
     "t": 5
    },
-   "fetched": "2026-12-21T18:12:50+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -24253,7 +24255,7 @@
     ],
     "t": 2
    },
-   "fetched": "2026-12-21T18:12:50+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -24479,7 +24481,7 @@
     ],
     "t": 4
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -24490,8 +24492,8 @@
    "id": "119-hr3100",
    "introduced": "2025-04-30",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Passed Senate without amendment by Unanimous Consent."
+    "actionDate": "2026-12-21",
+    "text": "Message on Senate action sent to the House."
    },
    "num": "H.R. 3100",
    "number": 3100,
@@ -24903,7 +24905,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-21T18:12:50+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -24992,7 +24994,7 @@
     {
      "ch": "S",
      "d": "2026-12-17",
-     "e": "Passed Senate without amendment by Unanimous Consent.",
+     "e": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6632)",
      "fn": "cg"
     },
     {
@@ -25470,7 +25472,7 @@
     ],
     "t": 44
    },
-   "fetched": "2026-12-21T18:12:50+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -25481,8 +25483,8 @@
    "id": "119-hr3307",
    "introduced": "2025-05-08",
    "latest": {
-    "actionDate": "2026-12-20",
-    "text": "Passed Senate without amendment by Voice Vote."
+    "actionDate": "2026-12-21",
+    "text": "Message on Senate action sent to the House."
    },
    "num": "H.R. 3307",
    "number": 3307,
@@ -25686,7 +25688,7 @@
     ],
     "t": 3
    },
-   "fetched": "2026-12-21T18:12:50+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -25785,7 +25787,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-21T18:12:50+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -25882,7 +25884,7 @@
     ],
     "t": 4
    },
-   "fetched": "2026-12-21T18:12:50+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -27136,7 +27138,7 @@
     ],
     "t": 31
    },
-   "fetched": "2026-12-10T19:47:23+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -27902,7 +27904,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-18T21:09:52+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -28039,7 +28041,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-21T18:12:50+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -28143,7 +28145,7 @@
     ],
     "t": 4
    },
-   "fetched": "2026-12-21T18:12:50+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -28631,7 +28633,7 @@
     ],
     "t": 3
    },
-   "fetched": "2026-12-21T18:12:50+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -28745,7 +28747,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -28756,8 +28758,8 @@
    "id": "119-hr375",
    "introduced": "2025-01-13",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Passed Senate without amendment by Unanimous Consent."
+    "actionDate": "2026-12-21",
+    "text": "Message on Senate action sent to the House."
    },
    "num": "H.R. 375",
    "number": 375,
@@ -29093,7 +29095,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-21T18:12:50+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -29104,8 +29106,8 @@
    "id": "119-hr3937",
    "introduced": "2025-06-11",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Passed Senate with amendments by Unanimous Consent."
+    "actionDate": "2026-12-21",
+    "text": "Message on Senate action sent to the House."
    },
    "num": "H.R. 3937",
    "number": 3937,
@@ -29354,7 +29356,7 @@
     ],
     "t": 28
    },
-   "fetched": "2026-12-17T00:10:13+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -30282,7 +30284,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-21T18:12:50+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -30483,7 +30485,7 @@
     ],
     "t": 14
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -30494,8 +30496,8 @@
    "id": "119-hr4283",
    "introduced": "2025-07-02",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Passed Senate without amendment by Unanimous Consent."
+    "actionDate": "2026-12-21",
+    "text": "Message on Senate action sent to the House."
    },
    "num": "H.R. 4283",
    "number": 4283,
@@ -30582,7 +30584,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-21T18:12:50+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -30697,7 +30699,7 @@
     ],
     "t": 52
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -30708,8 +30710,8 @@
    "id": "119-hr4288",
    "introduced": "2025-07-02",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Passed Senate without amendment by Unanimous Consent."
+    "actionDate": "2026-12-21",
+    "text": "Message on Senate action sent to the House."
    },
    "num": "H.R. 4288",
    "number": 4288,
@@ -31797,7 +31799,7 @@
      "who": "Clay Higgins"
     }
    ],
-   "fetched": "2026-12-21T18:12:50+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "a": {
      "src": "Wikipedia",
@@ -31949,7 +31951,7 @@
     ],
     "t": 3
    },
-   "fetched": "2026-12-21T18:12:50+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -32182,7 +32184,7 @@
     ],
     "t": 2
    },
-   "fetched": "2026-12-21T18:12:50+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -32314,7 +32316,7 @@
     ],
     "t": 25
    },
-   "fetched": "2026-12-01T19:34:20+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -32407,7 +32409,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -32418,8 +32420,8 @@
    "id": "119-hr4465",
    "introduced": "2025-07-16",
    "latest": {
-    "actionDate": "2026-12-20",
-    "text": "Passed Senate without amendment by Unanimous Consent."
+    "actionDate": "2026-12-21",
+    "text": "Message on Senate action sent to the House."
    },
    "num": "H.R. 4465",
    "number": 4465,
@@ -32655,7 +32657,7 @@
     ],
     "t": 8
    },
-   "fetched": "2026-12-18T21:09:52+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -32733,7 +32735,7 @@
     {
      "ch": "S",
      "d": "2026-12-17",
-     "e": "Passed Senate without amendment by Unanimous Consent.",
+     "e": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6632)",
      "fn": "cg"
     },
     {
@@ -32764,7 +32766,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -32775,8 +32777,8 @@
    "id": "119-hr4499",
    "introduced": "2025-07-17",
    "latest": {
-    "actionDate": "2026-12-20",
-    "text": "Passed Senate without amendment by Unanimous Consent."
+    "actionDate": "2026-12-21",
+    "text": "Message on Senate action sent to the House."
    },
    "num": "H.R. 4499",
    "number": 4499,
@@ -33052,7 +33054,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -33063,8 +33065,8 @@
    "id": "119-hr4523",
    "introduced": "2025-07-17",
    "latest": {
-    "actionDate": "2026-12-20",
-    "text": "Passed Senate without amendment by Unanimous Consent."
+    "actionDate": "2026-12-21",
+    "text": "Message on Senate action sent to the House."
    },
    "num": "H.R. 4523",
    "number": 4523,
@@ -33262,7 +33264,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-21T18:12:50+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -33460,7 +33462,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -33471,8 +33473,8 @@
    "id": "119-hr4584",
    "introduced": "2025-07-22",
    "latest": {
-    "actionDate": "2026-12-20",
-    "text": "Passed Senate without amendment by Unanimous Consent."
+    "actionDate": "2026-12-21",
+    "text": "Message on Senate action sent to the House."
    },
    "num": "H.R. 4584",
    "number": 4584,
@@ -33565,7 +33567,7 @@
     ],
     "t": 2
    },
-   "fetched": "2026-12-21T18:12:50+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -33680,7 +33682,7 @@
     ],
     "t": 13
    },
-   "fetched": "2026-12-21T18:12:50+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -33813,7 +33815,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-21T18:12:50+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -34052,7 +34054,7 @@
     ],
     "t": 19
    },
-   "fetched": "2026-12-21T18:12:50+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -34971,7 +34973,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-21T18:12:50+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -35243,7 +35245,7 @@
     ],
     "t": 6
    },
-   "fetched": "2026-12-18T21:09:52+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -36607,7 +36609,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -36618,8 +36620,8 @@
    "id": "119-hr5174",
    "introduced": "2025-09-08",
    "latest": {
-    "actionDate": "2026-12-20",
-    "text": "Passed Senate without amendment by Unanimous Consent."
+    "actionDate": "2026-12-21",
+    "text": "Message on Senate action sent to the House."
    },
    "num": "H.R. 5174",
    "number": 5174,
@@ -36710,7 +36712,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -36721,8 +36723,8 @@
    "id": "119-hr5182",
    "introduced": "2025-09-08",
    "latest": {
-    "actionDate": "2026-12-20",
-    "text": "Passed Senate without amendment by Unanimous Consent."
+    "actionDate": "2026-12-21",
+    "text": "Message on Senate action sent to the House."
    },
    "num": "H.R. 5182",
    "number": 5182,
@@ -36819,7 +36821,7 @@
     ],
     "t": 5
    },
-   "fetched": "2026-12-21T18:12:50+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -37102,7 +37104,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -37113,8 +37115,8 @@
    "id": "119-hr5210",
    "introduced": "2025-09-08",
    "latest": {
-    "actionDate": "2026-12-20",
-    "text": "Passed Senate without amendment by Unanimous Consent."
+    "actionDate": "2026-12-21",
+    "text": "Message on Senate action sent to the House."
    },
    "num": "H.R. 5210",
    "number": 5210,
@@ -37317,7 +37319,7 @@
     ],
     "t": 2
    },
-   "fetched": "2026-12-21T18:12:50+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -37630,7 +37632,7 @@
     ],
     "t": 158
    },
-   "fetched": "2026-12-21T18:12:50+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -38092,7 +38094,7 @@
     ],
     "t": 23
    },
-   "fetched": "2026-12-21T18:12:50+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -38469,7 +38471,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-21T18:12:50+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -38692,7 +38694,7 @@
     ],
     "t": 14
    },
-   "fetched": "2026-12-21T18:12:50+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -38897,7 +38899,7 @@
      "who": "Angus King"
     }
    ],
-   "fetched": "2026-12-21T18:12:50+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "a": {
      "src": "Washington Times",
@@ -39288,7 +39290,7 @@
     ],
     "t": 83
    },
-   "fetched": "2026-12-21T18:12:50+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -39644,7 +39646,7 @@
     ],
     "t": 51
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -39655,8 +39657,8 @@
    "id": "119-hr5645",
    "introduced": "2025-09-30",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Passed Senate without amendment by Unanimous Consent."
+    "actionDate": "2026-12-21",
+    "text": "Message on Senate action sent to the House."
    },
    "num": "H.R. 5645",
    "number": 5645,
@@ -40390,7 +40392,7 @@
     ],
     "t": 13
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -40401,8 +40403,8 @@
    "id": "119-hr6006",
    "introduced": "2025-11-10",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Passed Senate without amendment by Unanimous Consent."
+    "actionDate": "2026-12-21",
+    "text": "Message on Senate action sent to the House."
    },
    "num": "H.R. 6006",
    "number": 6006,
@@ -40922,7 +40924,7 @@
     ],
     "t": 20
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -40933,8 +40935,8 @@
    "id": "119-hr6099",
    "introduced": "2025-11-18",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Passed Senate without amendment by Unanimous Consent."
+    "actionDate": "2026-12-21",
+    "text": "Message on Senate action sent to the House."
    },
    "num": "H.R. 6099",
    "number": 6099,
@@ -42845,7 +42847,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-16T01:32:53+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -42856,18 +42858,13 @@
    "id": "119-hr6504",
    "introduced": "2025-12-09",
    "latest": {
-    "actionDate": "2026-12-14",
-    "text": "Message on Senate action sent to the House."
+    "actionDate": "2026-12-21",
+    "actionTime": "16:41:56",
+    "text": "On motion that the House suspend the rules and agree to the Senate amendments Failed by the Yeas and Nays: (2/3 required): 182 - 150 (Roll no. 383)."
    },
    "num": "H.R. 6504",
    "number": 6504,
    "passed": {
-    "H": {
-     "d": "2026-01-12",
-     "how": "roll",
-     "roll": 15,
-     "v": "345–45"
-    },
     "S": {
      "d": "2026-12-11",
      "how": "uc"
@@ -42886,12 +42883,6 @@
     "v": "Reported to House"
    },
    "timeline": [
-    {
-     "ch": "H",
-     "d": "2025-12-09",
-     "e": "Introduced in House",
-     "fn": "cg"
-    },
     {
      "ch": "H",
      "d": "2025-12-10",
@@ -42922,7 +42913,7 @@
     {
      "ch": "H",
      "d": "2026-01-12",
-     "e": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 345 - 45 (Roll no. 15). ",
+     "e": "Passed House: On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 345 - 45 (Roll no. 15). (text: CR H64",
      "fn": "cg",
      "v": "345–45"
     },
@@ -42943,6 +42934,20 @@
      "d": "2026-12-11",
      "e": "Senate Committee on Finance discharged by Unanimous Consent.",
      "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-12-21",
+     "e": "On motion that the House suspend the rules and agree to the Senate amendments Failed by the Yeas and Nays: (2/3 required): 182 - 150 (Roll no. 383).",
+     "fn": "cg",
+     "v": "182–150"
+    },
+    {
+     "ch": "H",
+     "d": "2026-12-21",
+     "e": "Resolving differences -- House actions: On motion that the House suspend the rules and agree to the Senate amendments Failed by the Yeas and Nays: (2/3 required",
+     "fn": "cg",
+     "v": "182–150"
     }
    ],
    "title": "An act to treat amounts received as a result of the Texas Smokehouse Creek Fire and the Texas Windy Deuce Fire as qualified wildfire relief payments.",
@@ -43120,7 +43125,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -43213,7 +43218,7 @@
     {
      "ch": "S",
      "d": "2026-12-17",
-     "e": "Senate agreed to the House amendments to Senate amendment to H.R. 6703 by Unanimous Consent.",
+     "e": "Senate agreed to the House amendments to Senate amendment to H.R. 6703 by Unanimous Consent. (consideration: CR S6652)",
      "fn": "cg"
     },
     {
@@ -44072,7 +44077,7 @@
     ],
     "t": 5
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -44083,8 +44088,8 @@
    "id": "119-hr6963",
    "introduced": "2026-01-07",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Passed Senate without amendment by Unanimous Consent."
+    "actionDate": "2026-12-21",
+    "text": "Message on Senate action sent to the House."
    },
    "num": "H.R. 6963",
    "number": 6963,
@@ -44414,7 +44419,7 @@
     ],
     "t": 93
    },
-   "fetched": "2026-12-21T18:12:50+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -44885,7 +44890,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-11-29T19:19:06+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -45018,7 +45023,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-11-29T19:19:06+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -45429,7 +45434,7 @@
     ],
     "t": 3
    },
-   "fetched": "2026-12-21T18:12:50+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -45440,8 +45445,8 @@
    "id": "119-hr7273",
    "introduced": "2026-01-30",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Passed Senate without amendment by Unanimous Consent."
+    "actionDate": "2026-12-21",
+    "text": "Message on Senate action sent to the House."
    },
    "num": "H.R. 7273",
    "number": 7273,
@@ -45633,7 +45638,7 @@
     ],
     "t": 10
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -45644,8 +45649,8 @@
    "id": "119-hr7365",
    "introduced": "2026-02-04",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Passed Senate without amendment by Unanimous Consent."
+    "actionDate": "2026-12-21",
+    "text": "Message on Senate action sent to the House."
    },
    "num": "H.R. 7365",
    "number": 7365,
@@ -45738,7 +45743,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-21T18:12:50+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -45962,7 +45967,7 @@
     ],
     "t": 9
    },
-   "fetched": "2026-12-21T18:12:50+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -46061,7 +46066,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-21T18:12:50+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -46296,7 +46301,7 @@
     ],
     "t": 87
    },
-   "fetched": "2026-12-21T18:12:50+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -46424,7 +46429,7 @@
     ],
     "t": 6
    },
-   "fetched": "2026-12-21T18:12:50+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -46648,7 +46653,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-21T18:12:50+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -46760,7 +46765,7 @@
     ],
     "t": 6
    },
-   "fetched": "2026-12-18T21:09:52+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -47847,7 +47852,7 @@
     ],
     "t": 15
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -48493,7 +48498,7 @@
     ],
     "t": 3
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -48504,8 +48509,8 @@
    "id": "119-hr8225",
    "introduced": "2026-04-09",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Passed Senate without amendment by Unanimous Consent."
+    "actionDate": "2026-12-21",
+    "text": "Message on Senate action sent to the House."
    },
    "num": "H.R. 8225",
    "number": 8225,
@@ -48675,7 +48680,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-21T18:12:50+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -48770,7 +48775,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-21T18:12:50+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -49083,7 +49088,7 @@
     ],
     "t": 12
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -49094,8 +49099,8 @@
    "id": "119-hr8326",
    "introduced": "2026-04-16",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Passed Senate without amendment by Unanimous Consent."
+    "actionDate": "2026-12-21",
+    "text": "Message on Senate action sent to the House."
    },
    "num": "H.R. 8326",
    "number": 8326,
@@ -49562,7 +49567,7 @@
     ],
     "t": 17
    },
-   "fetched": "2026-12-20T21:55:35+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -49647,7 +49652,7 @@
     {
      "ch": "S",
      "d": "2026-12-17",
-     "e": "Passed Senate without amendment by Unanimous Consent.",
+     "e": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6634)",
      "fn": "cg"
     },
     {
@@ -49680,7 +49685,7 @@
     ],
     "t": 12
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -49691,8 +49696,8 @@
    "id": "119-hr8419",
    "introduced": "2026-04-21",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Passed Senate without amendment by Unanimous Consent."
+    "actionDate": "2026-12-21",
+    "text": "Message on Senate action sent to the House."
    },
    "num": "H.R. 8419",
    "number": 8419,
@@ -50260,7 +50265,7 @@
     ],
     "t": 2
    },
-   "fetched": "2026-12-21T18:12:50+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -50579,7 +50584,7 @@
     ],
     "t": 21
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -50590,22 +50595,18 @@
    "id": "119-hr8481",
    "introduced": "2026-04-23",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Passed Senate without amendment by Voice Vote."
+    "actionDate": "2026-12-21",
+    "text": "Presented to President."
    },
    "num": "H.R. 8481",
    "number": 8481,
    "passed": {
-    "H": {
-     "d": "2026-08-31",
-     "how": "voice"
-    },
     "S": {
      "d": "2026-12-18",
      "how": "voice"
     }
    },
-   "reached": 4,
+   "reached": 5,
    "sponsor": {
     "n": "Abraham J. Hamadeh",
     "p": "R",
@@ -50653,7 +50654,7 @@
     {
      "ch": "H",
      "d": "2026-08-31",
-     "e": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H5270-5271)",
+     "e": "Passed House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H5270-5271)",
      "fn": "cg"
     },
     {
@@ -50673,6 +50674,12 @@
      "d": "2026-12-18",
      "e": "Senate Committee on the Judiciary discharged by Unanimous Consent.",
      "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-12-21",
+     "e": "Presented to President.",
+     "fn": "cg"
     }
    ],
    "title": "Kayleigh’s Law Act of 2026",
@@ -50690,7 +50697,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-04T19:09:55+00:00",
+   "fetched": "2026-12-22T16:09:22+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -75160,7 +75167,7 @@
   },
   "senate": []
  },
- "generatedAt": "2026-12-21T18:12:50+00:00",
+ "generatedAt": "2026-12-22T16:09:22+00:00",
  "meta": {
   "calendar": {
    "after": "2027 schedule not posted",
@@ -78230,5 +78237,7 @@
    }
   ]
  },
- "warnings": []
+ "warnings": [
+  "Congress.gov is slow; stopped bill downloads after 7 minutes, the rest wait for the next run"
+ ]
 }
