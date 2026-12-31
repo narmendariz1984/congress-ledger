@@ -1636,7 +1636,7 @@
     ],
     "t": 7
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -1647,8 +1647,8 @@
    "id": "119-hjres210",
    "introduced": "2026-08-06",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "H.J.Res. 210",
    "number": 210,
@@ -1660,13 +1660,13 @@
      "v": "51–46"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "Vince Fong",
     "p": "R",
     "s": "CA-20"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2026-09-15",
     "t": "Specifically, the joint resolution nullifies the EPA authorization decision titled California State Nonroad Engine Pollution Control Standards; Ocean-Going Vessels At-Berth; Notice of Decision .",
@@ -1746,7 +1746,7 @@
     ],
     "t": 5
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -1757,8 +1757,8 @@
    "id": "119-hjres213",
    "introduced": "2026-08-10",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "H.J.Res. 213",
    "number": 213,
@@ -1770,13 +1770,13 @@
      "v": "50–39"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "James Gallagher",
     "p": "R",
     "s": "CA-1"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2026-08-10",
     "t": "Specifically, the joint resolution nullifies the EPA authorization decision titled California State Nonroad Engine Pollution Control Standards; Commercial Harbor Craft Regulations; Notice of Decision .",
@@ -1860,7 +1860,7 @@
     ],
     "t": 2
    },
-   "fetched": "2026-12-29T13:57:55+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -1929,7 +1929,7 @@
     {
      "ch": "S",
      "d": "2026-12-20",
-     "e": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6841)",
+     "e": "Passed Senate without amendment by Unanimous Consent.",
      "fn": "cg"
     },
     {
@@ -1963,7 +1963,7 @@
     ],
     "t": 2
    },
-   "fetched": "2026-12-29T13:57:55+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -2032,7 +2032,7 @@
     {
      "ch": "S",
      "d": "2026-12-20",
-     "e": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6841)",
+     "e": "Passed Senate without amendment by Unanimous Consent.",
      "fn": "cg"
     },
     {
@@ -2066,7 +2066,7 @@
     ],
     "t": 2
    },
-   "fetched": "2026-12-29T13:57:55+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -2135,7 +2135,7 @@
     {
      "ch": "S",
      "d": "2026-12-20",
-     "e": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6841)",
+     "e": "Passed Senate without amendment by Unanimous Consent.",
      "fn": "cg"
     },
     {
@@ -2169,7 +2169,7 @@
     ],
     "t": 2
    },
-   "fetched": "2026-12-29T13:57:55+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -2238,7 +2238,7 @@
     {
      "ch": "S",
      "d": "2026-12-20",
-     "e": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6841)",
+     "e": "Passed Senate without amendment by Unanimous Consent.",
      "fn": "cg"
     },
     {
@@ -2272,7 +2272,7 @@
     ],
     "t": 2
    },
-   "fetched": "2026-12-29T13:57:55+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -2341,7 +2341,7 @@
     {
      "ch": "S",
      "d": "2026-12-20",
-     "e": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6841)",
+     "e": "Passed Senate without amendment by Unanimous Consent.",
      "fn": "cg"
     },
     {
@@ -2375,7 +2375,7 @@
     ],
     "t": 2
    },
-   "fetched": "2026-12-29T13:57:55+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -2444,7 +2444,7 @@
     {
      "ch": "S",
      "d": "2026-12-20",
-     "e": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6841)",
+     "e": "Passed Senate without amendment by Unanimous Consent.",
      "fn": "cg"
     },
     {
@@ -2635,7 +2635,7 @@
     ],
     "t": 9
    },
-   "fetched": "2026-12-30T16:12:23+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -4221,7 +4221,7 @@
      "who": "Susan Collins"
     }
    ],
-   "fetched": "2026-12-30T16:12:23+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "a": {
      "src": "House Budget Committee",
@@ -4457,7 +4457,7 @@
     ],
     "t": 24
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -4468,8 +4468,8 @@
    "id": "119-hr1008",
    "introduced": "2025-02-05",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "H.R. 1008",
    "number": 1008,
@@ -4479,13 +4479,13 @@
      "how": "uc"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "Michael Lawler",
     "p": "R",
     "s": "NY-17"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2025-02-05",
     "t": "This bill designates the facility of the U.S. Postal Service located at 298 Route 292 in Holmes, New York, as the Sheriff Adrian \"Butch\" Anderson Post Office Building.",
@@ -4570,7 +4570,7 @@
     ],
     "t": 24
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -4581,8 +4581,8 @@
    "id": "119-hr1009",
    "introduced": "2025-02-05",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "H.R. 1009",
    "number": 1009,
@@ -4592,13 +4592,13 @@
      "how": "uc"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "Michael Lawler",
     "p": "R",
     "s": "NY-17"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2025-02-05",
     "t": "This bill designates the facility of the U.S. Postal Service located at 86 Main Street in Haverstraw, New York, as the Paul Piperato Post Office Building.",
@@ -6529,7 +6529,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-30T16:12:23+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -6618,7 +6618,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-30T16:12:23+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -6802,7 +6802,7 @@
     ],
     "t": 3
    },
-   "fetched": "2026-12-23T15:59:09+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -6901,7 +6901,7 @@
     ],
     "t": 3
    },
-   "fetched": "2026-12-29T13:57:55+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -6965,7 +6965,7 @@
     {
      "ch": "S",
      "d": "2026-12-19",
-     "e": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6806)",
+     "e": "Passed Senate without amendment by Unanimous Consent.",
      "fn": "cg"
     },
     {
@@ -7906,7 +7906,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-30T16:12:23+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -8671,7 +8671,7 @@
     ],
     "t": 55
    },
-   "fetched": "2026-12-30T16:12:23+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -8886,7 +8886,7 @@
     ],
     "t": 8
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -8897,8 +8897,8 @@
    "id": "119-hr1372",
    "introduced": "2025-02-14",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "H.R. 1372",
    "number": 1372,
@@ -8908,13 +8908,13 @@
      "how": "uc"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "Tim Burchett",
     "p": "R",
     "s": "TN-2"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2025-02-14",
     "t": "This bill designates the facility of the United States Postal Service located at 300 Macedonia Lane in Knoxville, Tennessee, as the \"Reverend Harold Middlebrook Post Office Building\".",
@@ -9199,7 +9199,7 @@
     ],
     "t": 11
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -9210,8 +9210,8 @@
    "id": "119-hr1431",
    "introduced": "2025-02-18",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "H.R. 1431",
    "number": 1431,
@@ -9221,13 +9221,13 @@
      "how": "uc"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "Frank Pallone",
     "p": "D",
     "s": "NJ-6"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2025-02-18",
     "t": "This bill designates the facility of the United States Postal Service located at 2407 State Route 71, Suite 1, in Spring Lake, New Jersey, as the \"James J. Howard Post Office\".",
@@ -9643,7 +9643,7 @@
     ],
     "t": 6
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -9654,8 +9654,8 @@
    "id": "119-hr1493",
    "introduced": "2025-02-21",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "H.R. 1493",
    "number": 1493,
@@ -9669,13 +9669,13 @@
      "how": "uc"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "Frank Pallone",
     "p": "D",
     "s": "NJ-6"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2026-12-04",
     "t": "This bill reauthorizes from FY2027-FY2031 and expands Department of Health and Human Services (HHS) programs relating to traumatic brain injuries. It also requires HHS to conduct a study and report to Congress on traumatic brain injuries.",
@@ -10081,7 +10081,7 @@
     ],
     "t": 2
    },
-   "fetched": "2026-12-23T15:59:09+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -10092,8 +10092,8 @@
    "id": "119-hr152",
    "introduced": "2025-01-03",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "H.R. 152",
    "number": 152,
@@ -10103,13 +10103,13 @@
      "how": "uc"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "Mike Ezell",
     "p": "R",
     "s": "MS-4"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2025-01-03",
     "t": "This bill requires the Federal Emergency Management Agency (FEMA) to streamline disaster information collection, convene a working group on preliminary damage assessments, and provide a report to Congress.",
@@ -10349,7 +10349,7 @@
     ],
     "t": 14
    },
-   "fetched": "2026-12-30T16:12:23+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -10968,7 +10968,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -10979,8 +10979,8 @@
    "id": "119-hr1612",
    "introduced": "2025-02-26",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "H.R. 1612",
    "number": 1612,
@@ -10990,13 +10990,13 @@
      "how": "uc"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "J. French Hill",
     "p": "R",
     "s": "AR-2"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2025-02-26",
     "t": "This bill adds specified lands to the Flatside Wilderness in the Ouachita National Forest in Arkansas. The bill also redesignates the wilderness as the Flatside-Bethune Wilderness.",
@@ -11309,7 +11309,7 @@
     ],
     "t": 5
    },
-   "fetched": "2026-12-30T16:12:23+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -11645,7 +11645,7 @@
     ],
     "t": 2
    },
-   "fetched": "2026-12-30T16:12:23+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -11656,8 +11656,8 @@
    "id": "119-hr1681",
    "introduced": "2025-02-27",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "H.R. 1681",
    "number": 1681,
@@ -11667,13 +11667,13 @@
      "how": "uc"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "Gabe Evans",
     "p": "R",
     "s": "CO-8"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2025-02-27",
     "t": "This bill establishes an interagency strike force to support federal land management agencies' review of requests for communications use authorizations.",
@@ -11991,7 +11991,7 @@
     ],
     "t": 26
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -12002,8 +12002,8 @@
    "id": "119-hr1706",
    "introduced": "2025-02-27",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "H.R. 1706",
    "number": 1706,
@@ -12013,13 +12013,13 @@
      "how": "uc"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "Timothy M. Kennedy",
     "p": "D",
     "s": "NY-26"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2025-02-27",
     "t": "This bill designates the facility of the United States Postal Service located at 1200 William Street, Room 200, in Buffalo, New York, as the \"William J. Donovan Post Office Building\".",
@@ -12784,7 +12784,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-30T16:12:23+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -13250,7 +13250,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -13261,8 +13261,8 @@
    "id": "119-hr1830",
    "introduced": "2025-03-04",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "H.R. 1830",
    "number": 1830,
@@ -13272,13 +13272,13 @@
      "how": "uc"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "Julie Fedorchak",
     "p": "R",
     "s": "ND"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2025-03-04",
     "t": "This bill designates the facility of the United States Postal Service located at 840 Front Street in Casselton, North Dakota, as the \"Commander Delbert Austin Olson Post Office\".",
@@ -14068,7 +14068,7 @@
     ],
     "t": 135
    },
-   "fetched": "2026-12-30T16:12:23+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -14408,7 +14408,7 @@
     ],
     "t": 43
    },
-   "fetched": "2026-12-30T16:12:23+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -14529,7 +14529,7 @@
     ],
     "t": 34
    },
-   "fetched": "2026-12-30T16:12:23+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -14865,7 +14865,7 @@
     ],
     "t": 2
    },
-   "fetched": "2026-12-30T16:12:23+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -15021,7 +15021,7 @@
     ],
     "t": 302
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -15032,8 +15032,8 @@
    "id": "119-hr1993",
    "introduced": "2025-03-10",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "H.R. 1993",
    "number": 1993,
@@ -15043,13 +15043,13 @@
      "how": "uc"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "Daniel S. Goldman",
     "p": "D",
     "s": "NY-10"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2025-03-10",
     "t": "This bill directs the Department of the Treasury to mint and issue coins to commemorate the 25th anniversary of the September 11, 2001, terrorist attacks on the United States and the establishment of the National September 11 Memorial and Museum at the World Trade Center.",
@@ -15821,7 +15821,7 @@
     ],
     "t": 20
    },
-   "fetched": "2026-12-29T13:57:55+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -15940,7 +15940,7 @@
     ],
     "t": 3
    },
-   "fetched": "2026-12-30T16:12:23+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -16404,7 +16404,7 @@
     ],
     "t": 4
    },
-   "fetched": "2026-12-30T16:12:23+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -16647,7 +16647,7 @@
     ],
     "t": 51
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -16658,8 +16658,8 @@
    "id": "119-hr2175",
    "introduced": "2025-03-18",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "H.R. 2175",
    "number": 2175,
@@ -16669,13 +16669,13 @@
      "how": "uc"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "Salud O. Carbajal",
     "p": "D",
     "s": "CA-24"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2025-03-18",
     "t": "This bill designates the facility of the United States Postal Service located at 130 South Patterson Avenue in Santa Barbara, California, as the \"Brigadier General Frederick R. Lopez Post Office Building\".",
@@ -16795,7 +16795,7 @@
     ],
     "t": 95
    },
-   "fetched": "2026-12-30T16:12:23+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -17668,7 +17668,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -17679,8 +17679,8 @@
    "id": "119-hr2247",
    "introduced": "2025-03-21",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "H.R. 2247",
    "number": 2247,
@@ -17690,13 +17690,13 @@
      "how": "uc"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "Tim Burchett",
     "p": "R",
     "s": "TN-2"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2025-03-21",
     "t": "This bill allows a pilot to present a digital copy of certain certificates (e.g., an airman certificate or a medical certificate) when required to present such documentation by a Federal Aviation Administration (FAA) inspector.",
@@ -17995,7 +17995,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -18006,8 +18006,8 @@
    "id": "119-hr226",
    "introduced": "2025-01-07",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "H.R. 226",
    "number": 226,
@@ -18017,13 +18017,13 @@
      "how": "uc"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "Charles J. \"Chuck\" Fleischmann",
     "p": "R",
     "s": "TN-3"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2025-01-07",
     "t": "This bill takes specified lands and easements in Monroe County, Tennessee, into trust for the use and benefit of the Eastern Band of Cherokee Indians. These lands include the Sequoyah Museum, the Chota Memorial, the Tanasi Memorial, and land to provide support for these properties and cultural programs.",
@@ -18220,7 +18220,7 @@
     ],
     "t": 21
    },
-   "fetched": "2026-12-30T16:12:23+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -18535,7 +18535,7 @@
     ],
     "t": 42
    },
-   "fetched": "2026-12-30T16:12:23+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -19030,7 +19030,7 @@
     ],
     "t": 6
    },
-   "fetched": "2026-12-30T16:12:23+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -19499,7 +19499,7 @@
     ],
     "t": 3
    },
-   "fetched": "2026-12-30T16:12:23+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -19684,7 +19684,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-30T16:12:23+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -19819,7 +19819,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-30T16:12:23+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -19955,7 +19955,7 @@
     ],
     "t": 16
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -19966,8 +19966,8 @@
    "id": "119-hr2466",
    "introduced": "2025-03-27",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "H.R. 2466",
    "number": 2466,
@@ -19977,13 +19977,13 @@
      "how": "uc"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "Eric Sorensen",
     "p": "D",
     "s": "IL-17"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2025-03-27",
     "t": "This bill designates the facility of the United States Postal Service located at 5225 Harrison Avenue in Rockford, Illinois, as the \"Jay P. Larson Post Office Building\".",
@@ -20078,7 +20078,7 @@
     ],
     "t": 11
    },
-   "fetched": "2026-12-30T16:12:23+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -20220,7 +20220,7 @@
     ],
     "t": 2
    },
-   "fetched": "2026-12-22T16:09:22+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -20231,8 +20231,8 @@
    "id": "119-hr2480",
    "introduced": "2025-03-31",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "H.R. 2480",
    "number": 2480,
@@ -20242,13 +20242,13 @@
      "how": "uc"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "Greg Landsman",
     "p": "D",
     "s": "OH-1"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2025-03-31",
     "t": "This bill requires the SelectUSA program to solicit comments from state economic development organizations regarding federal efforts to increase foreign direct investment in semiconductor-related manufacturing and production.",
@@ -20811,7 +20811,7 @@
     ],
     "t": 5
    },
-   "fetched": "2026-12-30T16:12:23+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -20822,8 +20822,8 @@
    "id": "119-hr2493",
    "introduced": "2025-03-31",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "H.R. 2493",
    "number": 2493,
@@ -20833,13 +20833,13 @@
      "how": "voice"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "Earl L. \"Buddy\" Carter",
     "p": "R",
     "s": "GA-1"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2025-03-31",
     "t": "This bill reauthorizes through FY2030 grant programs administered by the Health Resources and Services Administration (HRSA) that provide funding to health care service providers and related entities in rural areas.",
@@ -20922,7 +20922,7 @@
     ],
     "t": 30
    },
-   "fetched": "2026-12-29T13:57:55+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -20996,7 +20996,7 @@
     {
      "ch": "S",
      "d": "2026-12-20",
-     "e": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6840)",
+     "e": "Passed Senate without amendment by Unanimous Consent.",
      "fn": "cg"
     },
     {
@@ -21260,7 +21260,7 @@
     ],
     "t": 7
    },
-   "fetched": "2026-12-30T16:12:23+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -22509,7 +22509,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -22520,8 +22520,8 @@
    "id": "119-hr2785",
    "introduced": "2025-04-09",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "H.R. 2785",
    "number": 2785,
@@ -22531,13 +22531,13 @@
      "how": "uc"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "Teresa Leger Fernandez",
     "p": "D",
     "s": "NM-3"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2025-04-09",
     "t": "This bill directs the Bureau of Land Management (BLM) and the Forest Service to enter a memorandum of understanding with the New Mexico Land Grant Council to describe existing processes that land grants-mercedes may use to obtain authorization for historical, traditional, or other uses of federal lands.",
@@ -23308,7 +23308,7 @@
     ],
     "t": 206
    },
-   "fetched": "2026-12-30T16:12:23+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -23402,7 +23402,7 @@
     ],
     "t": 6
    },
-   "fetched": "2026-12-30T16:12:23+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -23731,7 +23731,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -23742,8 +23742,8 @@
    "id": "119-hr2916",
    "introduced": "2025-04-14",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "H.R. 2916",
    "number": 2916,
@@ -23753,13 +23753,13 @@
      "how": "uc"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "Elise M. Stefanik",
     "p": "R",
     "s": "NY-21"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2025-04-14",
     "t": "The bill authorizes, ratifies, and confirms a specified settlement agreement entered into by the Saint Regis Mohawk Tribe (SRMT), the Mohawk Council of Akwesasne, the State of New York, Franklin and Saint Lawrence Counties in New York, the towns of Fort Covington and Bombay in New York, and the New York Power…",
@@ -23958,7 +23958,7 @@
     ],
     "t": 5
    },
-   "fetched": "2026-12-30T16:12:23+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -24618,7 +24618,7 @@
     ],
     "t": 5
    },
-   "fetched": "2026-12-30T16:12:23+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -24720,7 +24720,7 @@
     ],
     "t": 2
    },
-   "fetched": "2026-12-30T16:12:23+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -25370,7 +25370,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-30T16:12:23+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -25486,7 +25486,7 @@
     ],
     "t": 24
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -25497,8 +25497,8 @@
    "id": "119-hr323",
    "introduced": "2025-01-09",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "H.R. 323",
    "number": 323,
@@ -25508,13 +25508,13 @@
      "how": "uc"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "Claudia Tenney",
     "p": "R",
     "s": "NY-24"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2025-01-09",
     "t": "This bill designates the facility of the United States Postal Service located at 80 Prospect Street in Avon, New York, as the \"Officer Anthony Mazurkiewicz Memorial Post Office Building\".",
@@ -25819,7 +25819,7 @@
     ],
     "t": 5
    },
-   "fetched": "2026-12-25T16:51:16+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -26052,7 +26052,7 @@
     ],
     "t": 44
    },
-   "fetched": "2026-12-29T13:57:55+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -26121,7 +26121,7 @@
     {
      "ch": "S",
      "d": "2026-12-20",
-     "e": "Passed Senate without amendment by Voice Vote. (consideration: CR S6840)",
+     "e": "Passed Senate without amendment by Voice Vote.",
      "fn": "cg"
     },
     {
@@ -26269,7 +26269,7 @@
     ],
     "t": 12
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -26280,8 +26280,8 @@
    "id": "119-hr3350",
    "introduced": "2025-05-13",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "H.R. 3350",
    "number": 3350,
@@ -26291,13 +26291,13 @@
      "how": "uc"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "Young Kim",
     "p": "R",
     "s": "CA-40"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2025-05-13",
     "t": "This bill designates the facility of the United States Postal Service located at 340 East 1st Street in Tustin, California, as the \"Ursula Ellen Kennedy Post Office Building\".",
@@ -26384,7 +26384,7 @@
     ],
     "t": 3
    },
-   "fetched": "2026-12-30T16:12:23+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -26483,7 +26483,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-30T16:12:23+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -26580,7 +26580,7 @@
     ],
     "t": 4
    },
-   "fetched": "2026-12-30T16:12:23+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -26693,7 +26693,7 @@
     ],
     "t": 7
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -26704,8 +26704,8 @@
    "id": "119-hr3393",
    "introduced": "2025-05-14",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "H.R. 3393",
    "number": 3393,
@@ -26715,13 +26715,13 @@
      "how": "uc"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "Abraham J. Hamadeh",
     "p": "R",
     "s": "AZ-8"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2025-05-14",
     "t": "This bill designates the facility of the United States Postal Service located at 12208 North 19th Avenue in Phoenix, Arizona, as the \"Officer Zane T. Coolidge Post Office\".",
@@ -27566,7 +27566,7 @@
     ],
     "t": 18
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -27577,8 +27577,8 @@
    "id": "119-hr3491",
    "introduced": "2025-05-19",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "H.R. 3491",
    "number": 3491,
@@ -27588,13 +27588,13 @@
      "how": "uc"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "Diana DeGette",
     "p": "D",
     "s": "CO-1"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2026-07-02",
     "t": "This bill provides statutory authority for a program of the National Institutes of Health (NIH) that carries out research and training relating to Down syndrome, including with respect to co-occurring conditions and improving the quality of life of affected individuals.",
@@ -28737,7 +28737,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-30T16:12:23+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -28841,7 +28841,7 @@
     ],
     "t": 4
    },
-   "fetched": "2026-12-30T16:12:23+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -29329,7 +29329,7 @@
     ],
     "t": 3
    },
-   "fetched": "2026-12-30T16:12:23+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -29546,7 +29546,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-01T02:16:50+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -29907,7 +29907,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-30T16:12:23+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -30002,7 +30002,7 @@
     {
      "ch": "S",
      "d": "2026-12-18",
-     "e": "Passed Senate with amendments by Unanimous Consent. (consideration: CR S6758)",
+     "e": "Passed Senate with amendments by Unanimous Consent.",
      "fn": "cg"
     },
     {
@@ -31096,7 +31096,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-30T16:12:23+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -31398,7 +31398,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-30T16:12:23+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -31409,8 +31409,8 @@
    "id": "119-hr4284",
    "introduced": "2025-07-02",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "H.R. 4284",
    "number": 4284,
@@ -31420,13 +31420,13 @@
      "how": "uc"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "Teresa Leger Fernandez",
     "p": "D",
     "s": "NM-3"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2026-01-14",
     "t": "This bill authorizes the Forest Service to convey, without a payment or exchange in land, a cemetery to a state government, local government, Indian tribe, or certain community land grant that has a bona fide interest or historic claim to the cemetery.",
@@ -32475,7 +32475,7 @@
     ],
     "t": 313
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -32486,8 +32486,8 @@
    "id": "119-hr4382",
    "introduced": "2025-07-14",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "H.R. 4382",
    "number": 4382,
@@ -32497,13 +32497,13 @@
      "how": "uc"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "Brad Sherman",
     "p": "D",
     "s": "CA-32"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2025-07-14",
     "t": "This bill requires the Department of the Treasury to mint and issue coins in commemoration of the 2028 Olympic and Paralympic Games to be held in Los Angeles, California; and the 2034 Olympic and Paralympic Winter Games to be held in Salt Lake City, Utah.",
@@ -32615,7 +32615,7 @@
      "who": "Clay Higgins"
     }
    ],
-   "fetched": "2026-12-30T16:12:23+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "a": {
      "src": "Wikipedia",
@@ -32767,7 +32767,7 @@
     ],
     "t": 3
    },
-   "fetched": "2026-12-30T16:12:23+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -33000,7 +33000,7 @@
     ],
     "t": 2
    },
-   "fetched": "2026-12-30T16:12:23+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -33011,8 +33011,8 @@
    "id": "119-hr4463",
    "introduced": "2025-07-16",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "H.R. 4463",
    "number": 4463,
@@ -33022,13 +33022,13 @@
      "how": "uc"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "Ralph Norman",
     "p": "R",
     "s": "SC-5"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2026-04-02",
     "t": "This bill revises tribal membership requirements for the Catawba Indian Nation (a tribe in South Carolina).",
@@ -33225,7 +33225,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-29T13:57:55+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -33293,7 +33293,7 @@
     {
      "ch": "S",
      "d": "2026-12-20",
-     "e": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6840-6841)",
+     "e": "Passed Senate without amendment by Unanimous Consent.",
      "fn": "cg"
     },
     {
@@ -33586,7 +33586,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-29T13:57:55+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -33654,7 +33654,7 @@
     {
      "ch": "S",
      "d": "2026-12-20",
-     "e": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6840-6841)",
+     "e": "Passed Senate without amendment by Unanimous Consent.",
      "fn": "cg"
     },
     {
@@ -33876,7 +33876,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-29T13:57:55+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -33944,7 +33944,7 @@
     {
      "ch": "S",
      "d": "2026-12-20",
-     "e": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6840-6841)",
+     "e": "Passed Senate without amendment by Unanimous Consent.",
      "fn": "cg"
     },
     {
@@ -34088,7 +34088,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-30T16:12:23+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -34286,7 +34286,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-29T13:57:55+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -34354,7 +34354,7 @@
     {
      "ch": "S",
      "d": "2026-12-20",
-     "e": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6840-6841)",
+     "e": "Passed Senate without amendment by Unanimous Consent.",
      "fn": "cg"
     },
     {
@@ -34393,7 +34393,7 @@
     ],
     "t": 2
    },
-   "fetched": "2026-12-30T16:12:23+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -34508,7 +34508,7 @@
     ],
     "t": 13
    },
-   "fetched": "2026-12-30T16:12:23+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -34641,7 +34641,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-30T16:12:23+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -34753,7 +34753,7 @@
     ],
     "t": 17
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -34764,8 +34764,8 @@
    "id": "119-hr4635",
    "introduced": "2025-07-23",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "H.R. 4635",
    "number": 4635,
@@ -34775,13 +34775,13 @@
      "how": "uc"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "Shontel M. Brown",
     "p": "D",
     "s": "OH-11"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2025-07-23",
     "t": "This bill designates the facility of the United States Postal Service located at 890 East 152nd Street in Cleveland, Ohio, as the \"Technical Sergeant Alma Gladys Minter Post Office Building\".",
@@ -34880,7 +34880,7 @@
     ],
     "t": 19
    },
-   "fetched": "2026-12-30T16:12:23+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -35095,7 +35095,7 @@
     ],
     "t": 48
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -35106,8 +35106,8 @@
    "id": "119-hr4662",
    "introduced": "2025-07-23",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "H.R. 4662",
    "number": 4662,
@@ -35117,13 +35117,13 @@
      "how": "uc"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "Laura Friedman",
     "p": "D",
     "s": "CA-30"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2025-07-23",
     "t": "This bill designates the facility of the United States Postal Service located at 6444 San Fernando Road in Glendale, California, as the \"Paul Ignatius Post Office\".",
@@ -35439,7 +35439,7 @@
     ],
     "t": 3
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -35450,8 +35450,8 @@
    "id": "119-hr4707",
    "introduced": "2025-07-23",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "H.R. 4707",
    "number": 4707,
@@ -35461,13 +35461,13 @@
      "how": "uc"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "Mariannette Miller-Meeks",
     "p": "R",
     "s": "IA-1"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2025-07-23",
     "t": "This bill designates the facility of the United States Postal Service located at 1019 Avenue H in Fort Madison, Iowa, as the \"Martin L. Graber Post Office\".",
@@ -35911,7 +35911,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-30T16:12:23+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -36764,7 +36764,7 @@
     ],
     "t": 10
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -36775,8 +36775,8 @@
    "id": "119-hr5058",
    "introduced": "2025-08-26",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "H.R. 5058",
    "number": 5058,
@@ -36786,13 +36786,13 @@
      "how": "uc"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "Suhas Subramanyam",
     "p": "D",
     "s": "VA-10"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2025-08-26",
     "t": "This bill designates the facility of the United States Postal Service located at 46164 Westlake Drive in Sterling, Virginia, as the \"Firefighter Trevor Brown Post Office Building\".",
@@ -37547,7 +37547,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-29T13:57:55+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -37615,7 +37615,7 @@
     {
      "ch": "S",
      "d": "2026-12-20",
-     "e": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6840-6841)",
+     "e": "Passed Senate without amendment by Unanimous Consent.",
      "fn": "cg"
     },
     {
@@ -37652,7 +37652,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-29T13:57:55+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -37720,7 +37720,7 @@
     {
      "ch": "S",
      "d": "2026-12-20",
-     "e": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6840-6841)",
+     "e": "Passed Senate without amendment by Unanimous Consent.",
      "fn": "cg"
     },
     {
@@ -37763,7 +37763,7 @@
     ],
     "t": 5
    },
-   "fetched": "2026-12-30T16:12:23+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -38046,7 +38046,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-29T13:57:55+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -38114,7 +38114,7 @@
     {
      "ch": "S",
      "d": "2026-12-20",
-     "e": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6840-6841)",
+     "e": "Passed Senate without amendment by Unanimous Consent.",
      "fn": "cg"
     },
     {
@@ -38263,7 +38263,7 @@
     ],
     "t": 2
    },
-   "fetched": "2026-12-30T16:12:23+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -38576,7 +38576,7 @@
     ],
     "t": 158
    },
-   "fetched": "2026-12-30T16:12:23+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -39038,7 +39038,7 @@
     ],
     "t": 23
    },
-   "fetched": "2026-12-30T16:12:23+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -39415,7 +39415,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-30T16:12:23+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -39528,7 +39528,7 @@
     ],
     "t": 13
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -39539,8 +39539,8 @@
    "id": "119-hr5362",
    "introduced": "2025-09-15",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "H.R. 5362",
    "number": 5362,
@@ -39550,13 +39550,13 @@
      "how": "uc"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "Barry Loudermilk",
     "p": "R",
     "s": "GA-11"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2025-09-15",
     "t": "This bill designates the multispecialty clinic of the Department of Veterans Affairs in Marietta, Georgia, as the Colonel Michael H. Boyce Department of Veterans Affairs Multispecialty Clinic or the Colonel Michael H.",
@@ -39638,7 +39638,7 @@
     ],
     "t": 14
    },
-   "fetched": "2026-12-30T16:12:23+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -39843,7 +39843,7 @@
      "who": "Angus King"
     }
    ],
-   "fetched": "2026-12-30T16:12:23+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "a": {
      "src": "Washington Times",
@@ -40089,7 +40089,7 @@
     ],
     "t": 27
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -40100,8 +40100,8 @@
    "id": "119-hr5517",
    "introduced": "2025-09-19",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "H.R. 5517",
    "number": 5517,
@@ -40111,13 +40111,13 @@
      "how": "uc"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "Nicholas A. Langworthy",
     "p": "R",
     "s": "NY-23"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2025-09-19",
     "t": "This bill requires the Department of Homeland Security (DHS) to regularly perform a threat analysis of the northern U.S. border.",
@@ -40234,7 +40234,7 @@
     ],
     "t": 83
    },
-   "fetched": "2026-12-30T16:12:23+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -40590,7 +40590,7 @@
     ],
     "t": 51
    },
-   "fetched": "2026-12-29T13:57:55+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -40702,22 +40702,37 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
      "t": "Bill text, actions and cosponsors.",
      "u": "https://www.congress.gov/bill/119th-congress/house-bill/5682"
+    },
+    "veto": {
+     "src": "Congress.gov, all actions",
+     "t": "2026-12-30: Vetoed by President.",
+     "u": "https://www.congress.gov/bill/119th-congress/house-bill/5682/all-actions"
     }
    },
    "id": "119-hr5682",
    "introduced": "2025-10-03",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Vetoed by President."
    },
    "num": "H.R. 5682",
    "number": 5682,
+   "outcome": {
+    "by": "Donald Trump",
+    "d": "2026-12-30",
+    "fn": "veto",
+    "how": "vetoed",
+    "pp": "R",
+    "pres": "Donald Trump",
+    "v": "",
+    "where": "Vetoed"
+   },
    "passed": {
     "S": {
      "d": "2026-12-14",
@@ -40730,19 +40745,13 @@
     "p": "R",
     "s": "CA-48"
    },
-   "status": "passed1",
+   "status": "vetoed",
    "sum": {
     "d": "2026-04-02",
     "t": "This bill takes approximately 860 acres of land in Riverside County, California, into trust for the benefit of the Pechanga Band of Indians. The land is currently administered by the Bureau of Land Management.",
     "v": "Reported to House"
    },
    "timeline": [
-    {
-     "ch": "H",
-     "d": "2026-03-05",
-     "e": "Subcommittee on Indian and Insular Affairs Discharged",
-     "fn": "cg"
-    },
     {
      "ch": "H",
      "d": "2026-04-02",
@@ -40798,6 +40807,13 @@
      "d": "2026-12-18",
      "e": "Presented to President.",
      "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-12-30",
+     "e": "Vetoed by President.",
+     "fn": "cg",
+     "k": "kill"
     }
    ],
    "title": "To take certain land in the State of California into trust for the benefit of the Pechanga Band of Indians, and for other purposes.",
@@ -41128,7 +41144,7 @@
     ],
     "t": 16
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -41139,8 +41155,8 @@
    "id": "119-hr5773",
    "introduced": "2025-10-17",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "H.R. 5773",
    "number": 5773,
@@ -41150,13 +41166,13 @@
      "how": "uc"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "Raja Krishnamoorthi",
     "p": "D",
     "s": "IL-8"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2025-10-17",
     "t": "This bill designates the facility of the United States Postal Service at 1300 East Northwest Highway in Palatine, Illinois, as the \"Bernie Bluestein Post Office Building\".",
@@ -41242,7 +41258,7 @@
     ],
     "t": 7
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -41253,8 +41269,8 @@
    "id": "119-hr5831",
    "introduced": "2025-10-24",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "H.R. 5831",
    "number": 5831,
@@ -41264,13 +41280,13 @@
      "how": "uc"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "Tony Wied",
     "p": "R",
     "s": "WI-8"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2025-10-24",
     "t": "This bill designates the facility of the United States Postal Service located at 306 South Main Street in Waupaca, Wisconsin, as the \"Master Sergeant Melvin O. Handrich Post Office Building\".",
@@ -41556,7 +41572,7 @@
     ],
     "t": 11
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -41567,8 +41583,8 @@
    "id": "119-hr6007",
    "introduced": "2025-11-10",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "H.R. 6007",
    "number": 6007,
@@ -41578,13 +41594,13 @@
      "how": "uc"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "Josh Gottheimer",
     "p": "D",
     "s": "NJ-5"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2025-11-10",
     "t": "This bill designates the community-based outpatient clinic of the Department of Veterans Affairs in Newton, New Jersey, as the Anthony “Tony” J. Gallopo VA Clinic.",
@@ -41757,7 +41773,7 @@
     ],
     "t": 16
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -41768,8 +41784,8 @@
    "id": "119-hr6020",
    "introduced": "2025-11-12",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "H.R. 6020",
    "number": 6020,
@@ -41779,13 +41795,13 @@
      "how": "uc"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "Lauren Underwood",
     "p": "D",
     "s": "IL-14"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2025-11-12",
     "t": "This bill designates the facility of the United States Postal Service located at 14855 South Van Dyke Road in Plainfield, Illinois, as the \"Staff Sergeant Jose Dueñez Jr. Post Office Building\".",
@@ -42331,7 +42347,7 @@
     ],
     "t": 8
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -42342,8 +42358,8 @@
    "id": "119-hr6247",
    "introduced": "2025-11-21",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "H.R. 6247",
    "number": 6247,
@@ -42353,13 +42369,13 @@
      "how": "uc"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "Juan Ciscomani",
     "p": "R",
     "s": "AZ-6"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2025-11-21",
     "t": "This bill designates the facility of the United States Postal Service located at 13355 North Lon Adams Road in Marana, Arizona, as the \"Mayor Ed Honea Memorial Post Office\".",
@@ -42554,7 +42570,7 @@
     ],
     "t": 7
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -42565,8 +42581,8 @@
    "id": "119-hr6310",
    "introduced": "2025-11-25",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "H.R. 6310",
    "number": 6310,
@@ -42576,13 +42592,13 @@
      "how": "uc"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "Jamie Raskin",
     "p": "D",
     "s": "MD-8"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2025-11-25",
     "t": "This bill designates the facility of the United States Postal Service located at 3570 Olney Laytonsville Road in Olney, Maryland, as the \"Edward L. Ramsey Olney Post Office Building\".",
@@ -42668,7 +42684,7 @@
     ],
     "t": 10
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -42679,8 +42695,8 @@
    "id": "119-hr6317",
    "introduced": "2025-11-25",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "H.R. 6317",
    "number": 6317,
@@ -42690,13 +42706,13 @@
      "how": "uc"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "Robert J. Wittman",
     "p": "R",
     "s": "VA-1"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2025-11-25",
     "t": "This bill designates the facility of the United States Postal Service located at 12109 New Kent Highway in New Kent, Virginia, as the \"Patricia Paige Post Office\".",
@@ -43462,7 +43478,7 @@
     ],
     "t": 9
    },
-   "fetched": "2026-12-30T16:12:23+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -43473,8 +43489,8 @@
    "id": "119-hr6392",
    "introduced": "2025-12-03",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "H.R. 6392",
    "number": 6392,
@@ -43484,13 +43500,13 @@
      "how": "uc"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "Mark Harris",
     "p": "R",
     "s": "NC-8"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2026-02-10",
     "t": "This bill clarifies that students who complete their secondary education in a home school setting recognized under state law are high school graduates for purposes of eligibility for federal student aid.",
@@ -44642,7 +44658,7 @@
     ],
     "t": 8
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -44653,8 +44669,8 @@
    "id": "119-hr6808",
    "introduced": "2025-12-17",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "H.R. 6808",
    "number": 6808,
@@ -44664,13 +44680,13 @@
      "how": "uc"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "Andrew Ogles",
     "p": "R",
     "s": "TN-5"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2025-12-17",
     "t": "This bill designates the facility of the United States Postal Service located at 417 West 7th Street in Columbia, Tennessee, as the \"Pharmacist's Mate First Class John Harlan Willis Post Office Building\".",
@@ -44753,7 +44769,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-30T16:12:23+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -44764,8 +44780,8 @@
    "id": "119-hr6869",
    "introduced": "2025-12-18",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "H.R. 6869",
    "number": 6869,
@@ -44775,13 +44791,13 @@
      "how": "uc"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "Teresa Leger Fernandez",
     "p": "D",
     "s": "NM-3"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2025-12-18",
     "t": "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as introduced.",
@@ -45575,7 +45591,7 @@
     ],
     "t": 3
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -45586,8 +45602,8 @@
    "id": "119-hr6995",
    "introduced": "2026-01-09",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "H.R. 6995",
    "number": 6995,
@@ -45597,13 +45613,13 @@
      "how": "uc"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "Mike Ezell",
     "p": "R",
     "s": "MS-4"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2026-01-09",
     "t": "This bill designates the facility of the United States Postal Service located at 825 Highway 198 in Beaumont, Mississippi, as the \"Jeremy Malone Post Office\".",
@@ -45818,7 +45834,7 @@
     ],
     "t": 93
    },
-   "fetched": "2026-12-30T16:12:23+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -46077,7 +46093,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-23T15:59:09+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -47265,7 +47281,7 @@
     ],
     "t": 10
    },
-   "fetched": "2026-12-29T13:57:55+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -47372,7 +47388,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-30T16:12:23+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -47596,7 +47612,7 @@
     ],
     "t": 9
    },
-   "fetched": "2026-12-30T16:12:23+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -47695,7 +47711,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-30T16:12:23+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -47930,7 +47946,7 @@
     ],
     "t": 87
    },
-   "fetched": "2026-12-30T16:12:23+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -48057,7 +48073,7 @@
     ],
     "t": 6
    },
-   "fetched": "2026-12-30T16:12:23+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -48068,8 +48084,8 @@
    "id": "119-hr7618",
    "introduced": "2026-02-20",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "H.R. 7618",
    "number": 7618,
@@ -48079,13 +48095,13 @@
      "how": "uc"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "Jennifer A. Kiggans",
     "p": "R",
     "s": "VA-2"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2026-05-20",
     "t": "This bill extends through FY2036 three National Park Service (NPS) grant programs that preserve U.S. battlefields and requires the NPS to study additional sites for potential preservation.",
@@ -48281,7 +48297,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-30T16:12:23+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -48789,7 +48805,7 @@
     ],
     "t": 14
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -48800,8 +48816,8 @@
    "id": "119-hr7809",
    "introduced": "2026-03-04",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "H.R. 7809",
    "number": 7809,
@@ -48811,13 +48827,13 @@
      "how": "uc"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "David J. Taylor",
     "p": "R",
     "s": "OH-2"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2026-03-04",
     "t": "This bill designates the facility of the United States Postal Service located at 201 East Grant Avenue in Georgetown, Ohio, as the \"Ulysses S. Grant Post Office Building\".",
@@ -49367,7 +49383,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -49378,8 +49394,8 @@
    "id": "119-hr7934",
    "introduced": "2026-03-16",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "H.R. 7934",
    "number": 7934,
@@ -49389,13 +49405,13 @@
      "how": "uc"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "Gary J. Palmer",
     "p": "R",
     "s": "AL-6"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2026-03-16",
     "t": "This bill requires federal agencies to publish a searchable, online database of information about certain settlement agreements entered into by the agency.",
@@ -49480,7 +49496,7 @@
     ],
     "t": 15
    },
-   "fetched": "2026-12-23T16:09:26+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -49491,8 +49507,8 @@
    "id": "119-hr7954",
    "introduced": "2026-03-17",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "H.R. 7954",
    "number": 7954,
@@ -49502,13 +49518,13 @@
      "how": "uc"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "Jeff Hurd",
     "p": "R",
     "s": "CO-3"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2026-10-29",
     "t": "This bill directs the Department of the Interior to work with Indian Tribes and tribal organizations to develop and promote tribal ownership and management of buffalo and buffalo habitat on Indian lands.",
@@ -50427,7 +50443,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-30T16:12:23+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -50631,7 +50647,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-30T16:12:23+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -51425,7 +51441,7 @@
     ],
     "t": 17
    },
-   "fetched": "2026-12-23T16:09:26+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -52002,7 +52018,7 @@
     ],
     "t": 3
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -52013,8 +52029,8 @@
    "id": "119-hr8463",
    "introduced": "2026-04-23",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "H.R. 8463",
    "number": 8463,
@@ -52028,13 +52044,13 @@
      "how": "uc"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "James Comer",
     "p": "R",
     "s": "KY-1"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2026-12-04",
     "t": "This bill expands the Do Not Pay system and related efforts to identify, prevent, and recover improper payments of federal funds (e.g., overpayments, underpayments, and payments to ineligible recipients). The bill also establishes security protections related to the use of federal payment systems.",
@@ -52121,7 +52137,7 @@
     ],
     "t": 2
    },
-   "fetched": "2026-12-30T16:12:23+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -53170,7 +53186,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -53181,8 +53197,8 @@
    "id": "119-hr8658",
    "introduced": "2026-05-04",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "H.R. 8658",
    "number": 8658,
@@ -53192,13 +53208,13 @@
      "how": "uc"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "Mike Kennedy",
     "p": "R",
     "s": "UT-3"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2026-05-04",
     "t": "This bill extends from 72 hours to not less than 15 days the time period to notify the Purchased/Referred Care (PRC) program of emergency medical care received from a non-Indian Health Service (IHS) medical provider or at a non-IHS medical facility.",
@@ -53684,7 +53700,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-30T16:12:23+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -54017,7 +54033,7 @@
     ],
     "t": 14
    },
-   "fetched": "2026-12-30T16:12:23+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -54118,7 +54134,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-30T16:12:23+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -54840,7 +54856,7 @@
     ],
     "t": 3
    },
-   "fetched": "2026-12-30T16:12:23+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -55148,7 +55164,7 @@
     ],
     "t": 7
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -55159,8 +55175,8 @@
    "id": "119-hr9327",
    "introduced": "2026-06-18",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "H.R. 9327",
    "number": 9327,
@@ -55170,13 +55186,13 @@
      "how": "uc"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "David P. Joyce",
     "p": "R",
     "s": "OH-14"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2026-06-18",
     "t": "This bill requires U.S. Customs and Border Protection (CBP) to establish a pilot program to adopt dogs from local animal shelters to be trained as support dogs for CBP’s Support Canine Program.",
@@ -55507,7 +55523,7 @@
     ],
     "t": 11
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -55518,8 +55534,8 @@
    "id": "119-hr9416",
    "introduced": "2026-06-24",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "H.R. 9416",
    "number": 9416,
@@ -55529,13 +55545,13 @@
      "how": "uc"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "Austin Scott",
     "p": "R",
     "s": "GA-8"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2026-12-10",
     "t": "This bill redesignates the Ocmulgee Mounds National Historical Park in Georgia as the Ocmulgee Mounds National Park. Additionally, the bill provides for land to be taken into trust for the benefit of the Muscogee (Creek) Nation.",
@@ -55765,7 +55781,7 @@
     ],
     "t": 109
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -55776,8 +55792,8 @@
    "id": "119-hr9489",
    "introduced": "2026-06-25",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "H.R. 9489",
    "number": 9489,
@@ -55787,13 +55803,13 @@
      "how": "uc"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "Mike Thompson",
     "p": "D",
     "s": "CA-4"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2026-12-09",
     "t": "This bill extends the period of time by which a military death gratuity or Servicemembers’ Group Life Insurance (SGLI) payment may be contributed to a Roth individual retirement account (Roth IRA) or Coverdell education savings account from one year to three years.",
@@ -56323,7 +56339,7 @@
     ],
     "t": 12
    },
-   "fetched": "2026-12-29T14:06:02+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -56514,7 +56530,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-29T14:06:02+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -56603,7 +56619,7 @@
     {
      "ch": "S",
      "d": "2026-12-20",
-     "e": "Passed Senate with an amendment by Unanimous Consent. (consideration: CR S6853)",
+     "e": "Passed Senate with an amendment by Unanimous Consent.",
      "fn": "cg"
     },
     {
@@ -56741,7 +56757,7 @@
     ],
     "t": 8
    },
-   "fetched": "2026-12-30T16:12:23+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -58306,7 +58322,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-24T16:50:57+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -58317,8 +58333,8 @@
    "id": "119-s1051",
    "introduced": "2025-03-13",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "S. 1051",
    "number": 1051,
@@ -58328,13 +58344,13 @@
      "how": "uc"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "James Lankford",
     "p": "R",
     "s": "OK"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2025-05-22",
     "t": "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as passed by the Senate.",
@@ -58420,7 +58436,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-22T16:19:55+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -58570,7 +58586,7 @@
     ],
     "t": 9
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -58581,8 +58597,8 @@
    "id": "119-s1092",
    "introduced": "2025-03-24",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "S. 1092",
    "number": 1092,
@@ -58592,13 +58608,13 @@
      "how": "uc"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "Jeff Merkley",
     "p": "D",
     "s": "OR"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2026-03-22",
     "t": "This bill requires entities responsible for the labeling or retail packaging of certain premoistened, nonwoven wipes (e.g., baby wipes, cleaning wipes, or personal care wipes) to label such products with the phrase Do Not Flush and accompanying symbol as depicted under specified industry guidelines.",
@@ -58678,7 +58694,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -58689,8 +58705,8 @@
    "id": "119-s1112",
    "introduced": "2025-03-25",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "S. 1112",
    "number": 1112,
@@ -58700,13 +58716,13 @@
      "how": "voice"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "John Cornyn",
     "p": "R",
     "s": "TX"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2025-06-19",
     "t": "This bill authorizes the Department of the Interior to acquire, by donation or exchange, approximately 6,100 acres of land or interests in land generally identified as Tracts to Include in Boundary on the map titled Big Bend National Park, Proposed Boundary Adjustment and dated November 2022.",
@@ -58779,7 +58795,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-21T18:12:50+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -58790,8 +58806,8 @@
    "id": "119-s1135",
    "introduced": "2025-03-26",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "S. 1135",
    "number": 1135,
@@ -58801,13 +58817,13 @@
      "how": "uc"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "John R. Curtis",
     "p": "R",
     "s": "UT"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2026-11-19",
     "t": "This bill requires the Forest Service to study the feasibility of designating the Bonneville Shoreline Trail as a national scenic trail. The trail extends approximately 280 miles along the shoreline of Lake Bonneville from the Idaho-Utah border to Nephi, Utah.",
@@ -58892,7 +58908,7 @@
     ],
     "t": 7
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -58903,8 +58919,8 @@
    "id": "119-s1157",
    "introduced": "2025-03-26",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "S. 1157",
    "number": 1157,
@@ -58914,13 +58930,13 @@
      "how": "uc"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "Tina Smith",
     "p": "D",
     "s": "MN"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2026-06-08",
     "t": "This bill requires the Department of Health and Human Services (HHS) to conduct an interagency review and, as necessary, update federal activities related to lung cancer research, prevention, diagnosis, and treatment with respect to women and certain other populations (e.g., individuals aged 50-80 with a history of…",
@@ -58999,7 +59015,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-30T16:12:23+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -59123,7 +59139,7 @@
     ],
     "t": 20
    },
-   "fetched": "2026-12-12T04:15:37+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -59247,7 +59263,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-30T16:12:23+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -59258,8 +59274,8 @@
    "id": "119-s1353",
    "introduced": "2025-04-08",
    "latest": {
-    "actionDate": "2026-12-21",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "S. 1353",
    "number": 1353,
@@ -59271,13 +59287,13 @@
      "v": "73–25"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "Lisa Murkowski",
     "p": "R",
     "s": "AK"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2025-04-08",
     "t": "This bill extends through September 30, 2032, the authority to modify the Second Division Memorial located in President’s Park in the District of Columbia.",
@@ -59364,7 +59380,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -59375,8 +59391,8 @@
    "id": "119-s1377",
    "introduced": "2025-04-09",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "S. 1377",
    "number": 1377,
@@ -59386,13 +59402,13 @@
      "how": "uc"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "John Hoeven",
     "p": "R",
     "s": "ND"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2026-06-11",
     "t": "This bill directs the Department of the Interior to maintain a genetically diverse herd of horses, with a population of no fewer than 150 horses, in the South Unit of Theodore Roosevelt National Park in North Dakota.",
@@ -59756,7 +59772,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -59767,8 +59783,8 @@
    "id": "119-s1510",
    "introduced": "2025-04-29",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "S. 1510",
    "number": 1510,
@@ -59778,13 +59794,13 @@
      "how": "uc"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "Ted Cruz",
     "p": "R",
     "s": "TX"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2025-12-15",
     "t": "This bill extends for four additional years the authority of the Civil Rights Cold Case Records Review Board, which oversees the review and release of government-held records related to unsolved civil rights cases from 1940 to 1979.",
@@ -59857,7 +59873,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-30T16:12:23+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -60486,7 +60502,7 @@
     ],
     "t": 6
    },
-   "fetched": "2026-12-30T16:12:23+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -60497,8 +60513,8 @@
    "id": "119-s1744",
    "introduced": "2025-05-13",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "S. 1744",
    "number": 1744,
@@ -60508,13 +60524,13 @@
      "how": "uc"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "Pete Ricketts",
     "p": "R",
     "s": "NE"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2025-12-11",
     "t": "This bill modifies certification and reporting requirements under the Arms Export Control Act to include Taiwan among the countries with shorter certification and reporting periods related to the transfer or purchase of certain defense products.",
@@ -60596,7 +60612,7 @@
     ],
     "t": 5
    },
-   "fetched": "2026-12-23T16:09:26+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -60607,8 +60623,8 @@
    "id": "119-s1759",
    "introduced": "2025-05-14",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "S. 1759",
    "number": 1759,
@@ -60618,13 +60634,13 @@
      "how": "uc"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "Ted Budd",
     "p": "R",
     "s": "NC"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2026-12-10",
     "t": "This bill directs the Federal Aviation Administration (FAA) to allow civil aircraft to operate at supersonic speeds (i.e., faster than the speed of sound) under certain conditions. Specifically, the FAA must issue a final rule creating a noise-based certification standard for the operation of civil supersonic aircraft.",
@@ -60861,7 +60877,7 @@
     ],
     "t": 4
    },
-   "fetched": "2026-12-21T18:12:50+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -60872,8 +60888,8 @@
    "id": "119-s1939",
    "introduced": "2025-06-04",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "S. 1939",
    "number": 1939,
@@ -60883,13 +60899,13 @@
      "how": "uc"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "Raphael G. Warnock",
     "p": "D",
     "s": "GA"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2026-12-09",
     "t": "This bill provides civil and criminal liability protections for the donation of pet food and pet supplies to nonprofit organizations (e.g., animal shelters), states, or local governments.",
@@ -61100,7 +61116,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-30T16:12:23+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -61522,7 +61538,7 @@
     ],
     "t": 16
    },
-   "fetched": "2026-12-30T16:12:23+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -61657,7 +61673,7 @@
     ],
     "t": 2
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -61668,8 +61684,8 @@
    "id": "119-s2245",
    "introduced": "2025-07-10",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "S. 2245",
    "number": 2245,
@@ -61679,13 +61695,13 @@
      "how": "uc"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "Tammy Baldwin",
     "p": "D",
     "s": "WI"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2026-02-26",
     "t": "This bill reauthorizes through FY2030 the Digital Coast program managed by the National Oceanic and Atmospheric Administration (NOAA) and makes other changes to the program. Through the program, NOAA administers a digital platform with data, tools, training, and other information to support coastal management needs.",
@@ -61765,7 +61781,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-21T18:12:50+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -61776,8 +61792,8 @@
    "id": "119-s2273",
    "introduced": "2025-07-14",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "S. 2273",
    "number": 2273,
@@ -61787,13 +61803,13 @@
      "how": "uc"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "Cynthia M. Lummis",
     "p": "R",
     "s": "WY"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2026-10-01",
     "t": "This bill provides Wyoming with more flexibility to invest the principal of its permanent school fund by allowing the state to use earnings generated from investment of the fund rather than only interest.",
@@ -61999,7 +62015,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-30T16:12:23+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -62119,7 +62135,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -62130,8 +62146,8 @@
    "id": "119-s2339",
    "introduced": "2025-07-17",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "S. 2339",
    "number": 2339,
@@ -62141,13 +62157,13 @@
      "how": "uc"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "Amy Klobuchar",
     "p": "D",
     "s": "MN"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2026-09-28",
     "t": "This bill reauthorizes through FY2031 programs relating to young women’s awareness of breast health and breast cancer, which are administered by the Centers for Disease Control and Prevention.",
@@ -62537,7 +62553,7 @@
     ],
     "t": 23
    },
-   "fetched": "2026-12-30T16:12:23+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -62947,7 +62963,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-30T16:12:23+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -62958,8 +62974,8 @@
    "id": "119-s2437",
    "introduced": "2025-07-24",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "S. 2437",
    "number": 2437,
@@ -62969,13 +62985,13 @@
      "how": "uc"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "John W. Hickenlooper",
     "p": "D",
     "s": "CO"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2026-10-01",
     "t": "This bill reauthorizes through FY2031 and modifies the Snow Water Supply Forecasting Program of the Bureau of Reclamation. Under the existing program, Reclamation implements activities to improve snowpack measurements used for water supply forecasts in certain western states.",
@@ -63052,7 +63068,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-30T16:12:23+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -63288,7 +63304,7 @@
     ],
     "t": 15
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -63299,8 +63315,8 @@
    "id": "119-s252",
    "introduced": "2025-01-24",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "S. 252",
    "number": 252,
@@ -63310,13 +63326,13 @@
      "how": "uc"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "Ron Johnson",
     "p": "R",
     "s": "WI"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2026-12-10",
     "t": "This bill establishes requirements concerning the posting of agency guidance documents.",
@@ -63535,7 +63551,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -63546,8 +63562,8 @@
    "id": "119-s2563",
    "introduced": "2025-07-31",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "S. 2563",
    "number": 2563,
@@ -63557,13 +63573,13 @@
      "how": "uc"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "Todd Young",
     "p": "R",
     "s": "IN"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2026-03-22",
     "t": "This bill requires the Department of Commerce and the Government Accountability Office to review and report on the global competitiveness of the United States in attracting foreign direct investment from responsible private sector entities based in trusted countries.",
@@ -63900,7 +63916,7 @@
     ],
     "t": 3
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -63911,8 +63927,8 @@
    "id": "119-s2666",
    "introduced": "2025-08-01",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "S. 2666",
    "number": 2666,
@@ -63922,13 +63938,13 @@
      "how": "uc"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "Ted Budd",
     "p": "R",
     "s": "NC"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2026-08-03",
     "t": "This bill modifies and expands certain Federal Communications Commission (FCC) programs targeting illegal robocalls and creates a task force to advise the federal government on foreign robocalls.",
@@ -64008,7 +64024,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -64019,8 +64035,8 @@
    "id": "119-s2682",
    "introduced": "2025-08-02",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "S. 2682",
    "number": 2682,
@@ -64030,13 +64046,13 @@
      "how": "uc"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "Richard Blumenthal",
     "p": "D",
     "s": "CT"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2025-08-02",
     "t": "This bill designates the medical center of the Department of Veterans Affairs in West Haven, Connecticut, as the Captain Paul W. “Bud” Bucha Department of Veterans Affairs Medical Center or the Captain Paul W. “Bud” Bucha VA Medical Center.",
@@ -64242,7 +64258,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -64253,8 +64269,8 @@
    "id": "119-s2754",
    "introduced": "2025-09-10",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "S. 2754",
    "number": 2754,
@@ -64264,13 +64280,13 @@
      "how": "uc"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "Michael F. Bennet",
     "p": "D",
     "s": "CO"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2026-09-30",
     "t": "This bill directs the Forest Service to convey specified property and water rights in Ouray County, Colorado, to the City of Ouray, Colorado, for use as open space for recreational activities (such as fishing) at no cost to the public.",
@@ -64927,7 +64943,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-30T16:12:23+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -65177,7 +65193,7 @@
     ],
     "t": 5
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -65188,8 +65204,8 @@
    "id": "119-s2887",
    "introduced": "2025-09-18",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "S. 2887",
    "number": 2887,
@@ -65199,13 +65215,13 @@
      "how": "uc"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "Ted Cruz",
     "p": "R",
     "s": "TX"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2026-11-12",
     "t": "This bill designates a trail of approximately 2,400 miles extending from Chicago, Illinois, to Santa Monica, California, as the Route 66 National Historic Trail. The trail must be administered by the Department of the Interior in a manner that respects and maintains its idiosyncratic nature.",
@@ -65286,7 +65302,7 @@
     ],
     "t": 3
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -65297,8 +65313,8 @@
    "id": "119-s289",
    "introduced": "2025-01-29",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "S. 289",
    "number": 289,
@@ -65308,13 +65324,13 @@
      "how": "voice"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "Tammy Duckworth",
     "p": "D",
     "s": "IL"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2026-08-03",
     "t": "This bill makes a consumer product with a concentration of sodium nitrite of 10% or greater a banned hazardous product. The restriction does not apply to specified drugs, medical devices, cosmetics, or food products.",
@@ -65394,7 +65410,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-21T18:12:50+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -65405,8 +65421,8 @@
    "id": "119-s2933",
    "introduced": "2025-09-29",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "S. 2933",
    "number": 2933,
@@ -65416,13 +65432,13 @@
      "how": "uc"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "James C. Justice",
     "p": "R",
     "s": "WV"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2026-09-23",
     "t": "This bill redesignates a playground in the New River Gorge National Park and Preserve in West Virginia as the Hearts of Gold Playground: In Honor of West Virginia Children and Families Impacted by Childhood Cancer.",
@@ -65501,7 +65517,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -65512,8 +65528,8 @@
    "id": "119-s2934",
    "introduced": "2025-09-29",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "S. 2934",
    "number": 2934,
@@ -65523,13 +65539,13 @@
      "how": "uc"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "John Cornyn",
     "p": "R",
     "s": "TX"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2026-04-28",
     "t": "This bill generally prohibits private parties from filing civil claims in federal or state court to enforce certain judgments or arbitration awards issued by foreign courts.",
@@ -65608,22 +65624,37 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-24T16:50:57+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
      "t": "Bill text, actions and cosponsors.",
      "u": "https://www.congress.gov/bill/119th-congress/senate-bill/296"
+    },
+    "veto": {
+     "src": "Congress.gov, all actions",
+     "t": "2026-12-30: Vetoed by President.",
+     "u": "https://www.congress.gov/bill/119th-congress/senate-bill/296/all-actions"
     }
    },
    "id": "119-s296",
    "introduced": "2025-01-29",
    "latest": {
-    "actionDate": "2026-12-22",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Vetoed by President."
    },
    "num": "S. 296",
    "number": 296,
+   "outcome": {
+    "by": "Donald Trump",
+    "d": "2026-12-30",
+    "fn": "veto",
+    "how": "vetoed",
+    "pp": "R",
+    "pres": "Donald Trump",
+    "v": "",
+    "where": "Vetoed"
+   },
    "passed": {
     "S": {
      "d": "2026-12-16",
@@ -65636,7 +65667,7 @@
     "p": "D",
     "s": "CO"
    },
-   "status": "passed1",
+   "status": "vetoed",
    "sum": {
     "d": "2025-01-29",
     "t": "This bill reduces payments that communities within the Arkansas River Valley must pay to the Bureau of Reclamation for the construction of the Arkansas Valley Conduit, a pipeline in Colorado for delivering water from the Pueblo Reservoir to such communities.",
@@ -65690,6 +65721,13 @@
      "d": "2026-12-22",
      "e": "Presented to President.",
      "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-12-30",
+     "e": "Vetoed by President.",
+     "fn": "cg",
+     "k": "kill"
     }
    ],
    "title": "Finish the Arkansas Valley Conduit Act",
@@ -65961,7 +65999,7 @@
     ],
     "t": 2
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -65972,8 +66010,8 @@
    "id": "119-s3175",
    "introduced": "2025-11-18",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "S. 3175",
    "number": 3175,
@@ -65983,13 +66021,13 @@
      "how": "uc"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "James Lankford",
     "p": "R",
     "s": "OK"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2026-12-07",
     "t": "This bill requires the U.S. Postal Service (USPS) to establish and make public a process for considering requests from state, local, and tribal (SLT) governments to modify ZIP code coverage areas by establishing new ZIP codes or changing existing ZIP code boundaries.",
@@ -66201,7 +66239,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-21T18:12:50+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -66212,8 +66250,8 @@
    "id": "119-s3219",
    "introduced": "2025-11-19",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "S. 3219",
    "number": 3219,
@@ -66223,13 +66261,13 @@
      "how": "uc"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "Martin Heinrich",
     "p": "D",
     "s": "NM"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2026-09-29",
     "t": "This bill takes three tracts of specified federal land (approximately 9.89 acres) in Albuquerque, New Mexico, into trust for the benefit of the 19 Pueblos of New Mexico.",
@@ -66333,7 +66371,7 @@
     ],
     "t": 33
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -66344,8 +66382,8 @@
    "id": "119-s3257",
    "introduced": "2025-11-20",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "S. 3257",
    "number": 3257,
@@ -66355,13 +66393,13 @@
      "how": "uc"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "John Hoeven",
     "p": "R",
     "s": "ND"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2026-09-24",
     "t": "This bill requires the Federal Aviation Administration (FAA) to review and update its regulations and policies on mental health for pilots and air traffic controllers.",
@@ -66454,7 +66492,7 @@
     ],
     "t": 14
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -66465,8 +66503,8 @@
    "id": "119-s3258",
    "introduced": "2025-11-20",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "S. 3258",
    "number": 3258,
@@ -66476,13 +66514,13 @@
      "how": "uc"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "Tammy Duckworth",
     "p": "D",
     "s": "IL"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2026-09-24",
     "t": "This bill directs the Federal Aviation Administration (FAA) to compile, publish, and annually update a list of medications that may be safely prescribed to or purchased over the counter by pilots and air traffic controllers for the purposes of issuing a medical certification or medical clearance.",
@@ -66570,7 +66608,7 @@
     ],
     "t": 10
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -66581,8 +66619,8 @@
    "id": "119-s3296",
    "introduced": "2025-12-02",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "S. 3296",
    "number": 3296,
@@ -66592,13 +66630,13 @@
      "how": "uc"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "Susan M. Collins",
     "p": "R",
     "s": "ME"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2026-09-14",
     "t": "This bill expands the role of nurse practitioners and physician assistants in providing services to injured federal workers under the federal workers' compensation program.",
@@ -66700,7 +66738,7 @@
     ],
     "t": 31
    },
-   "fetched": "2026-12-30T16:12:23+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -66843,7 +66881,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -66854,8 +66892,8 @@
    "id": "119-s3321",
    "introduced": "2025-12-03",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "S. 3321",
    "number": 3321,
@@ -66865,13 +66903,13 @@
      "how": "voice"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "Joni Ernst",
     "p": "R",
     "s": "IA"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2026-11-19",
     "t": "This bill eliminates a limitation on the amount of leave that spouses working for the same employer or caring for a servicemember may access under the Family and Medical Leave Act (FMLA).",
@@ -66984,7 +67022,7 @@
      "who": "Dan Sullivan"
     }
    ],
-   "fetched": "2026-12-30T16:12:23+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "a": {
      "src": "Senate Democrats floor wrap-up",
@@ -67080,7 +67118,7 @@
      "who": "Rand Paul"
     }
    ],
-   "fetched": "2026-12-30T16:12:23+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "a": {
      "src": "Senate Democrats floor wrap-up",
@@ -67768,7 +67806,7 @@
     ],
     "t": 2
    },
-   "fetched": "2026-12-30T16:12:23+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -67779,8 +67817,8 @@
    "id": "119-s3798",
    "introduced": "2026-02-05",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "S. 3798",
    "number": 3798,
@@ -67790,13 +67828,13 @@
      "how": "voice"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "Ted Cruz",
     "p": "R",
     "s": "TX"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2026-09-30",
     "t": "This bill establishes new federal criminal offenses for robberies involving automated teller machines (ATMs), including stand-alone ATMs. Specifically, the bill prohibits the robbery or attempted robbery of a person who is using or servicing an ATM.",
@@ -67880,7 +67918,7 @@
     ],
     "t": 7
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -67891,8 +67929,8 @@
    "id": "119-s380",
    "introduced": "2025-02-04",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "S. 380",
    "number": 380,
@@ -67902,13 +67940,13 @@
      "how": "uc"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "Margaret Wood Hassan",
     "p": "D",
     "s": "NH"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2026-12-10",
     "t": "This bill reauthorizes through FY2032 and revises grant programs to improve maternal and infant health outcomes and obstetric emergency readiness in rural or medically underserved areas.",
@@ -67987,7 +68025,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -67998,8 +68036,8 @@
    "id": "119-s388",
    "introduced": "2025-02-04",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "S. 388",
    "number": 388,
@@ -68009,13 +68047,13 @@
      "how": "uc"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "John Cornyn",
     "p": "R",
     "s": "TX"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2026-12-03",
     "t": "This bill allows state and local governments to apply a previous version of building codes when using predisaster hazard mitigation assistance to carry out building code activities.",
@@ -68107,7 +68145,7 @@
     ],
     "t": 14
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -68118,8 +68156,8 @@
    "id": "119-s3897",
    "introduced": "2026-02-24",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "S. 3897",
    "number": 3897,
@@ -68129,13 +68167,13 @@
      "how": "uc"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "Kirsten E. Gillibrand",
     "p": "D",
     "s": "NY"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2026-08-07",
     "t": "This bill establishes processing timelines and expands claims assistance, outreach, and reporting requirements pertaining to claims for benefits under the Public Safety Officers' Benefits (PSOB) program.",
@@ -68226,7 +68264,7 @@
     ],
     "t": 11
    },
-   "fetched": "2026-12-30T16:12:23+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -68470,7 +68508,7 @@
     ],
     "t": 11
    },
-   "fetched": "2026-12-30T16:12:23+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -68481,8 +68519,8 @@
    "id": "119-s4009",
    "introduced": "2026-03-05",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "S. 4009",
    "number": 4009,
@@ -68492,13 +68530,13 @@
      "how": "uc"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "Ted Cruz",
     "p": "R",
     "s": "TX"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2026-09-29",
     "t": "This bill requires the President to impose visa- and property-blocking sanctions on foreign persons who knowingly and directly engage in or facilitate forced organ harvesting in China.",
@@ -68941,7 +68979,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-24T16:50:57+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -68952,8 +68990,8 @@
    "id": "119-s432",
    "introduced": "2025-02-05",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "S. 432",
    "number": 432,
@@ -68963,13 +69001,13 @@
      "how": "uc"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "Kirsten E. Gillibrand",
     "p": "D",
     "s": "NY"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2026-12-10",
     "t": "This bill establishes the Fort Ontario Holocaust Refugee Shelter National Historical Park in New York, contingent on the acquisition of sufficient land by the Department of the Interior. The park is established to preserve and interpret the stories of World War II refugees housed at Fort Ontario.",
@@ -69139,7 +69177,7 @@
     ],
     "t": 14
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -69150,8 +69188,8 @@
    "id": "119-s4394",
    "introduced": "2026-04-27",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "S. 4394",
    "number": 4394,
@@ -69161,13 +69199,13 @@
      "how": "voice"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "John Cornyn",
     "p": "R",
     "s": "TX"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2026-06-10",
     "t": "This bill directs the Department of Justice (DOJ) to develop training curricula or identify existing training curricula for command-level personnel related to leadership and strategic thinking, critical incident response and management, risk management, officer wellness, data analysis and data-driven policing tactics…",
@@ -69279,7 +69317,7 @@
     ],
     "t": 42
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -69290,8 +69328,8 @@
    "id": "119-s4395",
    "introduced": "2026-04-27",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "S. 4395",
    "number": 4395,
@@ -69301,13 +69339,13 @@
      "how": "uc"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "David McCormick",
     "p": "R",
     "s": "PA"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2026-09-28",
     "t": "This bill reauthorizes the Terrorism Risk Insurance Program through 2034. The program covers a portion of the losses incurred by private insurers for property and casualty insurance coverage for terrorism risk.",
@@ -69398,7 +69436,7 @@
     ],
     "t": 16
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -69409,8 +69447,8 @@
    "id": "119-s4460",
    "introduced": "2026-04-30",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "S. 4460",
    "number": 4460,
@@ -69420,13 +69458,13 @@
      "how": "uc"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "Chuck Grassley",
     "p": "R",
     "s": "IA"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2026-04-30",
     "t": "This bill extends the Rural Community Hospital Demonstration Program for an additional five years. The program tests the feasibility of cost-based reimbursement under Medicare for small rural hospitals that are too large to qualify for special payment as critical access hospitals.",
@@ -69749,7 +69787,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -69760,8 +69798,8 @@
    "id": "119-s4631",
    "introduced": "2026-05-21",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "S. 4631",
    "number": 4631,
@@ -69771,13 +69809,13 @@
      "how": "uc"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "Gary C. Peters",
     "p": "D",
     "s": "MI"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2026-12-02",
     "t": "This bill expands whistleblower protections for employees of federal contractors and grant recipients to include the act of refusing to obey an unlawful order and to apply these protections to other governmental employees.",
@@ -69864,7 +69902,7 @@
     ],
     "t": 9
    },
-   "fetched": "2026-12-30T16:12:23+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -69989,7 +70027,7 @@
     "st": [],
     "t": 0
    },
-   "fetched": "2026-12-30T16:12:23+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -70001,7 +70039,7 @@
    "introduced": "2026-06-15",
    "latest": {
     "actionDate": "2026-12-20",
-    "text": "Motion by Senator Thune to reconsider the vote by which cloture was not invoked on the motion to proceed to the measure (Record Vote No. 195) agreed to in Senate by Voice Vote. (CR S6814)"
+    "text": "Upon reconsideration, cloture on the motion to proceed to the measure not invoked in Senate by Yea-Nay Vote. 56 - 42. Record Vote Number: 340."
    },
    "num": "S. 4784",
    "number": 4784,
@@ -70011,19 +70049,13 @@
     "p": "R",
     "s": "MS"
    },
-   "status": "moving",
+   "status": "killed",
    "sum": {
     "d": "2026-06-15",
     "t": "This bill sets forth policies and authorities for FY2027 for Department of Defense (DOD) programs, activities, and military construction as well as the national security programs of the Department of Energy (DOE).",
     "v": "Reported to Senate"
    },
    "timeline": [
-    {
-     "ch": "S",
-     "d": "2026-06-24",
-     "e": "Motion to proceed to consideration of measure made in Senate. (CR S3193)",
-     "fn": "cg"
-    },
     {
      "ch": "S",
      "d": "2026-07-14",
@@ -70071,7 +70103,15 @@
     {
      "ch": "S",
      "d": "2026-12-20",
-     "e": "Motion by Senator Thune to reconsider the vote by which cloture was not invoked on the motion to proceed to the measure (Record Vote No. 195) agreed to in Senat",
+     "e": "Upon reconsideration, cloture on the motion to proceed to the measure not invoked in Senate by Yea-Nay Vote. 56 - 42. Record Vote Number: 340.",
+     "fn": "cg",
+     "k": "kill",
+     "v": "56–42"
+    },
+    {
+     "ch": "S",
+     "d": "2026-12-20",
+     "e": "Motion by Senator Thune to reconsider the vote (Record Vote No. 195) by which cloture was not invoked on the motion to proceed to the measure agreed to in Senat",
      "fn": "cg"
     },
     {
@@ -70101,7 +70141,7 @@
     ],
     "t": 4
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -70112,8 +70152,8 @@
    "id": "119-s4850",
    "introduced": "2026-06-22",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "S. 4850",
    "number": 4850,
@@ -70123,13 +70163,13 @@
      "how": "uc"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "John Kennedy",
     "p": "R",
     "s": "LA"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2026-08-07",
     "t": "This bill raises the minimum amount in controversy for federal diversity jurisdiction.",
@@ -70222,7 +70262,7 @@
     ],
     "t": 27
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -70233,8 +70273,8 @@
    "id": "119-s494",
    "introduced": "2025-02-10",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "S. 494",
    "number": 494,
@@ -70244,13 +70284,13 @@
      "how": "uc"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "Eric Schmitt",
     "p": "R",
     "s": "MO"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2026-08-04",
     "t": "This bill requires the Department of Health and Human Services (HHS) to review and update existing federal activities relating to epilepsy research, prevention, diagnosis, and treatment to address knowledge gaps and improve health outcomes.",
@@ -70936,22 +70976,37 @@
     ],
     "t": 13
    },
-   "fetched": "2026-12-30T16:12:23+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
      "t": "Bill text, actions and cosponsors.",
      "u": "https://www.congress.gov/bill/119th-congress/senate-bill/5848"
+    },
+    "veto": {
+     "src": "Congress.gov, all actions",
+     "t": "2026-12-30: Vetoed by President.",
+     "u": "https://www.congress.gov/bill/119th-congress/senate-bill/5848/all-actions"
     }
    },
    "id": "119-s5848",
    "introduced": "2026-12-03",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Vetoed by President."
    },
    "num": "S. 5848",
    "number": 5848,
+   "outcome": {
+    "by": "Donald Trump",
+    "d": "2026-12-30",
+    "fn": "veto",
+    "how": "vetoed",
+    "pp": "R",
+    "pres": "Donald Trump",
+    "v": "",
+    "where": "Vetoed"
+   },
    "passed": {
     "S": {
      "d": "2026-12-03",
@@ -70964,7 +71019,7 @@
     "p": "D",
     "s": "HI"
    },
-   "status": "passed1",
+   "status": "vetoed",
    "sum": {
     "d": "2026-12-04",
     "t": "This bill makes a variety of changes to permitting requirements under the Bipartisan American Affordability and Jobs Act of 2026 , including by exempting certain services from provisions designed to make large computational load sites (e.g., data centers) pay more for electricity infrastructure.",
@@ -71012,6 +71067,13 @@
      "d": "2026-12-18",
      "e": "Presented to President.",
      "fn": "cg"
+    },
+    {
+     "ch": "H",
+     "d": "2026-12-30",
+     "e": "Vetoed by President.",
+     "fn": "cg",
+     "k": "kill"
     }
    ],
    "title": "A bill to make technical changes to the Bipartisan American Affordability and Jobs Act of 2026 and the amendments made by that Act, and for other purposes.",
@@ -71031,7 +71093,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -71042,8 +71104,8 @@
    "id": "119-s5948",
    "introduced": "2026-12-11",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "S. 5948",
    "number": 5948,
@@ -71053,13 +71115,13 @@
      "how": "uc"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "Shelley Moore Capito",
     "p": "R",
     "s": "WV"
    },
-   "status": "passed1",
+   "status": "law",
    "timeline": [
     {
      "ch": "S",
@@ -71121,7 +71183,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-23T16:19:36+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -71132,8 +71194,8 @@
    "id": "119-s5985",
    "introduced": "2026-12-16",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "S. 5985",
    "number": 5985,
@@ -71143,13 +71205,13 @@
      "how": "voice"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "Tim Scott",
     "p": "R",
     "s": "SC"
    },
-   "status": "passed1",
+   "status": "law",
    "timeline": [
     {
      "ch": "H",
@@ -71328,7 +71390,7 @@
     ],
     "t": 1
    },
-   "fetched": "2026-12-23T16:19:36+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -71339,8 +71401,8 @@
    "id": "119-s6019",
    "introduced": "2026-12-16",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "S. 6019",
    "number": 6019,
@@ -71350,13 +71412,13 @@
      "how": "uc"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "Chuck Grassley",
     "p": "R",
     "s": "IA"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2026-12-16",
     "t": "This bill expands the federal framework for combating the online exploitation of children. Among its provisions, the bill establishes new criminal offenses, expands reporting requirements, and facilitates the prosecution and sentencing of offenders.",
@@ -71560,7 +71622,7 @@
     ],
     "t": 7
    },
-   "fetched": "2026-12-29T14:06:02+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -71593,7 +71655,7 @@
     {
      "ch": "S",
      "d": "2026-12-20",
-     "e": "Introduced in the Senate, read twice, considered, read the third time, and passed without amendment by Unanimous Consent. (consideration: CR S6844-6853)",
+     "e": "Introduced in the Senate, read twice, considered, read the third time, and passed without amendment by Unanimous Consent.",
      "fn": "cg"
     },
     {
@@ -72070,7 +72132,7 @@
     ],
     "t": 76
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -72081,8 +72143,8 @@
    "id": "119-s645",
    "introduced": "2025-02-20",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "S. 645",
    "number": 645,
@@ -72092,13 +72154,13 @@
      "how": "uc"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "Deb Fischer",
     "p": "R",
     "s": "NE"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2025-02-20",
     "t": "This bill provides for the award of a Congressional Gold Medal to recognize the individuals and communities that provided financial and other support for the North Platte Canteen in North Platte, Nebraska, during World War II.",
@@ -72172,7 +72234,7 @@
     ],
     "t": 2
    },
-   "fetched": "2026-12-23T16:19:36+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -72183,8 +72245,8 @@
    "id": "119-s675",
    "introduced": "2025-02-20",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "S. 675",
    "number": 675,
@@ -72194,13 +72256,13 @@
      "how": "uc"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "John Hoeven",
     "p": "R",
     "s": "ND"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2026-06-22",
     "t": "This bill authorizes the Department of the Interior to provide grants and loan objects to the Theodore Roosevelt Presidential Library Foundation to establish a presidential library.",
@@ -73094,7 +73156,7 @@
     ],
     "t": 5
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -73105,8 +73167,8 @@
    "id": "119-s861",
    "introduced": "2025-03-05",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "S. 861",
    "number": 861,
@@ -73116,13 +73178,13 @@
      "how": "uc"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "Gary C. Peters",
     "p": "D",
     "s": "MI"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2025-12-16",
     "t": "This bill directs the Federal Emergency Management Agency (FEMA) to develop and establish a unified intake process and system for applicants for assistance provided by a disaster assistance agency.",
@@ -73322,7 +73384,7 @@
     ],
     "t": 13
    },
-   "fetched": "2026-12-20T01:01:40+00:00",
+   "fetched": "2026-12-31T15:44:40+00:00",
    "fns": {
     "cg": {
      "src": "Congress.gov",
@@ -73333,8 +73395,8 @@
    "id": "119-s921",
    "introduced": "2025-03-10",
    "latest": {
-    "actionDate": "2026-12-18",
-    "text": "Presented to President."
+    "actionDate": "2026-12-30",
+    "text": "Signed by President."
    },
    "num": "S. 921",
    "number": 921,
@@ -73344,13 +73406,13 @@
      "how": "uc"
     }
    },
-   "reached": 5,
+   "reached": 6,
    "sponsor": {
     "n": "Jim Banks",
     "p": "R",
     "s": "IN"
    },
-   "status": "passed1",
+   "status": "law",
    "sum": {
     "d": "2026-03-24",
     "t": "This bill requires the Substance Abuse and Mental Health Services Administration (SAMHSA) to complete a study and issue guidance on hospital emergency departments testing for fentanyl or fentanyl-related substances when a patient is experiencing an overdose.",
@@ -78772,7 +78834,7 @@
  "floor": {
   "senate": []
  },
- "generatedAt": "2026-12-30T16:12:23+00:00",
+ "generatedAt": "2026-12-31T15:44:40+00:00",
  "meta": {
   "calendar": {
    "after": "2027 schedule not posted",
