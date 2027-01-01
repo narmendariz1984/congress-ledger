@@ -999,9 +999,12 @@ HFLOOR = "https://docs.house.gov/floor/Download.aspx?file=/billsthisweek/{d}/{d}
 HFLOOR_PAGE = "https://docs.house.gov/floor/Default.aspx?date={d}"
 
 
-def floor_week(now: dt.datetime) -> dt.date:
-    """Monday of the week to show: this week, or next week from Saturday on."""
+def floor_week(now: dt.datetime, house_days: set[str] | None = None) -> dt.date:
+    """Monday of the week to show: this week, or next week from Saturday on, unless the House
+    still meets this weekend (Sunday, Jan 3, 2027 is in the file for the week of Dec 28)."""
     d = now.astimezone(CT).date()
+    if d.weekday() >= 5 and any((d + dt.timedelta(days=i)).isoformat() in (house_days or ()) for i in range(7 - d.weekday())):
+        return d - dt.timedelta(days=d.weekday())
     return d - dt.timedelta(days=d.weekday()) + dt.timedelta(days=7 if d.weekday() >= 5 else 0)
 
 
@@ -1019,6 +1022,9 @@ def parse_house_floor(xml: bytes, congress: int) -> dict | None:
     if root.tag != "floorschedule" or not (root.get("week-date") or "")[:10]:
         return None
     week = root.get("week-date")[:10]
+    # days before a new Congress starts the file already lists its bills, under its numbers
+    if (root.get("congress-num") or "").strip().isdigit():
+        congress = int(root.get("congress-num"))
     items = []
     for cat in root.findall("category"):
         typ = (cat.get("type") or "").lower()
@@ -1030,8 +1036,8 @@ def parse_house_floor(xml: bytes, congress: int) -> dict | None:
                 continue
             num = re.sub(r"\s+", " ", it.findtext("legis-num") or "").strip()
             text = re.sub(r"\s+", " ", it.findtext("floor-text") or "").strip()
-            if not text or re.match(r"providing for (the )?consideration", text, re.I):
-                continue  # the rule itself, not a decision on anything
+            if not text or text.startswith("[") or re.match(r"providing for (the )?consideration", text, re.I):
+                continue  # a note to readers, or the rule itself: not a decision on anything
             items.append({"num": num if re.search(r"\d", num) else "", "id": floor_id(num, congress), "t": text[:200], "how": how})
     return {"week": week, "items": items, "u": f"https://docs.house.gov/floor/Default.aspx?date={week}"}
 
@@ -1052,7 +1058,7 @@ def house_floor(now: dt.datetime, congress: int, prev: dict | None, fetch=None, 
     With nothing posted the file isn't always a plain 404, so an unreadable answer only counts as
     an outage when something should be there."""
     fetch = fetch or (lambda u: _get(u, timeout=30))
-    week = floor_week(now).isoformat()
+    week = floor_week(now, house_days).isoformat()
     prev = prev if (prev or {}).get("week") == week else None
     try:
         body = fetch(HFLOOR.format(d=week.replace("-", "")))
@@ -1080,6 +1086,8 @@ def senate_cloture_ahead(bills: list[dict], senate_days: set[str], today: dt.dat
     """Cloture filings on tracked bills still waiting for their vote, with the expected date."""
     out = []
     for b in bills:
+        if b.get("status") in ("killed", "law", "vetoed"):
+            continue  # decided; a filing and its failed vote can share a date, in either order
         tl = sorted((t for t in b.get("timeline") or [] if t.get("d")), key=lambda t: t["d"])
         filed = None
         for t in tl:
@@ -1098,6 +1106,9 @@ def senate_cloture_ahead(bills: list[dict], senate_days: set[str], today: dt.dat
         exp = later[0] if later else d.isoformat()
         if exp < today.isoformat():
             continue  # it didn't happen when expected; don't guess
+        c = str(b.get("id") or "").split("-")[0]
+        if (dt.date.fromisoformat(exp) - d).days > 60 or (c.isdigit() and exp >= first_day_of(int(c) + 1)):
+            continue  # an old filing that never got its vote, or one its Congress won't live to see
         out.append({"id": b["id"], "num": b.get("num") or "", "filed": filed["d"][:10], "expected": exp,
                     "on": "motion to proceed" if "motion to proceed" in filed["e"].lower() else "the bill"})
     return sorted(out, key=lambda x: x["expected"])

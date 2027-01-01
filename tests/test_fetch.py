@@ -877,6 +877,20 @@ class HouseFloor(unittest.TestCase):
             {"num": "", "id": "", "t": "Impeaching Peter Brian Hegseth, Secretary of Defense, for high crimes and misdemeanors.", "how": "other"}])
         self.assertEqual(f["u"], "https://docs.house.gov/floor/Default.aspx?date=2026-11-09")
 
+    def test_bills_posted_early_for_the_next_congress_keep_its_numbers(self):
+        # Jan 1, 2027: the week of Dec 28 listed the 120th's H.R. 1, which the site linked to the 119th's
+        xml = (b'<floorschedule congress-num="120" week-date="2026-12-28"><category type="Items that may be considered pursuant to a rule"><floor-items>'
+               b'<floor-item><legis-num></legis-num><floor-text>[The legislation listed below is being made available on this page because H. Res. 5 provides for their consideration.]</floor-text></floor-item>'
+               b'<floor-item><legis-num>H.R. 1</legis-num><floor-text>Protecting Healthcare and Lowering Costs Act of 2027</floor-text></floor-item>'
+               b'</floor-items></category></floorschedule>')
+        self.assertEqual([(i["id"], i["num"]) for i in F.parse_house_floor(xml, 119)["items"]], [("120-hr1", "H.R. 1")])
+
+    def test_a_weekend_session_stays_on_this_weeks_schedule(self):
+        at = lambda d: self._dt.datetime(2027, 1, d, 18, 0, tzinfo=self._dt.timezone.utc)
+        days = {"2027-01-03", "2027-01-04"}
+        self.assertEqual([F.floor_week(at(d), days).isoformat() for d in (1, 2, 3, 4)], ["2026-12-28", "2026-12-28", "2026-12-28", "2027-01-04"])
+        self.assertEqual(F.floor_week(at(2), {"2027-01-04"}).isoformat(), "2027-01-04")
+
     def test_week_shown(self):
         self.assertEqual(F.floor_week(self.TUE).isoformat(), "2026-11-09")
         sat = self._dt.datetime(2026, 11, 14, 18, 0, tzinfo=self._dt.timezone.utc)
@@ -946,6 +960,16 @@ class SenateClotureAhead(unittest.TestCase):
     def test_a_vote_that_didnt_happen_when_expected_is_dropped(self):
         b = self.bill(("2026-09-30", "Cloture motion on the measure presented in Senate."))
         self.assertEqual(F.senate_cloture_ahead([b], set(), self._dt.date(2026, 11, 10)), [])
+
+    def test_an_old_filing_never_lands_on_a_far_off_session_day(self):
+        # S. 5271: filed and defeated on Aug 8, 2026, listed in that order; the page promised a vote on Jan 3, 2027
+        days = {"2027-01-03", "2027-01-04"}
+        b = {**self.bill(("2026-08-08", "Cloture on the motion to proceed to the measure not invoked in Senate by Yea-Nay Vote. 52 - 46. Record Vote Number: 231."),
+                         ("2026-08-08", "Cloture motion on the motion to proceed to the measure presented in Senate. (CR S4556)")), "status": "killed"}
+        self.assertEqual(F.senate_cloture_ahead([b], days, self._dt.date(2027, 1, 1)), [])
+        self.assertEqual(F.senate_cloture_ahead([{**b, "status": "moving"}], days, self._dt.date(2027, 1, 1)), [])
+        late = self.bill(("2026-12-20", "Cloture motion on the measure presented in Senate."))  # recent, but the bill dies first
+        self.assertEqual(F.senate_cloture_ahead([late], days, self._dt.date(2027, 1, 1)), [])
 
     def test_no_timeline_no_problem(self):
         self.assertEqual(F.senate_cloture_ahead([{"id": "x"}, {"id": "y", "timeline": [{"e": "no date"}]}], self.DAYS, self._dt.date(2026, 11, 10)), [])
