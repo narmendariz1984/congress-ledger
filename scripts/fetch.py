@@ -742,6 +742,14 @@ def parse_clerk_vote(xml: bytes) -> dict | None:
             "u": f"https://clerk.house.gov/Votes/{day.year}{num}"}
 
 
+def clerk_answers(year: int, newest: int, fetch) -> bool:
+    """Whether the Clerk's site is up, asked with a roll call that's known to exist."""
+    try:
+        return parse_clerk_vote(fetch(f"{CLERK}/{year}/roll{newest:03d}.xml" if newest else f"{CLERK}/{year - 1}/roll001.xml")) is not None
+    except Exception:  # noqa: BLE001
+        return False
+
+
 def clerk_house_votes(now: dt.datetime, state: dict, prev: list[dict], fetch=None) -> list[dict]:
     """The 60 newest House roll calls of this session. Keeps what's already known (from earlier
     runs or the previous site data) and asks the Clerk only for roll numbers after the newest."""
@@ -759,8 +767,10 @@ def clerk_house_votes(now: dt.datetime, state: dict, prev: list[dict], fetch=Non
         try:
             body = fetch(f"{CLERK}/{year}/roll{n + 1:03d}.xml")
         except urllib.error.HTTPError as e:
-            if e.code == 404:
-                break  # not posted yet
+            # Not posted yet. Since late December 2026 the Clerk doesn't always say so with a 404, so any
+            # refusal counts as "no such vote yet" as long as a vote that does exist still loads
+            if e.code == 404 or clerk_answers(year, n, fetch):
+                break
             raise
         v = parse_clerk_vote(body)
         if not v or v["n"] != n + 1:
@@ -782,8 +792,10 @@ def house_with_fallback(congress: int, session: int, now: dt.datetime, state: di
         return got
     except Exception as e:  # noqa: BLE001
         DOWN["clerk"] = True
-        warn(f"House Clerk roll calls unavailable ({e.__class__.__name__}); trying Congress.gov")
-    return house_votes(congress, session, state) or prev
+        warn(f"House Clerk roll calls unavailable ({e.__class__.__name__} {getattr(e, 'code', '')}".rstrip() + "); trying Congress.gov")
+    newest = lambda vs: max((str(v.get("d") or "") for v in vs or []), default="")
+    got = house_votes(congress, session, state)
+    return got if got and newest(got) >= newest(prev) else prev  # Congress.gov's feed can be months behind
 
 
 def house_votes(congress: int, session: int, state: dict | None = None) -> list[dict]:

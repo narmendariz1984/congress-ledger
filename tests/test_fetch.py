@@ -802,6 +802,32 @@ class ClerkHouseVotes(unittest.TestCase):
             F.CLERK_NEW_PER_RUN = old
         self.assertEqual((len(out), out[0]["n"], out[-1]["n"], len(state["clerkVotes"])), (60, 70, 11, 60))
 
+    def test_a_vote_not_posted_yet_is_not_an_outage_whatever_the_error(self):
+        # Jan 1, 2027: rolls 381-383 loaded, then 384 (which doesn't exist) answered with an error other than 404
+        good, calls = self.fetcher({n: clerk_xml(n, "21-Dec-2026") for n in (381, 382, 383)})
+        def fetch(url):
+            try:
+                return good(url)
+            except F.urllib.error.HTTPError:
+                raise F.urllib.error.HTTPError(url, 500, "Server Error", {}, None) from None
+        out = F.clerk_house_votes(self.NOW, {}, [{"n": 380, "d": "2026-12-17"}], fetch)
+        self.assertEqual([v["n"] for v in out], [383, 382, 381, 380])
+        # a new year with no votes yet: last year's first roll call shows the site is up
+        last_year = lambda u: clerk_xml(1, "6-Jan-2025") if "/2025/" in u else fetch(u)
+        self.assertEqual(F.clerk_house_votes(self.NOW, {}, [], last_year), [])
+        # nothing loads: that's an outage
+        def down(u):
+            raise F.urllib.error.HTTPError(u, 503, "Unavailable", {}, None)
+        with self.assertRaises(F.urllib.error.HTTPError):
+            F.clerk_house_votes(self.NOW, {}, [{"n": 380, "d": "2026-12-17"}], down)
+
+    def test_an_older_congress_gov_list_never_replaces_newer_votes(self):
+        def down(*a, **k):
+            raise TimeoutError("no route")
+        have = [{"n": 380, "d": "2026-12-17"}]
+        with Patch(clerk_house_votes=down, house_votes=lambda *a, **k: [{"n": 306, "d": "2026-09-15"}]):
+            self.assertEqual(F.house_with_fallback(119, 2, self.NOW, {}, have), have)
+
     def test_new_year_starts_over(self):
         state = {"clerkVotes": {"2025-400": {"n": 400, "d": "2025-12-18"}}}
         fetch, calls = self.fetcher({1: clerk_xml(1, "6-Jan-2026")})
