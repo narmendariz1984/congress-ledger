@@ -43,6 +43,8 @@ CURATED = ROOT / "data" / "curated.json"
 VEHICLES = ROOT / "data" / "vehicles.json"     # hand-edited vehicle swaps; nothing writes it
 SUMMARIES = ROOT / "data" / "summaries.json"   # CRS summaries, kept between runs
 COSPONSORS = ROOT / "site" / "data" / "cosponsors.json"  # cosponsor names per bill, loaded only when a reader asks
+ROLLCALLS = ROOT / "site" / "data" / "rollcalls.json"  # written by rollcalls.py
+ARCHIVE = ROOT / "site" / "data" / "archive"  # past Congresses
 TRACKED = ROOT / "data" / "tracked.json"          # bills found by discovery
 OUT = ROOT / "site" / "data" / "ledger.json"
 
@@ -156,12 +158,6 @@ def current_congress(today: dt.date) -> tuple[int, int]:
     congress = (y - 1789) // 2 + 1
     session = 1 if (y - 1789) % 2 == 0 else 2
     return congress, session
-
-
-# The Congress this site is set up to show. When a newer one starts, the refresh keeps
-# finishing this one's records (bills waiting on the President, law numbers) and leaves the
-# new one alone, instead of mixing two Congresses' bills under the same numbers.
-READY_FOR = 119
 
 
 def congress_now(now: dt.datetime) -> tuple[int, int]:
@@ -612,7 +608,7 @@ def item_id(congress: int, item: dict) -> str | None:
 
 # ---------------------------------------------------------------- votes
 
-def senate_votes(congress: int, session: int) -> list[dict] | None:
+def senate_votes(congress: int, session: int, none_yet: bool = False) -> list[dict] | None:
     """Senate roll calls from Voteview (UCLA), which publishes them for reuse.
 
     senate.gov answers automated clients with 403 from both GitHub and a home
@@ -623,6 +619,8 @@ def senate_votes(congress: int, session: int) -> list[dict] | None:
         rows = list(csv.DictReader(io.StringIO(_get(url, timeout=60).decode("utf-8-sig"))))
     except Exception as e:  # noqa: BLE001
         code = getattr(e, "code", "")
+        if code == 404 and none_yet:
+            return []  # a new Congress: Voteview has no file until the first vote
         warn(f"Senate votes (Voteview) unavailable ({e.__class__.__name__} {code})".strip())
         return None
     out = []
@@ -850,7 +848,12 @@ def rollcall_bills(congress: int) -> set[str] | None:
         for session in (1, 2):
             off = 0
             while off < 3000:
-                page = api(f"house-vote/{congress}/{session}", limit=250, offset=off)
+                try:
+                    page = api(f"house-vote/{congress}/{session}", limit=250, offset=off)
+                except RuntimeError as e:
+                    if " API 404 " not in str(e):
+                        raise
+                    break  # that session hasn't started
                 items = next((page[k] for k in page if isinstance(page[k], list)), [])
                 for v in items:
                     if isinstance(v, dict):
@@ -859,7 +862,13 @@ def rollcall_bills(congress: int) -> set[str] | None:
                     break
                 off += 250
         url = f"https://voteview.com/static/data/out/rollcalls/S{congress}_rollcalls.csv"
-        for r in csv.DictReader(io.StringIO(_get(url, timeout=60).decode("utf-8-sig"))):
+        try:
+            body = _get(url, timeout=60)
+        except urllib.error.HTTPError as e:
+            if e.code != 404:
+                raise
+            body = b""  # no Senate votes yet this Congress
+        for r in csv.DictReader(io.StringIO(body.decode("utf-8-sig"))):
             if (r.get("chamber") or "Senate") == "Senate":
                 add(r.get("bill_number") or "")
     except Exception as e:  # noqa: BLE001
@@ -878,7 +887,7 @@ def senate_with_backoff(congress: int, session: int, now: dt.datetime, state: di
     if b.get("nextTry") and now < dt.datetime.fromisoformat(b["nextTry"]):
         print(f"Senate votes: backing off until {b['nextTry']}")
         return previous
-    got = senate_votes(congress, session)
+    got = senate_votes(congress, session, none_yet=not previous)
     DOWN["voteview"] = got is None
     if got is None:
         b["failures"] = int(b.get("failures") or 0) + 1
@@ -1319,6 +1328,16 @@ def carry(vehicle: dict, carried: dict, label: str = "") -> dict:
     return out
 
 
+def read_bill(bid: str, vehicles: dict) -> dict:
+    """One bill by its id. A vehicle is shown as the bill it carries: both downloads must work."""
+    c, t, n = BILL_ID.match(bid).groups()
+    ve = vehicles.get(bid)
+    if not ve:
+        return fetch_bill(int(c), t, int(n))
+    cm = BILL_ID.match(ve["carries"])
+    return carry(fetch_bill(int(c), t, int(n), swap=ve["since"]), fetch_bill(int(cm.group(1)), cm.group(2), int(cm.group(3))), ve.get("label") or "")
+
+
 def keep_vehicle(new: dict, old: dict | None) -> dict:
     """vehicle_note's fields plus what the last download added (the old identity, the carried bill's link)."""
     old = old or {}
@@ -1332,6 +1351,95 @@ def load_json(p: Path, default):
         return default
 
 
+# ---------------------------------------------------------------- when a Congress ends
+# The first refresh after noon Eastern on Jan 3 moves the old Congress to site/data/archive/<n>.json
+# (with <n>-rollcalls.json and <n>-cosponsors.json) and starts the new one empty, because bill and
+# roll call numbers start over. Bills already sent to the President can still be signed after that
+# and law numbers come weeks later, so the archive keeps updating until those are settled.
+CLOSE_PER_RUN = 60        # archived bills re-read per run
+CLOSE_BUDGET_S = 150
+CLOSE_BY = "04-01"        # anything still open by then stays as it is
+
+
+def archives() -> list[int]:
+    return sorted((int(p.stem) for p in ARCHIVE.glob("*.json") if p.stem.isdigit()), reverse=True)
+
+
+def start_new_congress(prev: dict, tracked: dict, congress: int) -> tuple[dict, dict]:
+    """Archive the Congress in `prev` and return an empty ledger and tracking state for the new one."""
+    old = prev["congress"]
+    f = ARCHIVE / f"{old}.json"
+    if not f.exists():  # never overwrite one
+        ARCHIVE.mkdir(parents=True, exist_ok=True)
+        bills = [{k: v for k, v in b.items() if k != "reference"} for b in prev.get("bills") or [] if b.get("congress") == old]
+        f.write_text(json.dumps({"congress": old, "ended": first_day_of(old + 1), "generatedAt": prev.get("generatedAt"), "bills": bills,
+                                 "votes": prev.get("votes") or {}}, indent=1, ensure_ascii=False, sort_keys=True) + "\n", encoding="utf-8")
+        for src in (ROLLCALLS, COSPONSORS):
+            if src.exists():
+                (ARCHIVE / f"{old}-{src.name}").write_bytes(src.read_bytes())
+        print(f"archived the {ordinal(old)} Congress: {len(bills)} bills")
+    ROLLCALLS.write_text(json.dumps({"congress": congress, "src": "Voteview (UCLA), voteview.com", "members": {}, "votes": []}) + "\n", encoding="utf-8")
+    COSPONSORS.write_text("{}\n", encoding="utf-8")
+    keep = {k: tracked[k] for k in ("rule", "schema", "statusRule", "outcomeRule", "passRule", "down") if k in tracked}
+    left = [b for b in (tracked.get("backfill") or {}).get("queue") or [] if b.startswith(f"{old}-")]
+    return ({"congress": congress, "bills": [], "votes": {"senate": [], "house": []}, "generatedAt": prev.get("generatedAt"), "outage": prev.get("outage")},
+            {**keep, "bills": [], "lastDiscovery": f"{first_day_of(congress)}T17:00:00+00:00", "closing": {"congress": old, "queue": left, "read": {}}})
+
+
+def unsettled(b: dict) -> bool:
+    """Sent to the President with no decision yet, or signed without a law number."""
+    if b.get("status") == "law":
+        return not re.search(r"\d", b.get("law") or "")
+    return b.get("status") == "passed2" and (b.get("reached") or 0) >= 5
+
+
+def finish_last_congress(tracked: dict, now: dt.datetime, curated: dict, vehicles: dict, clock=time.monotonic) -> None:
+    """Re-read the archived bills that could still change, each about once a day. Runs after this
+    Congress's own work and never touches it; a failed read leaves the archived copy alone."""
+    cl = tracked["closing"]
+    f = ARCHIVE / f"{cl['congress']}.json"
+    arch = load_json(f, None)
+    queue, read = set(cl.get("queue") or []), cl.setdefault("read", {})
+    todo = [b for b in (arch or {}).get("bills") or [] if unsettled(b) or b["id"] in queue]
+    if not todo or now.date().isoformat() >= f"{first_day_of(cl['congress'] + 1)[:4]}-{CLOSE_BY}":
+        tracked.pop("closing")
+        print(f"the {ordinal(cl['congress'])} Congress's archive is final ({len(todo)} bills never settled)")
+        return
+    day_ago = (now - dt.timedelta(hours=20)).isoformat(timespec="seconds")
+    due = sorted((b for b in todo if read.get(b["id"], "") < day_ago), key=lambda b: (read.get(b["id"], ""), b.get("status") == "law"))[:CLOSE_PER_RUN]  # undecided ones first
+    start, fails, changed = clock(), 0, 0
+    for b in due:
+        if fails >= BREAKER_LIMIT or clock() - start > CLOSE_BUDGET_S:
+            break
+        bid = b["id"]
+        try:
+            fresh = read_bill(bid, vehicles)
+        except Exception as e:  # noqa: BLE001
+            fails += 1
+            warn(f"archive {bid}: {e}")
+            continue
+        fails = 0
+        read[bid] = now.isoformat(timespec="seconds")
+        queue.discard(bid)
+        for k in ("cosnames", "strong", "recorded"):
+            fresh.pop(k, None)
+        new = merge(fresh, curated.get(bid))
+        new.pop("reference", None)
+        new.update(id=bid, **{k: b[k] for k in ("fetched", "sum") if b.get(k)})
+        if bid in vehicles:
+            v, new.setdefault("fns", {})["veh"] = vehicle_note(vehicles[bid])
+            new["vehicle"] = keep_vehicle(v, new.get("vehicle"))
+        if new != b:
+            b.clear()
+            b.update(new)
+            changed += 1
+    cl["queue"] = sorted(queue)
+    if changed:
+        arch["generatedAt"] = now.isoformat(timespec="seconds")
+        f.write_text(json.dumps(arch, indent=1, ensure_ascii=False, sort_keys=True) + "\n", encoding="utf-8")
+    print(f"archive {cl['congress']}: {len(todo)} bills not settled, {len(due)} due, {changed} changed")
+
+
 def main() -> int:
     mode = os.environ.get("MODE", "auto").lower()
     now = dt.datetime.now(dt.timezone.utc)
@@ -1342,11 +1450,14 @@ def main() -> int:
     tracked = load_json(TRACKED, {"bills": [], "lastDiscovery": None})
 
     congress, session = congress_now(now)
-    held = congress > READY_FOR
-    if held:
-        print(f"the {ordinal(congress)} Congress has started; still finishing the {ordinal(READY_FOR)} (READY_FOR)")
-        congress, session = READY_FOR, 2
     first_day = dt.datetime.fromisoformat(first_day_of(congress)).replace(tzinfo=dt.timezone.utc)
+    rolled = bool(prev.get("congress")) and prev["congress"] < congress
+    if rolled:
+        prev, tracked = start_new_congress(prev, tracked, congress)
+    # everything below is about this Congress only; finish_last_congress() gets the full lists
+    every = {"bills": curated.get("bills") or {}, "vehicles": vehicles}
+    curated = {**curated, "bills": {k: v for k, v in every["bills"].items() if k.startswith(f"{congress}-")}}
+    vehicles = {k: v for k, v in vehicles.items() if k.startswith(f"{congress}-")}
 
     if mode in ("backfill", "backfill-dry"):
         raw = os.environ.get("BACKFILL_SINCE", "").strip()
@@ -1417,14 +1528,12 @@ def main() -> int:
         print(f"status rule changed to {STATUS_RULE}: queued {len(q['queue'])} bills to re-check")
 
     do_bills, do_votes = plan(mode, now, meta.get("calendar") or {}, tracked.get("lastDiscovery"), tracked.get("lastVotes"))
-    if held:
-        do_votes = False
+    if rolled:
+        do_bills = do_votes = True
     queue = (tracked.get("backfill") or {}).get("queue") or []
     if queue:
         do_bills = True
     DOWN.clear()
-    if held:  # not asked until the site moves on, so an open outage note mustn't linger
-        DOWN.update(clerk=False, voteview=False, hfloor=False)
     if tracked.get("congressDown"):  # older single-source state
         tracked.setdefault("down", {})["congress"] = tracked.pop("congressDown")
     if (tracked.get("down") or {}).get("congress") and mode == "auto":
@@ -1551,14 +1660,7 @@ def main() -> int:
                 breaker.skipped.add(bid)
                 continue
             try:
-                if bid in vehicles:
-                    # a vehicle is shown as the bill it carries: both downloads must work, or it keeps last run's data
-                    ve = vehicles[bid]
-                    fresh = fetch_bill(c, t, n, swap=ve["since"])
-                    cm = BILL_ID.match(ve["carries"])
-                    fresh = carry(fresh, fetch_bill(int(cm.group(1)), cm.group(2), int(cm.group(3))), ve.get("label") or "")
-                else:
-                    fresh = fetch_bill(c, t, n)
+                fresh = read_bill(bid, vehicles)
             except Exception as e:  # noqa: BLE001
                 warn(f"{bid}: {e}")
                 if " API 404 " in str(e):  # Congress.gov answered: there's no such bill. Not an outage, and no retry
@@ -1658,9 +1760,7 @@ def main() -> int:
 
     # what's coming to the floor; each part keeps its last good copy if anything goes wrong
     floor = dict(prev.get("floor") or {})
-    if held:
-        floor.pop("house", None)
-    elif do_bills or do_votes:
+    if do_bills or do_votes:
         try:
             floor["house"] = house_floor(now, congress, floor.get("house"), house_days=session_days((meta.get("calendar") or {}).get("house")))
         except Exception as e:  # noqa: BLE001
@@ -1672,6 +1772,12 @@ def main() -> int:
         warn(f"Senate cloture schedule skipped ({e.__class__.__name__})")
     if not floor.get("house"):
         floor.pop("house", None)
+
+    if tracked.get("closing") and do_bills and not down:
+        try:
+            finish_last_congress(tracked, now, every["bills"], every["vehicles"])
+        except Exception as e:  # noqa: BLE001
+            warn(f"last Congress's archive skipped ({e.__class__.__name__})")
 
     if down is not None:
         DOWN["congress"] = down
@@ -1688,6 +1794,8 @@ def main() -> int:
         "meta": meta, "bills": bills, "votes": votes, "floor": floor,
         "warnings": WARN[-20:],
     }
+    if archives():
+        ledger["archives"] = archives()
     if outage:
         ledger["outage"] = outage
     OUT.parent.mkdir(parents=True, exist_ok=True)

@@ -246,6 +246,13 @@ test("today: where a bill stands and whether it's law", () => {
   const desk = { num: "H.R. 1045", status: "passed2", reached: 5, passed: { S: {} } };
   assert.equal(RC.lawLine(desk), "Not yet. Both chambers passed it and it's with the President.");
   assert.deepEqual(RC.track(desk).map(s => s.s), ["done", "done", "done", "now", "todo"]);
+  // the same bills once their Congress is over
+  assert.equal(RC.lawLine(house, true), "No. It passed the House, but the Senate didn't pass it before the Congress ended.");
+  assert.deepEqual(RC.track(house, true).map(s => s.s), ["done", "done", "todo", "todo", "todo"]);
+  assert.equal(RC.lawLine(senateBill, true), "No. Both chambers passed a version, but it didn't reach the President before the Congress ended.");
+  assert.equal(RC.lawLine(desk, true), "Not yet. Both chambers passed it and it's with the President.");  // it can still be signed
+  assert.deepEqual(RC.track(desk, true).map(s => s.s), ["done", "done", "done", "now", "todo"]);
+  assert.equal(RC.lawLine(signed, true), RC.lawLine(signed));
   const vetoed = { num: "H.J.Res. 1", status: "vetoed", passed: { H: {}, S: {} }, outcome: { d: "2026-10-01", pres: "Donald Trump" } };
   assert.match(RC.lawLine(vetoed), /^No\. Vetoed Oct 1, 2026 by President Trump\.$/);
   assert.deepEqual(RC.track(vetoed).map(s => s.s), ["done", "done", "done", "no", "todo"]);

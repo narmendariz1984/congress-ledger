@@ -582,6 +582,119 @@ class NewCongress(unittest.TestCase):
         self.assertEqual((v["n"], v["result"], v["c"], v["y"]), (2, "Johnson (LA)", [["Johnson (LA)", 218], ["Jeffries", 215]], ""))
 
 
+class ArchiveOnJan3(unittest.TestCase):
+    """The first refresh of a new Congress archives the old one, starts empty and keeps the old one's open bills current."""
+    import datetime as _dt
+    DESK = {"id": "119-hr1045", "num": "H.R. 1045", "congress": 119, "title": "Utah Wildfire Research Institute Act", "status": "passed2", "reached": 5,
+            "sum": {"t": "What it does."}, "timeline": [], "auto": True}
+    DEAD = {"id": "119-hr7567", "num": "H.R. 7567", "congress": 119, "title": "Old farm bill", "status": "passed1", "reached": 3, "timeline": [], "auto": True}
+    LAW = {"id": "119-hr1", "num": "H.R. 1", "congress": 119, "title": "A law", "status": "law", "reached": 6, "law": "Pub. L. 119-21", "timeline": [], "reference": True}
+
+    def setUp(self):
+        import tempfile
+        self.d = Path(tempfile.mkdtemp())
+        self.asked = []
+        (self.d / "ledger.json").write_text(json.dumps({"congress": 119, "bills": [self.DESK, self.DEAD, self.LAW], "meta": {},
+            "votes": {"house": [{"n": 383, "d": "2026-12-21", "measure": "HR 6504"}], "senate": [{"n": 340, "d": "2026-12-20", "measure": "S4784"}]}}))
+        (self.d / "tracked.json").write_text(json.dumps({"bills": ["119-hr1045", "119-hr7567"], "dropped": ["119-hr5"], "rcSeen": {"119-hr9": "2026-12-01"},
+            "lastDiscovery": "2027-01-03T14:00:00+00:00", "rule": F.KEEP_RULE, "schema": 3, "statusRule": F.STATUS_RULE, "outcomeRule": F.OUTCOME_RULE, "passRule": F.PASS_RULE}))
+        (self.d / "rollcalls.json").write_text('{"congress": 119, "votes": [1]}')
+        (self.d / "cosponsors.json").write_text('{"119-hr1045": [["A", "D", "MN", 1]]}')
+
+    def tearDown(self):
+        import shutil
+        shutil.rmtree(self.d, ignore_errors=True)
+
+    def refresh(self, when, answer):
+        d, real = self.d, self._dt.datetime
+        class Clock(real):
+            @classmethod
+            def now(cls, tz=None):
+                return real.fromisoformat(when).astimezone(tz)
+        def fetch(c, t, n, swap=None):
+            self.asked.append(f"{c}-{t}{n}")
+            return dict(answer)
+        fake = type("dt", (), {**{k: getattr(self._dt, k) for k in ("date", "timedelta", "timezone")}, "datetime": Clock})
+        os.environ["MODE"] = "auto"
+        try:
+            with Patch(OUT=d / "ledger.json", TRACKED=d / "tracked.json", ROOT=d, SUMMARIES=d / "summaries.json", COSPONSORS=d / "cosponsors.json", ROLLCALLS=d / "rollcalls.json",
+                       ARCHIVE=d / "archive", CURATED=d / "none.json", VEHICLES=d / "none.json", list_updated=lambda *a, **k: [], rollcall_bills=lambda *a: set(), fetch_bill=fetch,
+                       senate_votes=lambda *a, **k: [], clerk_house_votes=lambda *a, **k: [], house_floor=lambda *a, **k: None, refresh_summaries=lambda *a, **k: False, dt=fake):
+                self.assertEqual(F.main(), 0)
+        finally:
+            os.environ.pop("MODE", None)
+        read = lambda n: json.loads((d / n).read_text()) if (d / n).exists() else None
+        return read("ledger.json"), read("archive/119.json"), read("tracked.json"), read
+
+    SIGNED = {"num": "H.R. 1045", "congress": 119, "title": "Utah Wildfire Research Institute Act", "status": "law", "reached": 6, "timeline": [], "strong": True,
+              "outcome": {"where": "Signed into law", "d": "2027-01-02"}, "cosnames": [["A", "D", "MN", 1]]}
+
+    def test_nothing_moves_before_noon_eastern(self):
+        L, A, t, _ = self.refresh("2027-01-03T16:50:00+00:00", self.DESK)
+        self.assertEqual((L["congress"], len(L["bills"]), A, "archives" in L), (119, 2, None, False))  # the two tracked ones
+
+    def test_the_old_congress_is_archived_and_the_new_one_starts_empty(self):
+        L, A, t, read = self.refresh("2027-01-03T17:20:00+00:00", self.DESK)
+        self.assertEqual((L["congress"], L["session"], L["bills"], L["votes"], L["archives"]), (120, 1, [], {"house": [], "senate": []}, [119]))
+        self.assertEqual((A["congress"], A["ended"], [b["id"] for b in A["bills"]], A["votes"]["house"][0]["n"]), (119, "2027-01-03", ["119-hr1045", "119-hr7567", "119-hr1"], 383))
+        self.assertFalse(any("reference" in b for b in A["bills"]))
+        self.assertEqual((read("archive/119-rollcalls.json")["votes"], read("archive/119-cosponsors.json")["119-hr1045"][0][0]), ([1], "A"))
+        self.assertEqual((read("rollcalls.json")["congress"], read("rollcalls.json")["votes"], read("cosponsors.json")), (120, [], {}))
+        self.assertEqual((t["bills"], t.get("dropped"), t.get("down")), ([], None, None))
+
+    def test_a_late_signature_reaches_the_archive_and_then_it_closes(self):
+        self.refresh("2027-01-03T17:20:00+00:00", self.DESK)
+        self.assertEqual(self.asked, ["119-hr1045"])  # only the bill still on the President's desk
+        L, A, t, _ = self.refresh("2027-01-05T17:20:00+00:00", self.SIGNED)
+        b = A["bills"][0]
+        self.assertEqual((b["status"], b["outcome"]["d"], b["sum"]["t"], "cosnames" in b, "closing" in t), ("law", "2027-01-02", "What it does.", False, True))
+        self.assertEqual((L["congress"], L["bills"]), (120, []))
+        L, A, t, _ = self.refresh("2027-01-20T17:20:00+00:00", {**self.SIGNED, "law": "Pub. L. 119-300"})
+        self.assertEqual(A["bills"][0]["law"], "Pub. L. 119-300")
+        L, A, t, _ = self.refresh("2027-01-21T17:20:00+00:00", self.SIGNED)
+        self.assertNotIn("closing", t)
+        self.assertEqual(A["bills"][0]["law"], "Pub. L. 119-300")
+
+    def test_an_archive_is_never_overwritten(self):
+        (self.d / "archive").mkdir()
+        (self.d / "archive" / "119.json").write_text('{"congress": 119, "bills": [], "kept": true}')
+        _, A, _, _ = self.refresh("2027-01-03T17:20:00+00:00", self.DESK)
+        self.assertTrue(A["kept"])
+
+    def test_trouble_reading_old_bills_leaves_both_alone(self):
+        def boom(*a, **k):
+            raise RuntimeError("Congress.gov API 500 on /bill")
+        self.refresh("2027-01-03T17:20:00+00:00", self.DESK)
+        old, F.finish_last_congress = F.finish_last_congress, boom
+        try:
+            L, A, t, _ = self.refresh("2027-01-05T17:20:00+00:00", self.SIGNED)
+        finally:
+            F.finish_last_congress = old
+        self.assertEqual((L["congress"], A["bills"][0]["status"], L.get("outage")), (120, "passed2", None))
+
+
+class NewCongressSources(unittest.TestCase):
+    def missing(self, *a, **k):
+        raise F.urllib.error.HTTPError("u", 404, "Not Found", {}, None)
+
+    def test_no_voteview_file_yet_is_not_an_outage(self):
+        import datetime as dt
+        with Patch(_get=self.missing):
+            F.DOWN.clear()
+            state = {}
+            self.assertEqual(F.senate_with_backoff(120, 1, dt.datetime(2027, 1, 4, tzinfo=dt.timezone.utc), state, []), [])
+            self.assertEqual((F.DOWN["voteview"], state["senateBackoff"]["failures"]), (False, 0))
+            had = [{"n": 1}]
+            self.assertEqual(F.senate_with_backoff(120, 1, dt.datetime(2027, 3, 4, tzinfo=dt.timezone.utc), state, had), had)
+            self.assertTrue(F.DOWN["voteview"])  # mid-Congress a missing file is a problem
+
+    def test_roll_call_discovery_before_any_votes(self):
+        def no_api(path, **k):
+            raise RuntimeError(f"Congress.gov API 404 on /{path}")
+        with Patch(_get=self.missing, api=no_api):
+            self.assertEqual(F.rollcall_bills(120), set())
+
+
 class PassedHouseWording(unittest.TestCase):
     """Congress.gov went from "Passed/agreed to in House: ..." to "Passed House: ..." in mid-December 2026."""
     NEW = [act("2026-12-22", "Presented to President."),
@@ -625,7 +738,7 @@ class NoSuchBill(unittest.TestCase):
             os.environ["MODE"] = "full"
             with Patch(OUT=d / "ledger.json", TRACKED=d / "tracked.json", ROOT=d, SUMMARIES=d / "summaries.json", COSPONSORS=d / "cosponsors.json",
                        CURATED=d / "none.json", VEHICLES=d / "none.json", list_updated=lambda *a, **k: [], rollcall_bills=lambda *a: set(), fetch_bill=gone,
-                       senate_with_backoff=lambda *a: [], house_with_fallback=lambda *a: [], house_floor=lambda *a, **k: None):
+                       senate_with_backoff=lambda *a: [], house_with_fallback=lambda *a: [], house_floor=lambda *a, **k: None, congress_now=lambda now: (119, 2)):
                 F.main()
             t = json.loads((d / "tracked.json").read_text())
             self.assertEqual((t["bills"], (t.get("backfill") or {}).get("queue") or [], t.get("down")), ([], [], None))
@@ -867,6 +980,7 @@ class RollCallAheadOfCongressGov(unittest.TestCase):
         import datetime as dt, shutil, tempfile
         d = Path(tempfile.mkdtemp())
         old = (F.OUT, F.TRACKED, F.ROOT, F.SUMMARIES, F.COSPONSORS, F.list_updated, F.fetch_bill, F.rollcall_bills, F.senate_with_backoff, F.house_with_fallback, F.house_floor)
+        old_now, F.congress_now = F.congress_now, lambda now: (119, 2)  # the sample vote is from Nov 2026
         try:
             (d / "ledger.json").write_text(json.dumps({"bills": [], "votes": {"house": [{"n": 323, "d": "2026-11-12", "measure": "HR 2102"}], "senate": []}, "meta": {}}))
             (d / "tracked.json").write_text(json.dumps({"bills": [], "lastDiscovery": "2026-11-12T00:00:00+00:00"}))
@@ -884,6 +998,7 @@ class RollCallAheadOfCongressGov(unittest.TestCase):
         finally:
             os.environ.pop("MODE", None)
             F.OUT, F.TRACKED, F.ROOT, F.SUMMARIES, F.COSPONSORS, F.list_updated, F.fetch_bill, F.rollcall_bills, F.senate_with_backoff, F.house_with_fallback, F.house_floor = old
+            F.congress_now = old_now
             shutil.rmtree(d, ignore_errors=True)
 
     def test_not_posted_yet_means_look_again(self):
@@ -1113,4 +1228,4 @@ class TestsNeverTouchRealData(unittest.TestCase):
         src = (Path(F.__file__)).read_text(encoding="utf-8")
         import re
         targets = set(re.findall(r"^\s*([A-Z_]+)\.write_text\(", src, re.M))
-        self.assertEqual(targets, {"SUMMARIES", "OUT", "TRACKED"})  # split_cosponsors writes the path it's given (COSPONSORS)
+        self.assertEqual(targets, {"SUMMARIES", "OUT", "TRACKED", "ROLLCALLS", "COSPONSORS"})  # the archive goes in ARCHIVE; split_cosponsors writes the path it's given (COSPONSORS)

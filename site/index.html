@@ -57,6 +57,11 @@ header.top .wrap{padding-block:28px 6px}
 .eyebrow{font-size:13px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--red)}
 h1{font-family:var(--f-display);font-weight:900;font-size:clamp(36px,6.2vw,64px);letter-spacing:-.015em;line-height:1.02;color:var(--ink)}
 .mast-top{display:flex;align-items:center;justify-content:space-between;gap:8px 16px;flex-wrap:wrap;margin-bottom:6px}
+.mast-r{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.cong-nav{display:inline-flex;border:1px solid var(--line);border-radius:999px;overflow:hidden}
+.cong-nav a{display:inline-flex;align-items:center;min-height:34px;padding:0 13px;font:600 13px var(--f-body);color:var(--soft);text-decoration:none}
+.cong-nav a+a{border-left:1px solid var(--line)}
+.cong-nav a[aria-current]{background:var(--pressed);color:var(--ink)}
 .theme-btn{min-height:36px;padding:0 12px;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--soft);font:600 13px var(--f-body);cursor:pointer}
 .theme-btn:hover{border-color:var(--accent);color:var(--accent)}
 .lede{margin:6px 0 0;color:var(--soft);max-width:60ch}
@@ -353,6 +358,10 @@ tr.vnames>td{background:var(--wash)}
 .status-line.warn{color:var(--stalled)}
 .outage{margin:0;font-size:13.5px;line-height:1.45;color:var(--soft);border-left:3px solid var(--stalled);padding:2px 0 2px 10px;max-width:68ch}
 .outage b{color:var(--stalled);font-weight:600}
+.newc{margin:0;padding:0 20px 14px;max-width:none}
+/* a finished Congress shows only its own records: today's seats, session and dates belong to the current one */
+.arch #session,.arch #season,.arch #sess-tog,.arch #nextup,.arch #g-next-col,.arch nav.tabs a[data-tab="watch"]{display:none}
+.ended{margin:0;font-size:14.5px;line-height:1.45;color:var(--ink);border-left:3px solid var(--red);padding:2px 0 2px 10px;max-width:72ch}
 
 /* what to watch */
 .nextup{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;font-size:14.5px;color:var(--soft);border-top:1px solid var(--rule);padding-top:12px}
@@ -534,7 +543,7 @@ details.wpast .wi.has-out .wd,details.wpast .wi.has-out .wb>p{opacity:.75}
   <div class="wrap"><div class="frame"><div class="frame-in">
     <div>
     <div class="mast-top"><div class="eyebrow" id="cong-label">120th Congress, House and Senate</div>
-      <button type="button" class="theme-btn" id="theme-btn" aria-label="Color theme: follows your device. Change">Theme: Auto</button></div>
+      <div class="mast-r"><nav class="cong-nav" id="cong-nav" aria-label="Congress" hidden></nav><button type="button" class="theme-btn" id="theme-btn" aria-label="Color theme: follows your device. Change">Theme: Auto</button></div></div>
     <h1>Congress Legislation Tracker</h1>
     <p class="lede">Bills that reached the floor + who wrote them and who stopped them</p>
     </div>
@@ -556,6 +565,7 @@ details.wpast .wi.has-out .wd,details.wpast .wi.has-out .wb>p{opacity:.75}
     <div class="nextup" id="nextup" hidden></div>
     <div class="status-line" id="status-line">Loading records…</div>
     <p class="outage" id="outage" role="status" hidden></p>
+    <p class="ended" id="ended" hidden></p>
   </div></div></div>
 </header>
 
@@ -571,10 +581,11 @@ details.wpast .wi.has-out .wd,details.wpast .wi.has-out .wb>p{opacity:.75}
 <section class="tab" data-tab="overview" aria-label="Overview">
 <details class="sec" id="glance" open>
   <summary><h2>At a glance</h2><span class="count" id="glance-count"></span></summary>
+  <p class="note newc" id="newc" hidden></p>
   <div class="sec-body glance">
     <div class="gcol"><h4>Scoreboard</h4><div class="score" id="g-score"></div></div>
     <div class="gcol"><h4>Latest actions</h4><ol class="feed" id="g-latest"></ol></div>
-    <div class="gcol"><h4>Coming up</h4><ol class="feed" id="g-next"></ol></div>
+    <div class="gcol" id="g-next-col"><h4>Coming up</h4><ol class="feed" id="g-next"></ol></div>
   </div>
 </details>
 <a class="cta" href="#how"><span><b>New here?</b> How a bill becomes law, what this site tracks and where the numbers come from.</span><span class="go-how" aria-hidden="true">How it works</span></a>
@@ -612,11 +623,6 @@ details.wpast .wi.has-out .wd,details.wpast .wi.has-out .wb>p{opacity:.75}
     <div class="fpanel">
       <div class="fchips" role="group" aria-label="Status" id="f-status"></div>
       <div class="filters">
-        <div class="seg" role="group" aria-label="Congress" id="f-cong">
-          <button type="button" data-v="all" aria-pressed="true">Both</button>
-          <button type="button" data-v="119" aria-pressed="false">119th</button>
-          <button type="button" data-v="120" aria-pressed="false">120th</button>
-        </div>
         <label class="flabel">Area <select id="f-area"><option value="all">Any area</option></select></label>
         <label class="search"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" style="color:var(--accent)"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input type="search" id="f-q" placeholder="Search a bill, member or state (MN, Texas)" aria-label="Search bills"></label>
         <button type="button" class="more-f" id="f-more" aria-expanded="false" aria-controls="f-extra">More filters</button>
@@ -755,7 +761,7 @@ details.wpast .wi.has-out .wd,details.wpast .wi.has-out .wb>p{opacity:.75}
       </div></div>
       <div><h3 class="kh">Tracked when</h3>
         <p style="margin:0;font-size:14.5px">A bill hits the floor: a recorded passage vote, a cloture or discharge fight, a veto or it becomes law. Hand-picked bills show at any stage.</p>
-        <div class="parties"><span><span class="pb" style="--c:var(--dem)">D</span> Democrat</span><span><span class="pb" style="--c:var(--rep)">R</span> Republican</span><span><span class="pb" style="--c:var(--ind)">I</span> Independent</span><span><span class="ref">119 REF</span> earlier Congress</span><span><span class="vb">VEHICLE</span> moving under another bill's number</span></div>
+        <div class="parties"><span><span class="pb" style="--c:var(--dem)">D</span> Democrat</span><span><span class="pb" style="--c:var(--rep)">R</span> Republican</span><span><span class="pb" style="--c:var(--ind)">I</span> Independent</span><span><span class="vb">VEHICLE</span> moving under another bill's number</span></div>
       </div>
     </div>
   </div>
@@ -771,7 +777,8 @@ details.wpast .wi.has-out .wd,details.wpast .wi.has-out .wb>p{opacity:.75}
       <li><b>Found two ways:</b> by each bill's latest action, and once a day by checking every roll call this Congress, so a vote isn't missed when later paperwork follows it.</li>
     </ul>
     <p><b>Statuses.</b> <b>Killed</b> means the bill's most recent decisive floor vote failed (cloture, a motion to proceed, passage, a fast-track vote, a discharge attempt or its rule) and nothing has moved it forward since. Routine failed motions, like a motion to recommit, don't count. A killed bill can still be revived until the Congress ends. <b>Passed both chambers</b> covers bills waiting on the President and bills where the House and Senate still have to agree on one version. <b>Vetoed</b> means the President vetoed it and no override succeeded.</p>
-    <p><span class="ref">AUTO</span> means a bill's facts come straight from Congress.gov and haven't been reviewed by hand yet. <span class="ref">119 REF</span> marks a bill from an earlier Congress kept for reference.</p>
+    <p><span class="ref">AUTO</span> means a bill's facts come straight from Congress.gov and haven't been reviewed by hand yet.</p>
+    <p><b>Past Congresses.</b> Bill numbers start over every two years, so each Congress has its own pages, picked at the top. When one ends, every bill that isn't law dies. Its records stop changing once the last bills on the President's desk are decided and the new laws have their numbers.</p>
   </div>
 </details>
 <details class="sec" id="vehicles" open>
@@ -865,7 +872,7 @@ details.wpast .wi.has-out .wd,details.wpast .wi.has-out .wb>p{opacity:.75}
 <button type="button" class="totop" id="totop" hidden>Back to top</button>
 
 <script src="names.js?v=76c87de1"></script>
-<script src="votes.js?v=76aa0972"></script>
+<script src="votes.js?v=9dfa203b"></script>
 <script>
 (function(){
 const STAGES=["Intro","Cmte","Floor","Ch. 1","Ch. 2","Pres.","Law"];
@@ -893,6 +900,11 @@ const ATT={rec:"● Recorded",role:"◐ By role",rep:"○ Reported"};
 const AREAS=["Housing","Health care","Child care","Taxation","Accountability & oversight","Voting & democracy","Labor & wages","Budget & appropriations","Civil rights","Immigration","Climate & energy","Courts & justice"];
 
 let bills=[], meta=null, loaded=false;
+// one Congress at a time: the current one, or a past one from data/archive with ?congress=119
+const WANT=+(new URLSearchParams(location.search).get("congress")||"").replace(/\D/g,"")||0;
+let ARCH=0, ARCHIVES=[], NOW_CONG=0;
+const dataFile=n=>ARCH?`data/archive/${ARCH}-${n}.json`:`data/${n}.json`;
+const nth=n=>n+(n%100>10&&n%100<14?"th":{1:"st",2:"nd",3:"rd"}[n%10]||"th");
 let RCD=null, RC_BY_BILL={};  // roll calls with member votes, loaded after the ledger
 const PAGE=25;
 const F={cong:"all",status:"all",area:"all",q:"",party:"all",bip:false,sort:"latest",shown:PAGE};
@@ -982,7 +994,7 @@ function sortBills(list){
 function resetBillFilters(){
   Object.assign(F,{cong:"all",status:"all",area:"all",q:"",party:"all",bip:false});
   $("#f-q").value="";$("#f-area").value="all";$("#f-party").value="all";$("#f-bip").checked=false;
-  $("#f-cong").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",String(x.dataset.v==="all")));
+  
 }
 /* a filter changed: back to the first page */
 function refilter(){F.shown=PAGE;renderBills();updateMore()}
@@ -1117,7 +1129,7 @@ function billCard(b){
 /* cosponsor names: their own file, fetched the first time someone opens a list.
    Each name is [name, party, seat, original]. Grouped by party, then by state. */
 let COS=null, cosLoading=null;
-function loadCosponsors(){return cosLoading||(cosLoading=fetch("data/cosponsors.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():{}).catch(()=>({})).then(j=>COS=j&&typeof j==="object"?j:{}))}
+function loadCosponsors(){return cosLoading||(cosLoading=fetch(dataFile("cosponsors")+"?t="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():{}).catch(()=>({})).then(j=>COS=j&&typeof j==="object"?j:{}))}
 function cosList(b){
   const names=(COS||{})[b.id], cu=vOrig(b)&&b.vehicle.url||b.url, cg=cu?`<a href="${esc(cu)}/cosponsors" target="_blank" rel="noopener">Full list on Congress.gov</a>`:"";
   if(!Array.isArray(names))return`<p class="muted">Names show up after this bill's next check with Congress.gov. ${cg}</p>`;
@@ -1142,7 +1154,7 @@ document.addEventListener("click",async e=>{
 const vOrig=b=>b&&b.vehicle&&b.vehicle.num&&b.vehicle.orig&&b.vehicle.orig.num?b.vehicle.orig:null;
 // what's left for the new text: the chamber doing the swap votes first, then the other one votes to accept that version
 function vehicleNext(b){
-  const o=vOrig(b);if(!o||["law","vetoed","killed"].includes(b.status))return"";
+  const o=vOrig(b);if(!o||ARCH||["law","vetoed","killed"].includes(b.status))return"";
   const name={H:"House",S:"Senate"}, did=Object.keys(o.passed||{}), p=b.passed||{};
   const order=["H","S"].sort((x,y)=>did.includes(x)-did.includes(y)), left=order.filter(c=>!p[c]);
   if(!left.length)return(b.reached||0)<5?"Delivery to the President for a signature or veto":"";
@@ -1217,8 +1229,8 @@ function renderBills(){
   const quiet=F.sort==="active"&&list.length&&!list.some(b=>activity(b));
   $("#bills-count").textContent=`${list.length} of ${bills.length}`+(sq?` · members from ${STATES[sq.st]}${sq.dist?`, district ${sq.dist}`:""}`:"")+(quiet?" · no floor activity in the last 30 days, so sorted by latest action":"");
   if(!loaded){$("#bill-list").innerHTML=`<div class="empty-state">Loading bill records…</div>`;return}
-  if(!bills.length){$("#bill-list").innerHTML=`<div class="empty-state">No bills on the ledger yet. Ask Claude to add one by number, e.g. “add H.R. 1234 to the ledger.”</div>`;return}
-  if(!list.length){$("#bill-list").innerHTML=`<div class="empty-state">${F.cong==="120"?"No 120th Congress bills have reached committee or floor action yet. The 120th convenes Jan 3, 2027.":"No bills match these filters."}</div>`;return}
+  if(!bills.length){$("#bill-list").innerHTML=`<div class="empty-state">No bill has reached the floor in the ${CONGRESS?nth(CONGRESS):"new"} Congress yet. They show up here once one does.</div>`;return}
+  if(!list.length){$("#bill-list").innerHTML=`<div class="empty-state">No bills match these filters.</div>`;return}
   const shown=list.slice(0,F.shown), left=list.length-shown.length;
   $("#bill-list").innerHTML=shown.map(billCard).join("")+(left?`<div class="more-bills"><button type="button" data-more="${PAGE}">Show ${Math.min(PAGE,left)} more</button>${left>PAGE?`<button type="button" class="ghost" data-more="all">Show all ${list.length}</button>`:""}<span class="muted">${shown.length} of ${list.length} shown</span></div>`:"");
 }
@@ -1346,7 +1358,7 @@ function renderMeta(){
   }
   const cur=bills.filter(b=>!b.reference).length, ref=bills.filter(b=>b.reference).length;
   $("#tracked-v").textContent=String(cur);
-  $("#tracked-s").textContent=`${CONGRESS?CONGRESS+"th":"current"} · plus ${ref} reference`;
+  $("#tracked-s").textContent=`${CONGRESS?nth(CONGRESS)+" Congress":"current"}${ref?` · plus ${ref} reference`:""}`;
 }
 
 /* season line: computed from meta.calendar */
@@ -1398,7 +1410,7 @@ function watchItem(e,today){
     if(n<=0&&today<=last)tag=`<span class="chip" style="--c:var(--law)">${n===0?"Today":"Underway"}</span>`;
     else if(n>0)tag=`<span class="chip" style="--c:var(${n<=7?"--stalled":"--muted"})">${n===1?"Tomorrow":`In ${n} days`}</span>`;
   }else tag=`<span class="chip" style="--c:var(--moving)">${esc(e.when||"Date not set")}</span>`;
-  const bl=(e.bills||[]).map(id=>{const b=bills.find(x=>x.id===id);return b?billLink(b):""}).filter(Boolean).join("");
+  const bl=(e.bills||[]).map(anyBill).filter(Boolean).join("");
   const src=(e.src||[]).map(([t,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`).join("");
   const o=e.outcome&&e.outcome.h?e.outcome:null;
   const out=o?outcomeBox(o):"";
@@ -1513,8 +1525,16 @@ function renderWatch(){
 
 /* tap a key date on the calendar: that day's events and outcomes open right under the calendar */
 let WDAY=null;
+// a link to a bill on this page or, for a past Congress's bill, on that Congress's page
+function anyBill(id){
+  const b=bills.find(x=>x.id===id);if(b)return billLink(b);
+  const m=/^(\d+)-([a-z]+)(\d+)$/.exec(id||""), c=m&&+m[1];
+  if(!m||c===CONGRESS||!(ARCHIVES.includes(c)||c===NOW_CONG))return"";
+  const mi=measureInfo(m[2]+m[3],c);
+  return`<a class="bl" href="${c===NOW_CONG?"./":`?congress=${c}`}#b-${esc(id)}"><span class="bl-n">${esc(mi?mi.label:id)}</span> <span class="bl-num">${nth(c)} Congress</span></a>`;
+}
 function outcomeBox(o){
-  const obl=(o.bills||[]).map(id=>{const b=bills.find(x=>x.id===id);return b?billLink(b):""}).filter(Boolean).join("");
+  const obl=(o.bills||[]).map(anyBill).filter(Boolean).join("");
   return`<div class="wout"><span class="k">${o.k||"What happened"}</span><b>${esc(o.h)}</b>${o.t?`<p>${esc(o.t)}</p>`:""}${obl?`<div class="wbills">On this site: ${obl}</div>`:""}${(o.src||[]).length?`<div class="wsrc">Sources: ${o.src.map(([t,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`).join("")}</div>`:""}</div>`;
 }
 function renderDay(){
@@ -1567,10 +1587,10 @@ function tdCard(x,day){
   return`<article class="td-card" style="--c:var(${c})">
     <div class="td-kick">${esc(RC.moveText(m))}${rest.length?`<small>Also: ${esc(rest.map(RC.moveText).join(" · "))}</small>`:""}</div>
     <h3>${billLink(b)}</h3>${veh?`<p class="td-veh">Moving under ${esc((veh.orig&&veh.orig.num)||b.num)}, a bill number reused to carry the text of ${esc(veh.num||veh.label)}.</p>`:""}
-    <ol class="td-track" aria-label="Where it stands">${RC.track(b).map(s=>`<li class="${s.s}">${TD_S[s.k]?`<span class="tl-l">${esc(s.k)}</span><span class="tl-s">${TD_S[s.k]}</span>`:esc(s.k)}</li>`).join("")}</ol>
+    <ol class="td-track" aria-label="Where it stands">${RC.track(b,!!ARCH).map(s=>`<li class="${s.s}">${TD_S[s.k]?`<span class="tl-l">${esc(s.k)}</span><span class="tl-s">${TD_S[s.k]}</span>`:esc(s.k)}</li>`).join("")}</ol>
     <dl>
       <dt>What it does</dt><dd>${sum?`${esc(sum.t)}<span class="src">Congressional Research Service summary${sum.v?` (${esc(sum.v)})`:""}</span>`:`<span class="src">${veh?"No summary of the new text yet.":"The Congressional Research Service hasn't posted a summary yet."}</span>`}</dd>
-      <dt>Is it law?</dt><dd>${esc(RC.lawLine(b))}</dd>
+      <dt>Is it law?</dt><dd>${esc(RC.lawLine(b,!!ARCH))}</dd>
       ${why?`<dt>What the vote did</dt><dd>${esc(why)}</dd>`:""}
       ${v?`<dt>The vote</dt><dd>${tdBars(v)}${v.u?`<span class="src"><a href="${esc(v.u)}" target="_blank" rel="noopener">${m.ch==="S"?"Senate":"House"} roll call ${esc(v.n)}</a></span>`:""}</dd>`:""}
     </dl></article>`;
@@ -1586,7 +1606,7 @@ function renderToday(){
   const day=TDAY, i=TDAYS.indexOf(day);
   box("prev").disabled=i>=TDAYS.length-1;box("next").disabled=i<=0;
   box("date").textContent=(day===today?"Today · ":"")+wk(day).toLocaleDateString("en-US",{weekday:"long",month:"long",day:"numeric",year:"numeric"});
-  box("note").hidden=!(i===0&&day!==today);box("note").textContent="Nothing has moved on the floor yet today, so this is the latest day that had floor action.";
+  box("note").hidden=!(i===0&&day!==today);box("note").textContent=ARCH?`The last day with floor action in the ${nth(ARCH)} Congress.`:"Nothing has moved on the floor yet today, so this is the latest day that had floor action.";
   const moves=RC.dayMoves(bills,day), top=moves.slice(0,6), also=moves.slice(6);
   box("bills").innerHTML=top.map(x=>{try{return tdCard(x,day)}catch(e){console.warn("Today card skipped",e);return""}}).join("")||`<p class="muted">No bills this site tracks moved on the floor this day.</p>`;
   box("also").hidden=!also.length;
@@ -1622,7 +1642,7 @@ $("#td-next").addEventListener("click",()=>{const i=TDAYS.indexOf(TDAY);if(i>0){
 $("#p-st").addEventListener("change",e=>{PS.st=e.target.value;try{PS.st?localStorage.setItem("peopleState",PS.st):localStorage.removeItem("peopleState")}catch(_){}renderNames()});
 $("#p-q").addEventListener("input",e=>{PS.q=e.target.value.trim().toLowerCase();renderNames()});
 document.addEventListener("click",e=>{if(!e.target.closest("#p-tobills"))return;e.preventDefault();
-  const cong=F.cong;resetBillFilters();F.cong=cong;$("#f-cong").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",String(x.dataset.v===cong)));
+  const cong=F.cong;resetBillFilters();F.cong=cong;
   F.q=STATES[PS.st]||PS.st;$("#f-q").value=F.q;$("#bills").open=true;refilter();go("bills")});
 
 /* phone header: show or hide the session details */
@@ -1745,13 +1765,12 @@ function renderAll(){
 }
 
 /* interactions */
-$("#f-cong").addEventListener("click",e=>{const btn=e.target.closest("button");if(!btn)return;F.cong=btn.dataset.v;F.shown=PAGE;$("#f-cong").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",String(x===btn)));renderAll()});
 $("#g-score").addEventListener("click",e=>{const btn=e.target.closest("button[data-status]");if(!btn)return;
-  const cong=F.cong;resetBillFilters();F.cong=cong;$("#f-cong").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",String(x.dataset.v===cong)));
+  const cong=F.cong;resetBillFilters();F.cong=cong;
   F.status=btn.dataset.status;$("#bills").open=true;refilter();go("bills")});
 $("#agenda-grid").addEventListener("click",e=>{
   const g=e.target.closest("button.ag-go");
-  if(g){const cong=F.cong;resetBillFilters();F.cong=cong;$("#f-cong").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",String(x.dataset.v===cong)));F.area=g.dataset.area;$("#f-area").value=F.area;$("#bills").open=true;refilter();go("bills");return}
+  if(g){const cong=F.cong;resetBillFilters();F.cong=cong;F.area=g.dataset.area;$("#f-area").value=F.area;$("#bills").open=true;refilter();go("bills");return}
   const btn=e.target.closest("button.ag-more");if(!btn)return;const a=btn.dataset.area;AG_OPEN.has(a)?AG_OPEN.delete(a):AG_OPEN.add(a);renderAgenda()});
 $("#f-status").addEventListener("click",e=>{const btn=e.target.closest("button");if(!btn)return;F.status=btn.dataset.v;refilter()});
 $("#f-area").addEventListener("change",e=>{F.area=e.target.value;refilter()});
@@ -1790,6 +1809,9 @@ function show(tab){
 function tabsTop(){const hd=document.querySelector("header.top");return Math.max(0,Math.round(hd.getBoundingClientRect().bottom+window.scrollY))}
 function route(initial){
   const h=decodeURIComponent(location.hash.slice(1));
+  // a link to another Congress's bill: old links keep working after that Congress is archived
+  const o=/^(?:b|fn)-(\d+)-/.exec(h), c=o?+o[1]:0;
+  if(loaded&&c&&c!==CONGRESS&&(ARCHIVES.includes(c)||c===NOW_CONG)){location.replace((c===NOW_CONG?location.pathname:`?congress=${c}`)+"#"+h);return}
   let tab=TAB_IDS.includes(h)?h:null, target=null;
   if(!tab&&h){target=document.getElementById(h);
     if(!target){const m=h.match(/^b-(.+)$/)||h.match(/^fn-(.+)-\d+$/);if(m&&ensureBill(m[1]))target=document.getElementById(h)}const p=target&&target.closest(".tab");tab=p?p.dataset.tab:null}
@@ -1817,16 +1839,40 @@ renderAll();
 
 /* data: site/data/ledger.json, refreshed by the GitHub Actions schedule */
 const statusLine=$("#status-line");
+/* which Congress this is, the switch between them and a line on top of a finished one */
+function congressBar(D){
+  if(CONGRESS)$("#cong-label").textContent=`${nth(CONGRESS)} Congress, House and Senate`;
+  const nav=$("#cong-nav"), all=[NOW_CONG,...ARCHIVES].filter(Boolean);
+  const tab=()=>TAB_IDS.includes(CURTAB)&&CURTAB!=="overview"?"#"+CURTAB:"";
+  nav.hidden=all.length<2;
+  nav.innerHTML=all.map(c=>`<a data-c="${c}" href="${c===NOW_CONG?"./":`?congress=${c}`}"${c===CONGRESS?' aria-current="page"':""}>${nth(c)}</a>`).join("");
+  nav.onclick=e=>{const a=e.target.closest("a");if(a)a.hash=tab()};  // stay on the same tab
+  const end=$("#ended"), open=ARCH?bills.filter(b=>b.status==="passed2"&&(b.reached||0)>=5).length:0;
+  end.hidden=!ARCH;document.documentElement.classList.toggle("arch",!!ARCH);
+  if(ARCH){
+    STATUS.moving.l="Ran out of time";
+    end.textContent=`The ${nth(ARCH)} Congress ended ${fmtD(D.ended)}. Bills it hadn't finished by then died and have to be introduced again.${open?` ${open} ${open===1?"bill was":"bills were"} already with the President and can still be signed.`:""}`;
+    document.title=`${nth(ARCH)} Congress · ${document.title.replace(/^.* · /,"")}`;
+  }
+  const nc=$("#newc");nc.hidden=!!ARCH||bills.length>0||!ARCHIVES.length;
+  if(!nc.hidden)nc.innerHTML=`The ${nth(CONGRESS)} Congress just started, so nothing has reached the floor yet. Bills show up here once they do. <a href="?congress=${ARCHIVES[0]}">See the ${nth(ARCHIVES[0])} Congress</a>`;
+  $("#agenda").hidden=!nc.hidden;
+}
 const fmtStamp=s=>{try{return new Date(s).toLocaleString("en-US",{month:"short",day:"numeric",hour:"numeric",minute:"2-digit",timeZone:"America/Chicago",timeZoneName:"short"})}catch(e){return String(s)}};
 async function load(){
   try{
     const r=await fetch("data/ledger.json?t="+Date.now(),{cache:"no-store"});
     if(!r.ok)throw new Error("HTTP "+r.status);
     const L=await r.json();
-    bills=(L.bills||[]).filter(b=>b&&b.id);meta=L.meta||{};VOTES=L.votes||{senate:[],house:[]};LVOTES=VOTES;CONGRESS=L.congress||null;
+    NOW_CONG=L.congress||0;ARCHIVES=(L.archives||[]).map(Number);ARCH=ARCHIVES.includes(WANT)&&WANT!==NOW_CONG?WANT:0;
+    let D=L;
+    if(ARCH){const a=await fetch(`data/archive/${ARCH}.json?t=`+Date.now(),{cache:"no-store"});if(!a.ok)throw new Error("HTTP "+a.status);D=await a.json()}
+    bills=(D.bills||[]).filter(b=>b&&b.id);meta=L.meta||{};VOTES=D.votes||{senate:[],house:[]};LVOTES=VOTES;CONGRESS=D.congress||null;
+    VOTE_DAYS=null;
     loaded=true;statusLine.classList.remove("warn");
-    statusLine.textContent=L.generatedAt?`Last change ${fmtStamp(L.generatedAt)} · checked daily, more often in session`:"";
-    LEDGER_FLOOR=L.floor||{};
+    statusLine.textContent=D.generatedAt?`Last change ${fmtStamp(D.generatedAt)}${ARCH?"":" · checked daily, more often in session"}`:"";
+    LEDGER_FLOOR=ARCH?{}:L.floor||{};
+    try{congressBar(D)}catch(e){console.warn("Congress switcher skipped",e)}
     const out=$("#outage"),O=L.outage||{},srcs=O.sources||(O.since?{congress:O.since}:{});
     const SRC={congress:["Congress.gov","the newest bill actions"],clerk:["The House Clerk's vote records","the newest House votes"],
       voteview:["Voteview","the newest Senate votes"],hfloor:["The House floor schedule","this week's House schedule"]};
@@ -1849,8 +1895,10 @@ function loadRollcalls(){return rcLoading||(rcLoading=fetchRollcalls())}
 async function fetchRollcalls(){
   if(loaded)$("#votes-count").textContent="Loading every roll call…";
   try{
-    const r=await fetch("data/rollcalls.json?t="+Date.now(),{cache:"no-store"});if(!r.ok)return;
-    const R=await r.json();if(!R||!R.votes||!R.votes.length)return;
+    const r=await fetch(dataFile("rollcalls")+"?t="+Date.now(),{cache:"no-store"});if(!r.ok)return renderVotes();
+    const R=await r.json();
+    // none yet in a new Congress, or a file that hasn't caught up with it: the recent votes stand
+    if(!R||!R.votes||!R.votes.length||(R.congress&&CONGRESS&&R.congress!==CONGRESS))return renderVotes();
     // Voteview uses formal first names (Bernard Sanders); borrow Congress.gov's (Bernie) where
     // the same state and last name sponsor a tracked bill
     const last=n=>String(n||"").trim().split(/\s+/).pop().toLowerCase().replace(/[^a-z'-]/g,"");

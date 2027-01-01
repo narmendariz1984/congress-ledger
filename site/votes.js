@@ -259,12 +259,13 @@
     return { first, other, when: (op[first] && op[first].d) || "", otherDone: !!after(other), backDone: !!after(first) };
   }
 
-  function track(b) {
+  function track(b, ended) {
+    const over = ended && (b.reached || 0) < 5;  // its Congress ended first, so nothing is next
     const vr = vehicleRoute(b);
     if (vr && b.status !== "law" && b.status !== "vetoed" && b.status !== "killed") {
       const steps = [["Introduced", true], [CH[vr.other], vr.otherDone], [`${CH[vr.first]} again`, vr.backDone], ["President", false], ["Law", false]];
       let now = false;
-      return steps.map(([k, done]) => done ? { k, s: "done" } : !now ? (now = true, { k, s: "now" }) : { k, s: "todo" });
+      return steps.map(([k, done]) => done ? { k, s: "done" } : !now && !over ? (now = true, { k, s: "now" }) : { k, s: "todo" });
     }
     const origin = /^S/i.test(String(b.num || "").replace(/[^A-Za-z]/g, "")) ? "S" : "H";
     const o = b.outcome || {}, law = b.status === "law", veto = b.status === "vetoed";
@@ -275,13 +276,13 @@
     return steps.map(([k, done]) => {
       if (k === "Vetoed") return { k, s: "no" };
       if (done) return { k, s: "done" };
-      if (!now && b.status !== "killed" && !veto) { now = true; return { k, s: "now" }; }
+      if (!now && !over && b.status !== "killed" && !veto) { now = true; return { k, s: "now" }; }
       return { k, s: "todo" };
     });
   }
 
   // "Is it law?" in plain words
-  function lawLine(b) {
+  function lawLine(b, ended) {
     const o = b.outcome || {}, p = b.passed || {}, who = o.pres ? `President ${String(o.pres).split(" ").pop()}` : "the President";
     const when = o.d ? new Date(o.d + "T12:00:00").toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" }) : "";
     if (b.status === "law") return /without signature/i.test(o.where || "") ? `Yes. It became law without a signature${when ? ` on ${when}` : ""}.`
@@ -290,6 +291,7 @@
     if (b.status === "killed") return "No. It failed on the floor.";
     if ((b.reached || 0) >= 5) return "Not yet. Both chambers passed it and it's with the President.";
     const vr = vehicleRoute(b);
+    if (ended && vr) return "No. The Congress ended before both chambers passed the new text.";
     if (vr) {
       const mo = vr.when ? new Date(vr.when + "T12:00:00").toLocaleDateString("en-US", { month: "long", year: "numeric" }) : "";
       if (vr.otherDone && vr.backDone) return "Not yet. Both chambers passed the same text; the President is next.";
@@ -297,6 +299,12 @@
       return `Not yet. The ${CH[vr.first]} passed this bill number with its old text${mo ? ` in ${mo}` : ""}. If the ${CH[vr.other]} passes the new text, it goes back to the ${CH[vr.first]}.`;
     }
     const origin = /^S/i.test(String(b.num || "").replace(/[^A-Za-z]/g, "")) ? "S" : "H", other = origin === "H" ? "S" : "H";
+    if (ended) {
+      const end = "before the Congress ended";
+      if (b.reached === 4 || (p[origin] && p[other])) return `No. Both chambers passed a version, but it didn't reach the President ${end}.`;
+      const did = p[origin] ? origin : p[other] ? other : "";
+      return did ? `No. It passed the ${CH[did]}, but the ${CH[did === "H" ? "S" : "H"]} didn't pass it ${end}.` : `No. Neither chamber passed it ${end}.`;
+    }
     if (b.reached === 4 || (p[origin] && p[other])) return "Not yet. Both chambers passed it, but it hasn't been sent to the President.";
     if (p[origin]) return `Not yet. It passed the ${CH[origin]}; the ${CH[other]} is next.`;
     if (p[other]) return `Not yet. It passed the ${CH[other]}; the ${CH[origin]} is next.`;

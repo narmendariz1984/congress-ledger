@@ -44,6 +44,14 @@ The What to watch tab and the calendar feed at `https://floorvotes.org/watch.ics
 
 Edit that file on GitHub and the next refresh rebuilds the page data and `site/watch.ics`, so subscribers get the change. Keep the `id` the same when a date moves; calendars use it to update the event instead of adding a second one. Set `watchUpdated` to the day you edited.
 
+## When a Congress ends
+
+Bill and roll call numbers start over every two years, so the page shows one Congress at a time. The first refresh after noon Eastern on Jan 3 of an odd year moves the old one to `site/data/archive/` (`119.json`, `119-rollcalls.json`, `119-cosponsors.json`) and starts the new one empty. Nothing needs to be edited for that. The page lists past Congresses at the top and opens one with `?congress=119`; old links such as `#b-119-hr1` still work.
+
+Bills already sent to the President can be signed after Jan 3 and law numbers come weeks later, so those archived bills are re-read about once a day until they're settled or April 1. An archive is never overwritten.
+
+By hand each January: `meta.calendar` (both chambers' schedules and the funding date), the seat counts and the What to watch dates in `data/curated.json`.
+
 ## Secrets
 
 The Congress.gov key lives only in **Settings → Secrets and variables → Actions** as `CONGRESS_API_KEY`. It is never written to a file or printed in logs. Don't commit keys; `.gitignore` blocks `.env` files.

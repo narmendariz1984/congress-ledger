@@ -20,7 +20,9 @@ try {
 if (L) {
   const bills = L.bills || [];
   const congress = L.congress || 119;
-  if (bills.length < 50) err.push(`only ${bills.length} bills (expected hundreds); discovery or the API may be failing`);
+  // a new Congress starts at zero and takes months to fill up
+  const age0 = (Date.now() - Date.UTC(1789 + 2 * (congress - 1), 0, 3, 17)) / 864e5;
+  if (bills.length < 50 && age0 > 200) err.push(`only ${bills.length} bills (expected hundreds); discovery or the API may be failing`);
 
   // bills: every one needs a number, a title and a readable name
   const ids = new Set(), badNames = [];
@@ -60,8 +62,8 @@ if (L) {
   if (house.length && noTally.length > house.length / 4) err.push(`${noTally.length} of ${house.length} House votes have no tally; the House vote endpoint may have changed`);
   else if (noTally.length) warn.push(`${noTally.length} House votes have no tally: ${noTally.slice(0, 8).join(", ")}`);
   if (bareType.length) warn.push(`${bareType.length} House votes show only the vote type, not the question: ${bareType.slice(0, 8).join(", ")}`);
-  if (!senate.length) warn.push("no Senate votes; Voteview may be unreachable");
-  if (!house.length) warn.push("no House votes; the House vote endpoint may be unreachable");
+  if (!senate.length && age0 > 30) warn.push("no Senate votes; Voteview may be unreachable");
+  if (!house.length && age0 > 7) warn.push("no House votes; the House vote endpoint may be unreachable");
 
   // What to watch (meta.watch, hand-edited in data/curated.json)
   const W = L.meta?.watch || [];
@@ -79,6 +81,7 @@ if (L) {
   let VJ = null;
   try { VJ = JSON.parse(readFileSync(new URL("../data/vehicles.json", import.meta.url), "utf8")); } catch { warn.push("data/vehicles.json is missing or isn't valid JSON"); }
   for (const e of VJ?.vehicles || []) {
+    if (!String(e.bill || "").startsWith(`${congress}-`)) continue;  // a past Congress's, in its archive
     const b = bills.find(x => x.id === e.bill);
     if (!b) warn.push(`vehicles.json lists ${e.bill}, but it isn't on the site yet`);
     else if (!b.vehicle) warn.push(`${b.num} is listed in vehicles.json but has no vehicle note`);
@@ -94,7 +97,7 @@ if (L) {
     if (bad.length) err.push(`${bad.length} roll calls have member votes that don't line up with the member list`);
     for (const ch of ["H", "S"]) {
       const vs = (RCJ.votes || []).filter(v => v.ch === ch);
-      if (!vs.length) warn.push(`rollcalls.json has no ${ch === "H" ? "House" : "Senate"} roll calls`);
+      if (!vs.length && age0 > 30) warn.push(`rollcalls.json has no ${ch === "H" ? "House" : "Senate"} roll calls`);
       const latest = vs.reduce((m, v) => (v.d > m ? v.d : m), "");
       const ledgerLatest = (ch === "H" ? house : senate).reduce((m, v) => (v.d > m ? v.d : m), "");
       if (latest && ledgerLatest && (Date.parse(ledgerLatest) - Date.parse(latest)) / 864e5 > 7)

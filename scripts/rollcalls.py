@@ -31,7 +31,10 @@ STATE = ROOT / "data" / "rollcalls_state.json"
 UA = "congress-ledger/1.0 (+https://github.com/narmendariz1984/congress-ledger)"
 BASE = "https://voteview.com/static/data/out"
 MIN_HOURS = 4
-CONGRESS = int(os.environ.get("CONGRESS", "119"))
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from fetch import congress_now  # noqa: E402
+
+CONGRESS = int(os.environ.get("CONGRESS") or congress_now(dt.datetime.now(dt.timezone.utc))[0])
 PARTY = {"100": "D", "200": "R"}
 # Voteview cast codes: 1-3 yea (incl. paired, announced), 4-6 nay, 7-8 present, 9 not voting, 0 not a member
 CAST = {"1": "Y", "2": "Y", "3": "Y", "4": "N", "5": "N", "6": "N", "7": "P", "8": "P", "9": "."}
@@ -154,7 +157,7 @@ def load(p: Path, default):
 def main() -> int:
     now = dt.datetime.now(dt.timezone.utc)
     state = load(STATE, {})
-    force = os.environ.get("FORCE") == "1" or not OUT.exists()
+    force = os.environ.get("FORCE") == "1" or not OUT.exists() or (load(OUT, {}).get("congress") or CONGRESS) != CONGRESS
     if not force and state.get("lastCheck"):
         age = (now - dt.datetime.fromisoformat(state["lastCheck"])).total_seconds() / 3600
         if age < MIN_HOURS:
@@ -162,22 +165,30 @@ def main() -> int:
             return 0
     mod = state.setdefault("lastModified", {})
     try:
-        rc = {}
+        rc, none_yet = {}, set()
         changed = force
         for ch in ("H", "S"):
             u = url("rollcalls", ch)
-            status, body, lm = get(u, None if force else mod.get(u))
+            try:
+                status, body, lm = get(u, None if force else mod.get(u))
+            except urllib.error.HTTPError as e:
+                if e.code != 404:
+                    raise
+                none_yet.add(ch)  # a new Congress: no file until that chamber's first vote
+                continue
             if status != 304:
                 rc[ch], changed = rows(body), True
                 if lm:
                     mod[u] = lm
         state["lastCheck"] = now.isoformat(timespec="seconds")
-        if not changed:
-            print("roll calls: Voteview unchanged since last check")
+        if not changed or none_yet == {"H", "S"}:
+            print("roll calls: Voteview has no votes for this Congress yet" if none_yet == {"H", "S"} else "roll calls: Voteview unchanged since last check")
             STATE.write_text(json.dumps(state, indent=1) + "\n", encoding="utf-8")
             return 0
         out = {"congress": CONGRESS, "src": "Voteview (UCLA), voteview.com", "members": {}, "votes": []}
         for ch in ("H", "S"):
+            if ch in none_yet:
+                continue
             if ch not in rc:
                 rc[ch] = rows(get(url("rollcalls", ch))[1])
             mem = rows(get(url("members", ch))[1])

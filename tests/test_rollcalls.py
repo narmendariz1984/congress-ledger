@@ -9,6 +9,8 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
 import rollcalls as R  # noqa: E402
 
+R.CONGRESS = 119  # the sample rows below are from the 119th, whatever today is
+
 
 def csv_rows(text):
     return R.rows(text.encode())
@@ -81,6 +83,33 @@ class Interval(unittest.TestCase):
                 self.assertEqual(R.main(), 0)
             finally:
                 R.OUT, R.STATE, R.get = old
+
+    def test_new_congress_starts_from_an_empty_file(self):
+        def get(u, since=None, timeout=120):
+            if "S120" in u:  # the House votes first; the Senate has no file yet
+                raise R.urllib.error.HTTPError(u, 404, "Not Found", {}, None)
+            kind = u.rsplit("/", 2)[1]
+            body = {"rollcalls": "congress,chamber,rollnumber,date,session,clerk_rollnumber,yea_count,nay_count,bill_number,vote_result,vote_desc,vote_question\n120,House,1,2027-01-06,1,3,258,172,HR1,Passed,x,On Passage\n",
+                    "members": "congress,chamber,icpsr,district_code,state_abbrev,party_code,bioname\n120,House,1,5,MN,100,\"OMAR, Ilhan\"\n",
+                    "votes": "congress,chamber,rollnumber,icpsr,cast_code\n120,House,1,1,1\n"}[kind]
+            return 200, body.encode(), "x"
+        with tempfile.TemporaryDirectory() as d:
+            old = (R.OUT, R.STATE, R.get, R.CONGRESS, R.ROOT)
+            R.OUT, R.STATE, R.get, R.CONGRESS, R.ROOT = Path(d) / "rollcalls.json", Path(d) / "state.json", get, 120, Path(d)
+            try:
+                R.OUT.write_text('{"congress": 119, "votes": [1]}')
+                self.assertEqual(R.main(), 0)
+                out = json.loads(R.OUT.read_text())
+                self.assertEqual((out["congress"], [v["n"] for v in out["votes"]], list(out["members"])), (120, [3], ["H"]))
+                R.STATE.write_text("{}")
+                def none(u, since=None, timeout=120):
+                    raise R.urllib.error.HTTPError(u, 404, "Not Found", {}, None)
+                R.get = none
+                R.OUT.write_text('{"congress": 120, "members": {}, "votes": []}')
+                self.assertEqual(R.main(), 0)  # no votes at all yet: quiet, file untouched
+                self.assertEqual(json.loads(R.OUT.read_text())["votes"], [])
+            finally:
+                R.OUT, R.STATE, R.get, R.CONGRESS, R.ROOT = old
 
     def test_unreachable_voteview_keeps_the_last_file(self):
         with tempfile.TemporaryDirectory() as d:
