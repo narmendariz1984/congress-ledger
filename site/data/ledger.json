@@ -81618,7 +81618,7 @@
    "items": [
     {
      "how": "rule",
-     "id": "119-hr1",
+     "id": "120-hr1",
      "num": "H.R. 1",
      "t": "Protecting Healthcare and Lowering Costs Act of 2027"
     },
@@ -81708,13 +81708,13 @@
     },
     {
      "how": "rule",
-     "id": "119-hr10",
+     "id": "120-hr10",
      "num": "H.R. 10",
      "t": "Richard L. Trumka Protecting the Right to Organize Act of 2027"
     },
     {
      "how": "rule",
-     "id": "119-hr7",
+     "id": "120-hr7",
      "num": "H.R. 7",
      "t": "American Family Act"
     },
@@ -81732,7 +81732,7 @@
     },
     {
      "how": "rule",
-     "id": "119-hr2",
+     "id": "120-hr2",
      "num": "H.R. 2",
      "t": "Women's Health Protection Act of 2027"
     },
@@ -81744,7 +81744,7 @@
     },
     {
      "how": "rule",
-     "id": "119-hr6",
+     "id": "120-hr6",
      "num": "H.R. 6",
      "t": "American Dream and Promise Act of 2027"
     },
@@ -81756,7 +81756,7 @@
     },
     {
      "how": "rule",
-     "id": "119-hr8",
+     "id": "120-hr8",
      "num": "H.R. 8",
      "t": "Universal Background Checks Act"
     },
@@ -81768,7 +81768,7 @@
     },
     {
      "how": "other",
-     "id": "119-hres5",
+     "id": "120-hres5",
      "num": "H. Res. 5",
      "t": "Adopting the Rules of the House of Representatives for the One Hundred Twentieth Congress, and for other purposes."
     },
@@ -81784,7 +81784,7 @@
   },
   "senate": []
  },
- "generatedAt": "2027-01-01T22:51:12+00:00",
+ "generatedAt": "2027-01-01T22:52:34+00:00",
  "meta": {
   "calendar": {
    "after": "2028 schedule not posted",
