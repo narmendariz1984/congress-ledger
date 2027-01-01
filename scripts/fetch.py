@@ -1022,9 +1022,6 @@ def parse_house_floor(xml: bytes, congress: int) -> dict | None:
     if root.tag != "floorschedule" or not (root.get("week-date") or "")[:10]:
         return None
     week = root.get("week-date")[:10]
-    # days before a new Congress starts the file already lists its bills, under its numbers
-    if (root.get("congress-num") or "").strip().isdigit():
-        congress = int(root.get("congress-num"))
     items = []
     for cat in root.findall("category"):
         typ = (cat.get("type") or "").lower()
@@ -1058,7 +1055,13 @@ def house_floor(now: dt.datetime, congress: int, prev: dict | None, fetch=None, 
     With nothing posted the file isn't always a plain 404, so an unreadable answer only counts as
     an outage when something should be there."""
     fetch = fetch or (lambda u: _get(u, timeout=30))
-    week = floor_week(now, house_days).isoformat()
+    monday = floor_week(now, house_days)
+    week = monday.isoformat()
+    # The week of Dec 28, 2026 held one House day, Jan 3, so its file listed the new Congress's bills
+    # while still calling itself the 119th's. The House's next day that week decides whose numbers they are
+    ahead = [d for i in range(7) if (d := monday + dt.timedelta(days=i)).isoformat() in (house_days or ()) and d >= now.astimezone(CT).date()]
+    if ahead:
+        congress = max(congress, current_congress(ahead[0])[0])
     prev = prev if (prev or {}).get("week") == week else None
     try:
         body = fetch(HFLOOR.format(d=week.replace("-", "")))

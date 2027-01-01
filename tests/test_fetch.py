@@ -878,12 +878,15 @@ class HouseFloor(unittest.TestCase):
         self.assertEqual(f["u"], "https://docs.house.gov/floor/Default.aspx?date=2026-11-09")
 
     def test_bills_posted_early_for_the_next_congress_keep_its_numbers(self):
-        # Jan 1, 2027: the week of Dec 28 listed the 120th's H.R. 1, which the site linked to the 119th's
-        xml = (b'<floorschedule congress-num="120" week-date="2026-12-28"><category type="Items that may be considered pursuant to a rule"><floor-items>'
+        # Jan 1, 2027: the week of Dec 28 listed the 120th's H.R. 1, which the site linked to the 119th's.
+        # The file still said congress-num 119; the only House day that week was Jan 3
+        xml = (b'<floorschedule congress-num="119" week-date="2026-12-28"><category type="Items that may be considered pursuant to a rule"><floor-items>'
                b'<floor-item><legis-num></legis-num><floor-text>[The legislation listed below is being made available on this page because H. Res. 5 provides for their consideration.]</floor-text></floor-item>'
                b'<floor-item><legis-num>H.R. 1</legis-num><floor-text>Protecting Healthcare and Lowering Costs Act of 2027</floor-text></floor-item>'
                b'</floor-items></category></floorschedule>')
-        self.assertEqual([(i["id"], i["num"]) for i in F.parse_house_floor(xml, 119)["items"]], [("120-hr1", "H.R. 1")])
+        ids = lambda day, days: [(i["id"], i["num"]) for i in F.house_floor(self._dt.datetime(*day, 18, 0, tzinfo=self._dt.timezone.utc), 119, None, lambda u: xml, days)["items"]]
+        self.assertEqual(ids((2027, 1, 1), {"2027-01-03", "2027-01-04"}), [("120-hr1", "H.R. 1")])
+        self.assertEqual(ids((2026, 12, 29), {"2026-12-30", "2027-01-03"}), [("119-hr1", "H.R. 1")])  # the old Congress still has a day left
 
     def test_a_weekend_session_stays_on_this_weeks_schedule(self):
         at = lambda d: self._dt.datetime(2027, 1, d, 18, 0, tzinfo=self._dt.timezone.utc)
