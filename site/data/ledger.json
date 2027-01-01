@@ -81798,7 +81798,7 @@
    }
   ]
  },
- "generatedAt": "2027-01-01T22:43:13+00:00",
+ "generatedAt": "2027-01-01T22:49:06+00:00",
  "meta": {
   "calendar": {
    "after": "2028 schedule not posted",
@@ -82384,783 +82384,1983 @@
   "house": [
    {
     "ch": "H",
-    "d": "2026-09-15",
-    "measure": "HJRES 210",
-    "n": 306,
-    "n_": "211",
-    "q": "On Passage",
-    "result": "Passed",
-    "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"California State Nonroad Engine Pollution Control Standards; Ocean-Going Vessels At-Berth; Notice of Decision\".",
-    "type": "Yea-and-Nay",
-    "u": "https://clerk.house.gov/Votes/2026306",
-    "y": "216"
-   },
-   {
-    "ch": "H",
-    "d": "2026-09-15",
-    "measure": "HR 9500",
-    "n": 305,
-    "n_": "17",
-    "q": "On Motion to Suspend the Rules and Pass, as Amended",
-    "result": "Passed",
-    "title": "Tax Relief for Fraud Victims Act",
+    "d": "2026-12-21",
+    "measure": "HR 6504",
+    "n": 383,
+    "n_": "150",
+    "p": {
+     "D": [
+      15,
+      150,
+      0,
+      48
+     ],
+     "I": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "R": [
+      167,
+      0,
+      0,
+      51
+     ]
+    },
+    "q": "On Motion to Suspend the Rules and Concur in the Senate Amendments",
+    "result": "Failed",
+    "title": "Haiti Economic Lift Program Extension Act",
     "type": "2/3 Yea-And-Nay",
-    "u": "https://clerk.house.gov/Votes/2026305",
-    "y": "408"
+    "u": "https://clerk.house.gov/Votes/2026383",
+    "y": "182"
    },
    {
     "ch": "H",
-    "d": "2026-09-15",
-    "measure": "HR 8278",
-    "n": 302,
+    "d": "2026-12-21",
+    "measure": "S 6088",
+    "n": 382,
+    "n_": "0",
+    "p": {
+     "D": [
+      165,
+      0,
+      0,
+      48
+     ],
+     "I": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "R": [
+      166,
+      0,
+      0,
+      52
+     ]
+    },
+    "q": "On Motion to Suspend the Rules and Pass",
+    "result": "Passed",
+    "title": "Export Controls Modernization Act",
+    "type": "2/3 Yea-And-Nay",
+    "u": "https://clerk.house.gov/Votes/2026382",
+    "y": "331"
+   },
+   {
+    "ch": "H",
+    "d": "2026-12-21",
+    "measure": "S 2440",
+    "n": 381,
+    "n_": "173",
+    "p": {
+     "D": [
+      0,
+      164,
+      0,
+      49
+     ],
+     "I": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "R": [
+      159,
+      9,
+      0,
+      50
+     ]
+    },
+    "q": "On Motion to Suspend the Rules and Pass",
+    "result": "Failed",
+    "title": "To direct the Secretary of Agriculture to convey certain National Forest System land located in Franklin County, Mississippi, and for other purposes",
+    "type": "2/3 Yea-And-Nay",
+    "u": "https://clerk.house.gov/Votes/2026381",
+    "y": "159"
+   },
+   {
+    "ch": "H",
+    "d": "2026-12-17",
+    "measure": "HR 8730",
+    "n": 380,
     "n_": "7",
-    "q": "On Motion to Suspend the Rules and Pass, as Amended",
-    "result": "Passed",
-    "title": "Fostering the Use of Technology to Uphold Regulatory Effectiveness in Supervision Act",
-    "type": "2/3 Yea-And-Nay",
-    "u": "https://clerk.house.gov/Votes/2026302",
-    "y": "417"
-   },
-   {
-    "ch": "H",
-    "d": "2026-09-01",
-    "measure": "HRES 1498",
-    "n": 292,
-    "n_": "2",
-    "q": "On Agreeing to the Resolution",
-    "result": "Passed",
-    "title": "In the matter of allegations relating to Representative Chuck Edwards.",
-    "type": "Yea-and-Nay",
-    "u": "https://clerk.house.gov/Votes/2026292",
-    "y": "413"
-   },
-   {
-    "ch": "H",
-    "d": "2026-09-01",
-    "measure": "HRES 1499",
-    "n": 288,
-    "n_": "208",
-    "q": "On Agreeing to the Resolution",
-    "result": "Passed",
-    "title": "Providing for consideration of the bill (H.R. 1501) to amend the FAST Act to include certain mineral production activities as a covered project, and for other purposes; providing for consideration of the bill (H.R. 9436) to amend the Consolidated Appropriations Act, 2023 to extend the time period for which certain regulations concerning the North Atlantic right whale are effective; providing for consideration of the resolution (H. Res. 1490) providing for the condemnation and denouncement of socialism in all its forms, and for other purposes; providing for consideration of the bill (H.R. 4795) to amend the Higher Education Act of 1965 to prohibit an institution that participates in a nonexpressive commercial boycott of Israel from being eligible for certain funds under that Act, to require an institution that participates in certain programs under that Act to certify that students are not unreasonably obstructed from participating in academic programs in Israel, and for other purposes; and relating to consideration of motions to suspend the rules.",
-    "type": "Recorded Vote",
-    "u": "https://clerk.house.gov/Votes/2026288",
-    "y": "210"
-   },
-   {
-    "ch": "H",
-    "d": "2026-09-01",
-    "measure": "HRES 1499",
-    "n": 287,
-    "n_": "205",
-    "q": "On Ordering the Previous Question",
-    "result": "Passed",
-    "title": "Providing for consideration of the bill (H.R. 1501) to amend the FAST Act to include certain mineral production activities as a covered project, and for other purposes; providing for consideration of the bill (H.R. 9436) to amend the Consolidated Appropriations Act, 2023 to extend the time period for which certain regulations concerning the North Atlantic right whale are effective; providing for consideration of the resolution (H. Res. 1490) providing for the condemnation and denouncement of socialism in all its forms, and for other purposes; providing for consideration of the bill (H.R. 4795) to amend the Higher Education Act of 1965 to prohibit an institution that participates in a nonexpressive commercial boycott of Israel from being eligible for certain funds under that Act, to require an institution that participates in certain programs under that Act to certify that students are not unreasonably obstructed from participating in academic programs in Israel, and for other purposes; and relating to consideration of motions to suspend the rules.",
-    "type": "Yea-and-Nay",
-    "u": "https://clerk.house.gov/Votes/2026287",
-    "y": "212"
-   },
-   {
-    "ch": "H",
-    "d": "2026-09-01",
-    "measure": "HR 6500",
-    "n": 286,
-    "n_": "48",
+    "p": {
+     "D": [
+      200,
+      3,
+      1,
+      9
+     ],
+     "I": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "R": [
+      204,
+      4,
+      0,
+      10
+     ]
+    },
     "q": "On Motion to Suspend the Rules and Concur in the Senate Amendments",
     "result": "Passed",
-    "title": "Continuing Appropriations and Extensions Act, 2027",
+    "title": "Connected Vehicle Security Act",
     "type": "2/3 Yea-And-Nay",
-    "u": "https://clerk.house.gov/Votes/2026286",
-    "y": "370"
-   },
-   {
-    "ch": "H",
-    "d": "2026-08-31",
-    "measure": "S 32",
-    "n": 285,
-    "n_": "10",
-    "q": "On Motion to Suspend the Rules and Pass",
-    "result": "Passed",
-    "title": "LACA",
-    "type": "2/3 Yea-And-Nay",
-    "u": "https://clerk.house.gov/Votes/2026285",
-    "y": "378"
-   },
-   {
-    "ch": "H",
-    "d": "2026-08-31",
-    "measure": "S 307",
-    "n": 284,
-    "n_": "8",
-    "q": "On Motion to Suspend the Rules and Pass",
-    "result": "Passed",
-    "title": "Prison Staff Safety Enhancement Act",
-    "type": "2/3 Yea-And-Nay",
-    "u": "https://clerk.house.gov/Votes/2026284",
-    "y": "376"
-   },
-   {
-    "ch": "H",
-    "d": "2026-04-21",
-    "measure": "S 1020",
-    "n": 129,
-    "n_": "14",
-    "q": "On Motion to Suspend the Rules and Pass",
-    "result": "Passed",
-    "title": "A bill to require the Federal Energy Regulatory Commission to extend the time period during which licensees are required to commence construction of certain hydropower projects.",
-    "type": "2/3 Yea-And-Nay",
-    "u": "https://clerk.house.gov/Votes/2026129",
-    "y": "394"
-   },
-   {
-    "ch": "H",
-    "d": "2026-04-21",
-    "measure": "HR 5201",
-    "n": 127,
-    "n_": "5",
-    "q": "On Motion to Suspend the Rules and Pass",
-    "result": "Passed",
-    "title": "Kari's Law Reporting Act",
-    "type": "2/3 Yea-And-Nay",
-    "u": "https://clerk.house.gov/Votes/2026127",
+    "u": "https://clerk.house.gov/Votes/2026380",
     "y": "405"
    },
    {
     "ch": "H",
-    "d": "2026-04-20",
-    "measure": "HR 5200",
-    "n": 126,
-    "n_": "7",
-    "q": "On Motion to Suspend the Rules and Pass",
+    "d": "2026-12-17",
+    "measure": "HR 185",
+    "n": 379,
+    "n_": "5",
+    "p": {
+     "D": [
+      210,
+      0,
+      0,
+      3
+     ],
+     "I": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "R": [
+      204,
+      5,
+      0,
+      9
+     ]
+    },
+    "q": "Passage, Objections of the President To The Contrary Notwithstanding",
     "result": "Passed",
-    "title": "Emergency Reporting Act",
+    "title": "Epstein Files Transparency Act II",
     "type": "2/3 Yea-And-Nay",
-    "u": "https://clerk.house.gov/Votes/2026126",
-    "y": "386"
+    "u": "https://clerk.house.gov/Votes/2026379",
+    "y": "415"
    },
    {
     "ch": "H",
-    "d": "2026-04-17",
-    "measure": "HRES 1175",
-    "n": 124,
-    "n_": "228",
-    "q": "On Agreeing to the Resolution",
-    "result": "Failed",
-    "title": "Providing for consideration of the bill (H.R. 8035) to amend the FISA Amendments Act of 2008 to extend the authorities of title VII of the Foreign Intelligence Surveillance Act of 1978 through October 20, 2027, and for other purposes.",
-    "type": "Recorded Vote",
-    "u": "https://clerk.house.gov/Votes/2026124",
-    "y": "197"
-   },
-   {
-    "ch": "H",
-    "d": "2026-04-17",
-    "measure": "",
-    "n": 123,
-    "n_": "220",
-    "q": "On Agreeing to the Amendment",
-    "result": "Failed",
-    "title": "",
-    "type": "Yea-and-Nay",
-    "u": "https://clerk.house.gov/Votes/2026123",
-    "y": "200"
-   },
-   {
-    "ch": "H",
-    "d": "2026-04-17",
-    "measure": "",
-    "n": 122,
-    "n_": "210",
-    "q": "On Ordering the Previous Question",
+    "d": "2026-12-16",
+    "measure": "HR 9237",
+    "n": 378,
+    "n_": "51",
+    "p": {
+     "D": [
+      162,
+      46,
+      0,
+      5
+     ],
+     "I": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "R": [
+      209,
+      5,
+      0,
+      4
+     ]
+    },
+    "q": "On Motion to Suspend the Rules and Concur in the Senate Amendment",
     "result": "Passed",
-    "title": "",
-    "type": "Yea-and-Nay",
-    "u": "https://clerk.house.gov/Votes/2026122",
-    "y": "211"
-   },
-   {
-    "ch": "H",
-    "d": "2026-04-16",
-    "measure": "HRES 1156",
-    "n": 121,
-    "n_": "207",
-    "q": "On Agreeing to the Resolution",
-    "result": "Passed",
-    "title": "Expressing support for tax policies that support working families.",
-    "type": "Yea-and-Nay",
-    "u": "https://clerk.house.gov/Votes/2026121",
-    "y": "219"
-   },
-   {
-    "ch": "H",
-    "d": "2026-04-16",
-    "measure": "HR 1689",
-    "n": 120,
-    "n_": "204",
-    "q": "On Passage",
-    "result": "Passed",
-    "title": "To require the Secretary of Homeland Security to designate Haiti for temporary protected status.",
-    "type": "Yea-and-Nay",
-    "u": "https://clerk.house.gov/Votes/2026120",
-    "y": "224"
-   },
-   {
-    "ch": "H",
-    "d": "2026-04-16",
-    "measure": "HRES 965",
-    "n": 119,
-    "n_": "207",
-    "q": "On Agreeing to the Resolution",
-    "result": "Passed",
-    "title": "Providing for consideration of the bill (H.R. 1689) to require the Secretary of Homeland Security to designate Haiti for temporary protected status.",
-    "type": "Yea-and-Nay",
-    "u": "https://clerk.house.gov/Votes/2026119",
-    "y": "220"
-   },
-   {
-    "ch": "H",
-    "d": "2026-04-16",
-    "measure": "HR 6398",
-    "n": 118,
-    "n_": "205",
-    "q": "On Passage",
-    "result": "Passed",
-    "title": "RED Tape Act",
-    "type": "Yea-and-Nay",
-    "u": "https://clerk.house.gov/Votes/2026118",
-    "y": "222"
-   },
-   {
-    "ch": "H",
-    "d": "2026-04-16",
-    "measure": "HR 6398",
-    "n": 117,
-    "n_": "216",
-    "q": "On Motion to Recommit",
-    "result": "Failed",
-    "title": "RED Tape Act",
-    "type": "Yea-and-Nay",
-    "u": "https://clerk.house.gov/Votes/2026117",
-    "y": "213"
-   },
-   {
-    "ch": "H",
-    "d": "2026-04-16",
-    "measure": "HR 6409",
-    "n": 116,
-    "n_": "208",
-    "q": "On Passage",
-    "result": "Passed",
-    "title": "FENCES Act",
-    "type": "Yea-and-Nay",
-    "u": "https://clerk.house.gov/Votes/2026116",
-    "y": "220"
-   },
-   {
-    "ch": "H",
-    "d": "2026-04-16",
-    "measure": "HR 6409",
-    "n": 115,
-    "n_": "215",
-    "q": "On Motion to Recommit",
-    "result": "Failed",
-    "title": "FENCES Act",
-    "type": "Yea-and-Nay",
-    "u": "https://clerk.house.gov/Votes/2026115",
-    "y": "213"
-   },
-   {
-    "ch": "H",
-    "d": "2026-04-16",
-    "measure": "HCONRES 40",
-    "n": 114,
-    "n_": "214",
-    "q": "On Agreeing to the Resolution",
-    "result": "Failed",
-    "title": "Directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove United States Armed Forces from hostilities with Iran.",
-    "type": "Yea-and-Nay",
-    "u": "https://clerk.house.gov/Votes/2026114",
-    "y": "213"
-   },
-   {
-    "ch": "H",
-    "d": "2026-04-15",
-    "measure": "HRES 965",
-    "n": 113,
-    "n_": "209",
-    "q": "On Motion to Discharge",
-    "result": "Passed",
-    "title": "Providing for consideration of the bill (H.R. 1689) to require the Secretary of Homeland Security to designate Haiti for temporary protected status.",
-    "type": "Yea-and-Nay",
-    "u": "https://clerk.house.gov/Votes/2026113",
-    "y": "219"
-   },
-   {
-    "ch": "H",
-    "d": "2026-04-15",
-    "measure": "HRES 1174",
-    "n": 112,
-    "n_": "212",
-    "q": "On Agreeing to the Resolution",
-    "result": "Passed",
-    "title": "Providing for consideration of the bill (H.R. 6387) to amend the Clean Air Act to require revisions to regulations governing the review and handling of air quality monitoring data influenced by exceptional events or actions to mitigate wildfire risk; providing for consideration of the bill (H.R. 6398) to amend the Clean Air Act relating to review by the Environmental Protection Agency of proposed legislation; providing for consideration of the bill (H.R. 6409) to amend the Clean Air Act to clarify standards for emissions emanating from outside of the United States, and for other purposes; and providing for consideration of the resolution (H. Res. 1156) expressing support for tax policies that support working families.",
-    "type": "Recorded Vote",
-    "u": "https://clerk.house.gov/Votes/2026112",
-    "y": "214"
-   },
-   {
-    "ch": "H",
-    "d": "2026-04-15",
-    "measure": "HRES 1174",
-    "n": 111,
-    "n_": "211",
-    "q": "On Ordering the Previous Question",
-    "result": "Passed",
-    "title": "Providing for consideration of the bill (H.R. 6387) to amend the Clean Air Act to require revisions to regulations governing the review and handling of air quality monitoring data influenced by exceptional events or actions to mitigate wildfire risk; providing for consideration of the bill (H.R. 6398) to amend the Clean Air Act relating to review by the Environmental Protection Agency of proposed legislation; providing for consideration of the bill (H.R. 6409) to amend the Clean Air Act to clarify standards for emissions emanating from outside of the United States, and for other purposes; and providing for consideration of the resolution (H. Res. 1156) expressing support for tax policies that support working families.",
-    "type": "Yea-and-Nay",
-    "u": "https://clerk.house.gov/Votes/2026111",
-    "y": "212"
-   },
-   {
-    "ch": "H",
-    "d": "2026-04-14",
-    "measure": "HR 7613",
-    "n": 110,
-    "n_": "10",
-    "q": "On Motion to Suspend the Rules and Pass, as Amended",
-    "result": "Passed",
-    "title": "ALERT Act",
+    "title": "Take Care of America’s Veterans Act",
     "type": "2/3 Yea-And-Nay",
-    "u": "https://clerk.house.gov/Votes/2026110",
-    "y": "396"
-   },
-   {
-    "ch": "H",
-    "d": "2026-04-14",
-    "measure": "HR 1011",
-    "n": 109,
-    "n_": "10",
-    "q": "On Motion to Suspend the Rules and Pass",
-    "result": "Passed",
-    "title": "Emergency Conservation Program Improvement Act of 2025",
-    "type": "2/3 Yea-And-Nay",
-    "u": "https://clerk.house.gov/Votes/2026109",
-    "y": "395"
-   },
-   {
-    "ch": "H",
-    "d": "2026-03-05",
-    "measure": "HR 7744",
-    "n": 87,
-    "n_": "209",
-    "q": "On Passage",
-    "result": "Passed",
-    "title": "Department of Homeland Security Appropriations Act, 2026",
-    "type": "Yea-and-Nay",
-    "u": "https://clerk.house.gov/Votes/202687",
-    "y": "221"
-   },
-   {
-    "ch": "H",
-    "d": "2026-03-05",
-    "measure": "HR 7744",
-    "n": 86,
-    "n_": "217",
-    "q": "On Motion to Recommit",
-    "result": "Failed",
-    "title": "Department of Homeland Security Appropriations Act, 2026",
-    "type": "Yea-and-Nay",
-    "u": "https://clerk.house.gov/Votes/202686",
-    "y": "212"
-   },
-   {
-    "ch": "H",
-    "d": "2026-03-05",
-    "measure": "HCONRES 38",
-    "n": 85,
-    "n_": "219",
-    "q": "On Agreeing to the Resolution",
-    "result": "Failed",
-    "title": "Directing the President pursuant to section 5(c) of the War Powers Resolution to remove United States Armed Forces from unauthorized hostilities in the Islamic Republic of Iran.",
-    "type": "Yea-and-Nay",
-    "u": "https://clerk.house.gov/Votes/202685",
-    "y": "212"
-   },
-   {
-    "ch": "H",
-    "d": "2026-03-05",
-    "measure": "HRES 1099",
-    "n": 84,
-    "n_": "53",
-    "q": "On Motion to Suspend the Rules and Agree",
-    "result": "Passed",
-    "title": "Reaffirming Iran remains the largest state sponsor of terrorism.",
-    "type": "2/3 Yea-And-Nay",
-    "u": "https://clerk.house.gov/Votes/202684",
+    "u": "https://clerk.house.gov/Votes/2026378",
     "y": "372"
    },
    {
     "ch": "H",
-    "d": "2026-03-04",
-    "measure": "HRES 1100",
-    "n": 83,
-    "n_": "65",
-    "q": "On Motion to Refer",
-    "result": "Passed",
-    "title": "Directing the Committee on Ethics to preserve and publicly release records of the Committee's review of violations or alleged violations of clause 9 (as it pertains to acts of sexual harassment) and clause 18 of rule XXIII of the Rules of the House of Representatives.",
-    "type": "Yea-and-Nay",
-    "u": "https://clerk.house.gov/Votes/202683",
-    "y": "357"
-   },
-   {
-    "ch": "H",
-    "d": "2026-03-04",
-    "measure": "HR 6472",
-    "n": 82,
-    "n_": "72",
+    "d": "2026-12-16",
+    "measure": "HR 7273",
+    "n": 377,
+    "n_": "10",
+    "p": {
+     "D": [
+      207,
+      0,
+      0,
+      6
+     ],
+     "I": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "R": [
+      205,
+      10,
+      0,
+      3
+     ]
+    },
     "q": "On Motion to Suspend the Rules and Pass, as Amended",
     "result": "Passed",
-    "title": "Territorial Student Access to Higher Education Act",
+    "title": "NASA Authorization Act",
     "type": "2/3 Yea-And-Nay",
-    "u": "https://clerk.house.gov/Votes/202682",
-    "y": "351"
+    "u": "https://clerk.house.gov/Votes/2026377",
+    "y": "413"
    },
    {
     "ch": "H",
-    "d": "2026-03-04",
-    "measure": "S 723",
-    "n": 81,
-    "n_": "40",
+    "d": "2026-12-16",
+    "measure": "HRES 1704",
+    "n": 376,
+    "n_": "15",
+    "p": {
+     "D": [
+      207,
+      1,
+      0,
+      5
+     ],
+     "I": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "R": [
+      200,
+      14,
+      0,
+      3
+     ]
+    },
+    "q": "On Motion to Suspend the Rules and Agree",
+    "result": "Passed",
+    "title": "Providing for the concurrence by the House in the Senate amendment to H.R. 6703, with amendments",
+    "type": "2/3 Yea-And-Nay",
+    "u": "https://clerk.house.gov/Votes/2026376",
+    "y": "408"
+   },
+   {
+    "ch": "H",
+    "d": "2026-12-16",
+    "measure": "S 6019",
+    "n": 375,
+    "n_": "0",
+    "p": {
+     "D": [
+      208,
+      0,
+      0,
+      5
+     ],
+     "I": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "R": [
+      214,
+      0,
+      0,
+      4
+     ]
+    },
     "q": "On Motion to Suspend the Rules and Pass",
     "result": "Passed",
-    "title": "Tribal Trust Land Homeownership Act of 2025",
+    "title": "James T. Woods Act",
     "type": "2/3 Yea-And-Nay",
-    "u": "https://clerk.house.gov/Votes/202681",
-    "y": "384"
+    "u": "https://clerk.house.gov/Votes/2026375",
+    "y": "423"
    },
    {
     "ch": "H",
-    "d": "2026-03-04",
-    "measure": "HRES 1095",
-    "n": 80,
-    "n_": "209",
-    "q": "On Agreeing to the Resolution",
-    "result": "Passed",
-    "title": "Providing for consideration of the bill (H.R. 7744) making appropriations for the Department of Homeland Security for the fiscal year ending September 30, 2026, and for other purposes.",
-    "type": "Recorded Vote",
-    "u": "https://clerk.house.gov/Votes/202680",
-    "y": "211"
-   },
-   {
-    "ch": "H",
-    "d": "2026-03-04",
-    "measure": "HRES 1095",
-    "n": 79,
-    "n_": "208",
-    "q": "On Ordering the Previous Question",
-    "result": "Passed",
-    "title": "Providing for consideration of the bill (H.R. 7744) making appropriations for the Department of Homeland Security for the fiscal year ending September 30, 2026, and for other purposes.",
-    "type": "Yea-and-Nay",
-    "u": "https://clerk.house.gov/Votes/202679",
-    "y": "213"
-   },
-   {
-    "ch": "H",
-    "d": "2026-02-25",
-    "measure": "HR 4758",
-    "n": 78,
-    "n_": "199",
-    "q": "On Passage",
-    "result": "Passed",
-    "title": "Homeowner Energy Freedom Act",
-    "type": "Yea-and-Nay",
-    "u": "https://clerk.house.gov/Votes/202678",
-    "y": "210"
-   },
-   {
-    "ch": "H",
-    "d": "2026-02-25",
-    "measure": "HR 4758",
-    "n": 77,
-    "n_": "208",
-    "q": "On Motion to Recommit",
+    "d": "2026-12-16",
+    "measure": "HR 11346",
+    "n": 374,
+    "n_": "206",
+    "p": {
+     "D": [
+      6,
+      202,
+      0,
+      5
+     ],
+     "I": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "R": [
+      210,
+      4,
+      0,
+      4
+     ]
+    },
+    "q": "On Motion to Suspend the Rules and Pass",
     "result": "Failed",
-    "title": "Homeowner Energy Freedom Act",
-    "type": "Yea-and-Nay",
-    "u": "https://clerk.house.gov/Votes/202677",
-    "y": "198"
-   },
-   {
-    "ch": "H",
-    "d": "2026-02-24",
-    "measure": "HR 4626",
-    "n": 76,
-    "n_": "190",
-    "q": "On Passage",
-    "result": "Passed",
-    "title": "Home Appliance Protection and Affordability Act",
-    "type": "Yea-and-Nay",
-    "u": "https://clerk.house.gov/Votes/202676",
+    "title": "D.C. Violent Crime Accountability Act",
+    "type": "2/3 Yea-And-Nay",
+    "u": "https://clerk.house.gov/Votes/2026374",
     "y": "217"
    },
    {
     "ch": "H",
-    "d": "2026-02-24",
-    "measure": "HR 4626",
-    "n": 75,
+    "d": "2026-12-16",
+    "measure": "HR 4931",
+    "n": 373,
     "n_": "208",
-    "q": "On Motion to Recommit",
+    "p": {
+     "D": [
+      5,
+      203,
+      0,
+      5
+     ],
+     "I": [
+      0,
+      1,
+      0,
+      0
+     ],
+     "R": [
+      211,
+      4,
+      0,
+      3
+     ]
+    },
+    "q": "On Motion to Suspend the Rules and Concur in the Senate Amendment",
     "result": "Failed",
-    "title": "Home Appliance Protection and Affordability Act",
-    "type": "Yea-and-Nay",
-    "u": "https://clerk.house.gov/Votes/202675",
-    "y": "197"
+    "title": "To authorize the Secretary of the Interior to extend certain leases within units of the National Park System without opening the lease to bidding",
+    "type": "2/3 Yea-And-Nay",
+    "u": "https://clerk.house.gov/Votes/2026373",
+    "y": "216"
    },
    {
     "ch": "H",
-    "d": "2026-02-24",
-    "measure": "HRES 1075",
-    "n": 74,
-    "n_": "187",
-    "q": "On Agreeing to the Resolution",
-    "result": "Passed",
-    "title": "Providing for consideration of the bill (H.R. 4626) to amend the Energy Policy and Conservation Act to prohibit the Secretary of Energy from prescribing any new or amended energy conservation standard for a product that is not technologically feasible and economically justified, and for other purposes, and providing for consideration of the bill (H.R. 4758) to repeal provisions of Public Law 117–169 relating to taxpayer subsidies for home electrification, and for other purposes.",
-    "type": "Recorded Vote",
-    "u": "https://clerk.house.gov/Votes/202674",
-    "y": "208"
-   },
-   {
-    "ch": "H",
-    "d": "2026-02-24",
-    "measure": "HRES 1075",
-    "n": 73,
-    "n_": "189",
-    "q": "On Ordering the Previous Question",
-    "result": "Passed",
-    "title": "Providing for consideration of the bill (H.R. 4626) to amend the Energy Policy and Conservation Act to prohibit the Secretary of Energy from prescribing any new or amended energy conservation standard for a product that is not technologically feasible and economically justified, and for other purposes, and providing for consideration of the bill (H.R. 4758) to repeal provisions of Public Law 117–169 relating to taxpayer subsidies for home electrification, and for other purposes.",
-    "type": "Yea-and-Nay",
-    "u": "https://clerk.house.gov/Votes/202673",
-    "y": "208"
-   },
-   {
-    "ch": "H",
-    "d": "2026-02-24",
-    "measure": "S 2503",
-    "n": 72,
-    "n_": "133",
+    "d": "2026-12-16",
+    "measure": "HJRES 152",
+    "n": 372,
+    "n_": "173",
+    "p": {
+     "D": [
+      34,
+      173,
+      0,
+      6
+     ],
+     "I": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "R": [
+      215,
+      0,
+      0,
+      3
+     ]
+    },
     "q": "On Motion to Suspend the Rules and Pass",
     "result": "Failed",
-    "title": "ROTOR Act",
+    "title": "Proposing an amendment to the Constitution of the United States to ensure that only citizens are eligible to vote in Federal elections",
     "type": "2/3 Yea-And-Nay",
-    "u": "https://clerk.house.gov/Votes/202672",
-    "y": "264"
+    "u": "https://clerk.house.gov/Votes/2026372",
+    "y": "250"
    },
    {
     "ch": "H",
-    "d": "2026-02-24",
-    "measure": "HR 6329",
-    "n": 71,
-    "n_": "1",
+    "d": "2026-12-16",
+    "measure": "HR 11115",
+    "n": 371,
+    "n_": "301",
+    "p": {
+     "D": [
+      3,
+      203,
+      0,
+      7
+     ],
+     "I": [
+      0,
+      1,
+      0,
+      0
+     ],
+     "R": [
+      114,
+      97,
+      0,
+      6
+     ]
+    },
+    "q": "On Motion to Suspend the Rules and Pass, as Amended",
+    "result": "Failed",
+    "title": "Fuel Freedom Act",
+    "type": "2/3 Yea-And-Nay",
+    "u": "https://clerk.house.gov/Votes/2026371",
+    "y": "117"
+   },
+   {
+    "ch": "H",
+    "d": "2026-12-16",
+    "measure": "HR 11158",
+    "n": 370,
+    "n_": "213",
+    "p": {
+     "D": [
+      0,
+      205,
+      0,
+      8
+     ],
+     "I": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "R": [
+      203,
+      8,
+      0,
+      7
+     ]
+    },
     "q": "On Motion to Suspend the Rules and Pass",
-    "result": "Passed",
-    "title": "Information Quality Assurance Act of 2025",
-    "type": "2/3 Yea-And-Nay",
-    "u": "https://clerk.house.gov/Votes/202671",
-    "y": "362"
-   },
-   {
-    "ch": "H",
-    "d": "2026-01-12",
-    "measure": "HR 6504",
-    "n": 15,
-    "n_": "45",
-    "q": "On Motion to Suspend the Rules and Pass, as Amended",
-    "result": "Passed",
-    "title": "Haiti Economic Lift Program Extension Act",
-    "type": "2/3 Yea-And-Nay",
-    "u": "https://clerk.house.gov/Votes/202615",
-    "y": "345"
-   },
-   {
-    "ch": "H",
-    "d": "2026-01-12",
-    "measure": "HR 6500",
-    "n": 14,
-    "n_": "54",
-    "q": "On Motion to Suspend the Rules and Pass, as Amended",
-    "result": "Passed",
-    "title": "Continuing Appropriations and Extensions Act, 2027",
-    "type": "2/3 Yea-And-Nay",
-    "u": "https://clerk.house.gov/Votes/202614",
-    "y": "340"
-   },
-   {
-    "ch": "H",
-    "d": "2026-01-12",
-    "measure": "HR 2683",
-    "n": 13,
-    "n_": "22",
-    "q": "On Motion to Suspend the Rules and Pass, as Amended",
-    "result": "Passed",
-    "title": "Remote Access Security Act",
-    "type": "2/3 Yea-And-Nay",
-    "u": "https://clerk.house.gov/Votes/202613",
-    "y": "369"
-   },
-   {
-    "ch": "H",
-    "d": "2026-01-09",
-    "measure": "HR 5184",
-    "n": 12,
-    "n_": "147",
-    "q": "On Passage",
-    "result": "Passed",
-    "title": "Affordable HOMES Act",
-    "type": "Yea-and-Nay",
-    "u": "https://clerk.house.gov/Votes/202612",
-    "y": "263"
-   },
-   {
-    "ch": "H",
-    "d": "2026-01-08",
-    "measure": "HR 1834",
-    "n": 11,
-    "n_": "196",
-    "q": "On Passage",
-    "result": "Passed",
-    "title": "To advance policy priorities that will break the gridlock.",
-    "type": "Yea-and-Nay",
-    "u": "https://clerk.house.gov/Votes/202611",
-    "y": "230"
-   },
-   {
-    "ch": "H",
-    "d": "2026-01-08",
-    "measure": "HRES 780",
-    "n": 10,
-    "n_": "202",
-    "q": "On Agreeing to the Resolution",
-    "result": "Passed",
-    "title": "Providing for consideration of the bill (H.R. 1834) to advance policy priorities that will break the gridlock.",
-    "type": "Yea-and-Nay",
-    "u": "https://clerk.house.gov/Votes/202610",
-    "y": "224"
-   },
-   {
-    "ch": "H",
-    "d": "2026-01-08",
-    "measure": "HR 131",
-    "n": 9,
-    "n_": "177",
-    "q": "Passage, Objections of the President To The Contrary Notwithstanding",
     "result": "Failed",
-    "title": "Finish the Arkansas Valley Conduit Act",
+    "title": "Unaccompanied Children Protection and Accountability Act",
     "type": "2/3 Yea-And-Nay",
-    "u": "https://clerk.house.gov/Votes/20269",
-    "y": "248"
+    "u": "https://clerk.house.gov/Votes/2026370",
+    "y": "204"
    },
    {
     "ch": "H",
-    "d": "2026-01-08",
-    "measure": "HR 504",
-    "n": 8,
-    "n_": "188",
-    "q": "Passage, Objections of the President To The Contrary Notwithstanding",
+    "d": "2026-12-16",
+    "measure": "HR 1144",
+    "n": 369,
+    "n_": "44",
+    "p": {
+     "D": [
+      207,
+      0,
+      0,
+      6
+     ],
+     "I": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "R": [
+      168,
+      44,
+      0,
+      5
+     ]
+    },
+    "q": "On Motion to Suspend the Rules and Pass, as Amended",
+    "result": "Passed",
+    "title": "Frederick Douglass Trafficking Victims Prevention and Protection Reauthorization Act",
+    "type": "2/3 Yea-And-Nay",
+    "u": "https://clerk.house.gov/Votes/2026369",
+    "y": "376"
+   },
+   {
+    "ch": "H",
+    "d": "2026-12-16",
+    "measure": "HR 11424",
+    "n": 368,
+    "n_": "4",
+    "p": {
+     "D": [
+      207,
+      0,
+      0,
+      6
+     ],
+     "I": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "R": [
+      208,
+      4,
+      0,
+      6
+     ]
+    },
+    "q": "On Motion to Suspend the Rules and Pass, as Amended",
+    "result": "Passed",
+    "title": "Sam Graves Water Resources Development Act",
+    "type": "2/3 Yea-And-Nay",
+    "u": "https://clerk.house.gov/Votes/2026368",
+    "y": "416"
+   },
+   {
+    "ch": "H",
+    "d": "2026-12-16",
+    "measure": "HR 7613",
+    "n": 367,
+    "n_": "9",
+    "p": {
+     "D": [
+      207,
+      0,
+      0,
+      6
+     ],
+     "I": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "R": [
+      205,
+      9,
+      0,
+      4
+     ]
+    },
+    "q": "On Motion to Suspend the Rules and Concur in the Senate Amendment",
+    "result": "Passed",
+    "title": "ALERT Act",
+    "type": "2/3 Yea-And-Nay",
+    "u": "https://clerk.house.gov/Votes/2026367",
+    "y": "413"
+   },
+   {
+    "ch": "H",
+    "d": "2026-12-16",
+    "measure": "HR 11244",
+    "n": 366,
+    "n_": "216",
+    "p": {
+     "D": [
+      4,
+      201,
+      0,
+      8
+     ],
+     "I": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "R": [
+      200,
+      15,
+      0,
+      3
+     ]
+    },
+    "q": "On Motion to Suspend the Rules and Pass",
     "result": "Failed",
-    "title": "Miccosukee Reserved Area Amendments Act",
+    "title": "Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027",
     "type": "2/3 Yea-And-Nay",
-    "u": "https://clerk.house.gov/Votes/20268",
-    "y": "236"
+    "u": "https://clerk.house.gov/Votes/2026366",
+    "y": "205"
    },
    {
     "ch": "H",
-    "d": "2026-01-08",
-    "measure": "HR 6938",
-    "n": 7,
-    "n_": "28",
-    "q": "On Passage",
+    "d": "2026-12-16",
+    "measure": "S 1353",
+    "n": 365,
+    "n_": "88",
+    "p": {
+     "D": [
+      162,
+      43,
+      0,
+      8
+     ],
+     "I": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "R": [
+      170,
+      45,
+      0,
+      3
+     ]
+    },
+    "q": "On Motion to Suspend the Rules and Pass, as Amended",
     "result": "Passed",
-    "title": "Commerce, Justice, Science; Energy and Water Development; and Interior and Environment Appropriations Act, 2026",
-    "type": "Yea-and-Nay",
-    "u": "https://clerk.house.gov/Votes/20267",
-    "y": "397"
+    "title": "To extend the authority for modifications to the Second Division Memorial in the District of Columbia",
+    "type": "2/3 Yea-And-Nay",
+    "u": "https://clerk.house.gov/Votes/2026365",
+    "y": "333"
    },
    {
     "ch": "H",
-    "d": "2026-01-08",
-    "measure": "HR 6938",
-    "n": 6,
-    "n_": "6",
-    "q": "On Retaining Divisions B and C",
-    "result": "Passed",
-    "title": "Commerce, Justice, Science; Energy and Water Development; and Interior and Environment Appropriations Act, 2026",
-    "type": "Yea-and-Nay",
-    "u": "https://clerk.house.gov/Votes/20266",
-    "y": "419"
-   },
-   {
-    "ch": "H",
-    "d": "2026-01-08",
-    "measure": "HR 6938",
-    "n": 5,
-    "n_": "47",
-    "q": "On Retaining Division A",
-    "result": "Passed",
-    "title": "Commerce, Justice, Science; Energy and Water Development; and Interior and Environment Appropriations Act, 2026",
-    "type": "Yea-and-Nay",
-    "u": "https://clerk.house.gov/Votes/20265",
-    "y": "375"
-   },
-   {
-    "ch": "H",
-    "d": "2026-01-07",
-    "measure": "HRES 780",
-    "n": 4,
+    "d": "2026-12-15",
+    "measure": "S 4668",
+    "n": 364,
     "n_": "205",
-    "q": "On Motion to Discharge",
+    "p": {
+     "D": [
+      26,
+      184,
+      0,
+      3
+     ],
+     "I": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "R": [
+      191,
+      21,
+      0,
+      6
+     ]
+    },
+    "q": "On Passage",
     "result": "Passed",
-    "title": "Providing for consideration of the bill (H.R. 1834) to advance policy priorities that will break the gridlock.",
-    "type": "Yea-and-Nay",
-    "u": "https://clerk.house.gov/Votes/20264",
-    "y": "221"
+    "title": "Protect College Sports Act",
+    "type": "Yea-And-Nay",
+    "u": "https://clerk.house.gov/Votes/2026364",
+    "y": "218"
    },
    {
     "ch": "H",
-    "d": "2026-01-07",
-    "measure": "HRES 977",
-    "n": 3,
-    "n_": "212",
+    "d": "2026-12-15",
+    "measure": "S 4668",
+    "n": 363,
+    "n_": "209",
+    "p": {
+     "D": [
+      208,
+      0,
+      0,
+      5
+     ],
+     "I": [
+      0,
+      1,
+      0,
+      0
+     ],
+     "R": [
+      0,
+      208,
+      0,
+      9
+     ]
+    },
+    "q": "On Motion to Commit",
+    "result": "Failed",
+    "title": "Protect College Sports Act",
+    "type": "Yea-And-Nay",
+    "u": "https://clerk.house.gov/Votes/2026363",
+    "y": "208"
+   },
+   {
+    "ch": "H",
+    "d": "2026-12-15",
+    "measure": "HRES 1696",
+    "n": 362,
+    "n_": "202",
+    "p": {
+     "D": [
+      15,
+      197,
+      0,
+      1
+     ],
+     "I": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "R": [
+      204,
+      5,
+      0,
+      8
+     ]
+    },
+    "q": "On Motion to Suspend the Rules and Agree, as Amended",
+    "result": "Failed",
+    "title": "Amending the Rules of the House of Representatives to provide for criminal background checks of certain employees of the House, and for other purposes",
+    "type": "2/3 Yea-And-Nay",
+    "u": "https://clerk.house.gov/Votes/2026362",
+    "y": "220"
+   },
+   {
+    "ch": "H",
+    "d": "2026-12-15",
+    "measure": "HRES 1698",
+    "n": 361,
+    "n_": "211",
+    "p": {
+     "D": [
+      0,
+      210,
+      0,
+      3
+     ],
+     "I": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "R": [
+      212,
+      1,
+      0,
+      5
+     ]
+    },
     "q": "On Agreeing to the Resolution",
     "result": "Passed",
-    "title": "Providing for consideration of the bill (H.R. 4593) to amend the Energy Policy and Conservation Act to revise the definition of showerhead; providing for consideration of the bill (H.R. 5184) to prohibit the Secretary of Energy from enforcing energy efficiency standards applicable to manufactured housing, and for other purposes; and providing for consideration of the bill (H.R. 6938) making consolidated appropriations for the fiscal year ending September 30, 2026, and for other purposes.",
-    "type": "Recorded Vote",
-    "u": "https://clerk.house.gov/Votes/20263",
-    "y": "214"
-   },
-   {
-    "ch": "H",
-    "d": "2026-01-07",
-    "measure": "HRES 977",
-    "n": 2,
-    "n_": "211",
-    "q": "On Ordering the Previous Question",
-    "result": "Passed",
-    "title": "Providing for consideration of the bill (H.R. 4593) to amend the Energy Policy and Conservation Act to revise the definition of showerhead; providing for consideration of the bill (H.R. 5184) to prohibit the Secretary of Energy from enforcing energy efficiency standards applicable to manufactured housing, and for other purposes; and providing for consideration of the bill (H.R. 6938) making consolidated appropriations for the fiscal year ending September 30, 2026, and for other purposes.",
-    "type": "Yea-and-Nay",
-    "u": "https://clerk.house.gov/Votes/20262",
+    "title": "Providing for consideration of the bill (S. 4668) Protect College Sports Act",
+    "type": "Yea-And-Nay",
+    "u": "https://clerk.house.gov/Votes/2026361",
     "y": "213"
    },
    {
     "ch": "H",
-    "d": "2026-01-06",
-    "measure": "",
-    "n": 1,
-    "n_": "0",
-    "q": "Call of the House",
+    "d": "2026-12-15",
+    "measure": "HRES 1698",
+    "n": 360,
+    "n_": "211",
+    "p": {
+     "D": [
+      0,
+      211,
+      0,
+      2
+     ],
+     "I": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "R": [
+      211,
+      0,
+      0,
+      7
+     ]
+    },
+    "q": "On Ordering the Previous Question",
     "result": "Passed",
+    "title": "Providing for consideration of the bill (S. 4668) Protect College Sports Act",
+    "type": "Yea-And-Nay",
+    "u": "https://clerk.house.gov/Votes/2026360",
+    "y": "212"
+   },
+   {
+    "ch": "H",
+    "d": "2026-12-15",
+    "measure": "HRES 1699",
+    "n": 359,
+    "n_": "216",
+    "p": {
+     "D": [
+      0,
+      212,
+      0,
+      1
+     ],
+     "I": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "R": [
+      211,
+      4,
+      0,
+      3
+     ]
+    },
+    "q": "On Agreeing to the Resolution",
+    "result": "Failed",
+    "title": "Providing for consideration of the bill (H.R. 11244) Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027, and providing for disposition of the Senate amendment to the bill (H.R. 2306) The Adams Memorial-Great American Heroes Act",
+    "type": "Recorded Vote",
+    "u": "https://clerk.house.gov/Votes/2026359",
+    "y": "212"
+   },
+   {
+    "ch": "H",
+    "d": "2026-12-15",
+    "measure": "HRES 1699",
+    "n": 358,
+    "n_": "210",
+    "p": {
+     "D": [
+      0,
+      210,
+      0,
+      3
+     ],
+     "I": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "R": [
+      212,
+      0,
+      0,
+      6
+     ]
+    },
+    "q": "On Ordering the Previous Question",
+    "result": "Passed",
+    "title": "Providing for consideration of the bill (H.R. 11244) Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027, and providing for disposition of the Senate amendment to the bill (H.R. 2306) The Adams Memorial-Great American Heroes Act",
+    "type": "Yea-And-Nay",
+    "u": "https://clerk.house.gov/Votes/2026358",
+    "y": "213"
+   },
+   {
+    "ch": "H",
+    "d": "2026-12-14",
+    "measure": "HR 11373",
+    "n": 357,
+    "n_": "9",
+    "p": {
+     "D": [
+      188,
+      0,
+      0,
+      25
+     ],
+     "I": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "R": [
+      166,
+      9,
+      0,
+      42
+     ]
+    },
+    "q": "On Motion to Suspend the Rules and Pass, as Amended",
+    "result": "Passed",
+    "title": "SECURE 2.0 Technical Corrections Act",
+    "type": "2/3 Yea-And-Nay",
+    "u": "https://clerk.house.gov/Votes/2026357",
+    "y": "355"
+   },
+   {
+    "ch": "H",
+    "d": "2026-12-14",
+    "measure": "HRES 1697",
+    "n": 356,
+    "n_": "6",
+    "p": {
+     "D": [
+      187,
+      0,
+      0,
+      26
+     ],
+     "I": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "R": [
+      170,
+      6,
+      0,
+      41
+     ]
+    },
+    "q": "On Motion to Suspend the Rules and Agree",
+    "result": "Passed",
+    "title": "Providing for the concurrence by the House in the Senate amendments to H.R. 2290, with amendments",
+    "type": "2/3 Yea-And-Nay",
+    "u": "https://clerk.house.gov/Votes/2026356",
+    "y": "358"
+   },
+   {
+    "ch": "H",
+    "d": "2026-12-11",
+    "measure": "HR 11270",
+    "n": 355,
+    "n_": "43",
+    "p": {
+     "D": [
+      207,
+      0,
+      0,
+      6
+     ],
+     "I": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "R": [
+      168,
+      43,
+      0,
+      6
+     ]
+    },
+    "q": "On Passage",
+    "result": "Passed",
+    "title": "Farm, Food, and National Security Act",
+    "type": "Yea-And-Nay",
+    "u": "https://clerk.house.gov/Votes/2026355",
+    "y": "376"
+   },
+   {
+    "ch": "H",
+    "d": "2026-12-10",
+    "measure": "HCONRES 126",
+    "n": 354,
+    "n_": "208",
+    "p": {
+     "D": [
+      209,
+      0,
+      0,
+      4
+     ],
+     "I": [
+      0,
+      1,
+      0,
+      0
+     ],
+     "R": [
+      4,
+      207,
+      0,
+      7
+     ]
+    },
+    "q": "On Agreeing to the Resolution",
+    "result": "Passed",
+    "title": "Directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove United States Armed Forces from hostilities with Iran",
+    "type": "Yea-And-Nay",
+    "u": "https://clerk.house.gov/Votes/2026354",
+    "y": "213"
+   },
+   {
+    "ch": "H",
+    "d": "2026-12-10",
+    "measure": "HRES 1693",
+    "n": 353,
+    "n_": "17",
+    "p": {
+     "D": [
+      208,
+      0,
+      0,
+      5
+     ],
+     "I": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "R": [
+      195,
+      17,
+      0,
+      6
+     ]
+    },
+    "q": "On Agreeing to the Resolution",
+    "result": "Passed",
+    "title": "Providing for consideration of the bill (H.R. 11270) to provide for the reform and continuation of agricultural and other programs of the Department of Agriculture through fiscal year 2031, and for other purposes",
+    "type": "Recorded Vote",
+    "u": "https://clerk.house.gov/Votes/2026353",
+    "y": "404"
+   },
+   {
+    "ch": "H",
+    "d": "2026-12-10",
+    "measure": "HRES 1693",
+    "n": 352,
+    "n_": "8",
+    "p": {
+     "D": [
+      207,
+      0,
+      0,
+      6
+     ],
+     "I": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "R": [
+      201,
+      8,
+      0,
+      9
+     ]
+    },
+    "q": "On Ordering the Previous Question",
+    "result": "Passed",
+    "title": "Providing for consideration of the bill (H.R. 11270) to provide for the reform and continuation of agricultural and other programs of the Department of Agriculture through fiscal year 2031, and for other purposes",
+    "type": "Yea-And-Nay",
+    "u": "https://clerk.house.gov/Votes/2026352",
+    "y": "409"
+   },
+   {
+    "ch": "H",
+    "d": "2026-12-10",
+    "measure": "HRES 1691",
+    "n": 351,
+    "n_": "224",
+    "p": {
+     "D": [
+      0,
+      210,
+      0,
+      3
+     ],
+     "I": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "R": [
+      196,
+      14,
+      0,
+      8
+     ]
+    },
+    "q": "On Agreeing to the Resolution",
+    "result": "Failed",
+    "title": "Providing for consideration of the bill (H.R. 11244) Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027, and providing for consideration of the bill (H.R. 11245) Foreign Intelligence Accountability Act",
+    "type": "Recorded Vote",
+    "u": "https://clerk.house.gov/Votes/2026351",
+    "y": "197"
+   },
+   {
+    "ch": "H",
+    "d": "2026-12-10",
+    "measure": "HRES 1691",
+    "n": 350,
+    "n_": "210",
+    "p": {
+     "D": [
+      0,
+      209,
+      0,
+      4
+     ],
+     "I": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "R": [
+      211,
+      1,
+      0,
+      6
+     ]
+    },
+    "q": "On Ordering the Previous Question",
+    "result": "Passed",
+    "title": "Providing for consideration of the bill (H.R. 11244) Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027, and providing for consideration of the bill (H.R. 11245) Foreign Intelligence Accountability Act",
+    "type": "Yea-And-Nay",
+    "u": "https://clerk.house.gov/Votes/2026350",
+    "y": "212"
+   },
+   {
+    "ch": "H",
+    "d": "2026-12-10",
+    "measure": "HRES 1692",
+    "n": 349,
+    "n_": "220",
+    "p": {
+     "D": [
+      2,
+      208,
+      0,
+      3
+     ],
+     "I": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "R": [
+      202,
+      12,
+      0,
+      4
+     ]
+    },
+    "q": "On Agreeing to the Resolution",
+    "result": "Failed",
+    "title": "Providing for consideration of the bill (S. 4668) Protect College Sports Act",
+    "type": "Recorded Vote",
+    "u": "https://clerk.house.gov/Votes/2026349",
+    "y": "205"
+   },
+   {
+    "ch": "H",
+    "d": "2026-12-10",
+    "measure": "HRES 1692",
+    "n": 348,
+    "n_": "211",
+    "p": {
+     "D": [
+      2,
+      208,
+      0,
+      3
+     ],
+     "I": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "R": [
+      209,
+      3,
+      0,
+      6
+     ]
+    },
+    "q": "On Ordering the Previous Question",
+    "result": "Passed",
+    "title": "Providing for consideration of the bill (S. 4668) Protect College Sports Act",
+    "type": "Yea-And-Nay",
+    "u": "https://clerk.house.gov/Votes/2026348",
+    "y": "212"
+   },
+   {
+    "ch": "H",
+    "d": "2026-12-10",
+    "measure": "",
+    "n": 347,
+    "n_": "343",
+    "p": {
+     "D": [
+      0,
+      193,
+      0,
+      20
+     ],
+     "I": [
+      0,
+      1,
+      0,
+      0
+     ],
+     "R": [
+      12,
+      149,
+      0,
+      57
+     ]
+    },
+    "q": "On Motion to Adjourn",
+    "result": "Failed",
     "title": "",
-    "type": "Quorum",
-    "u": "https://clerk.house.gov/Votes/20261",
-    "y": "0"
+    "type": "Yea-And-Nay",
+    "u": "https://clerk.house.gov/Votes/2026347",
+    "y": "12"
+   },
+   {
+    "ch": "H",
+    "d": "2026-12-09",
+    "measure": "HR 11235",
+    "n": 346,
+    "n_": "126",
+    "p": {
+     "D": [
+      83,
+      125,
+      0,
+      5
+     ],
+     "I": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "R": [
+      212,
+      1,
+      0,
+      5
+     ]
+    },
+    "q": "On Motion to Suspend the Rules and Pass",
+    "result": "Passed",
+    "title": "Stop Insider Trading Act",
+    "type": "2/3 Yea-And-Nay",
+    "u": "https://clerk.house.gov/Votes/2026346",
+    "y": "296"
+   },
+   {
+    "ch": "H",
+    "d": "2026-12-09",
+    "measure": "HR 11236",
+    "n": 345,
+    "n_": "177",
+    "p": {
+     "D": [
+      86,
+      123,
+      0,
+      4
+     ],
+     "I": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "R": [
+      155,
+      54,
+      1,
+      7
+     ]
+    },
+    "q": "On Motion to Suspend the Rules and Pass",
+    "result": "Failed",
+    "title": "Banning Congressional, Presidential and Judicial Stock Trading Act",
+    "type": "2/3 Yea-And-Nay",
+    "u": "https://clerk.house.gov/Votes/2026345",
+    "y": "242"
+   },
+   {
+    "ch": "H",
+    "d": "2026-12-09",
+    "measure": "HRES 1690",
+    "n": 344,
+    "n_": "149",
+    "p": {
+     "D": [
+      18,
+      149,
+      43,
+      3
+     ],
+     "I": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "R": [
+      213,
+      0,
+      1,
+      4
+     ]
+    },
+    "q": "On Motion to Table",
+    "result": "Passed",
+    "title": "Impeaching President Donald J. Trump for high crimes and misdemeanors",
+    "type": "Yea-And-Nay",
+    "u": "https://clerk.house.gov/Votes/2026344",
+    "y": "232"
+   },
+   {
+    "ch": "H",
+    "d": "2026-12-09",
+    "measure": "HRES 1689",
+    "n": 343,
+    "n_": "74",
+    "p": {
+     "D": [
+      160,
+      50,
+      0,
+      3
+     ],
+     "I": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "R": [
+      183,
+      24,
+      0,
+      11
+     ]
+    },
+    "q": "On Motion to Suspend the Rules and Agree",
+    "result": "Passed",
+    "title": "Providing for the concurrence by the House in the Senate amendment to H.R. 1520, with an amendment",
+    "type": "2/3 Yea-And-Nay",
+    "u": "https://clerk.house.gov/Votes/2026343",
+    "y": "344"
+   },
+   {
+    "ch": "H",
+    "d": "2026-12-09",
+    "measure": "S 675",
+    "n": 342,
+    "n_": "31",
+    "p": {
+     "D": [
+      208,
+      0,
+      0,
+      5
+     ],
+     "I": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "R": [
+      181,
+      31,
+      0,
+      6
+     ]
+    },
+    "q": "On Motion to Suspend the Rules and Pass",
+    "result": "Passed",
+    "title": "Theodore Roosevelt Presidential Library Act",
+    "type": "2/3 Yea-And-Nay",
+    "u": "https://clerk.house.gov/Votes/2026342",
+    "y": "390"
+   },
+   {
+    "ch": "H",
+    "d": "2026-12-08",
+    "measure": "S 4395",
+    "n": 341,
+    "n_": "23",
+    "p": {
+     "D": [
+      200,
+      0,
+      0,
+      13
+     ],
+     "I": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "R": [
+      178,
+      23,
+      0,
+      17
+     ]
+    },
+    "q": "On Motion to Suspend the Rules and Pass",
+    "result": "Passed",
+    "title": "Terrorism Risk Insurance Program Reauthorization Act",
+    "type": "2/3 Yea-And-Nay",
+    "u": "https://clerk.house.gov/Votes/2026341",
+    "y": "379"
+   },
+   {
+    "ch": "H",
+    "d": "2026-12-08",
+    "measure": "S 3897",
+    "n": 340,
+    "n_": "8",
+    "p": {
+     "D": [
+      199,
+      0,
+      0,
+      14
+     ],
+     "I": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "R": [
+      192,
+      8,
+      0,
+      18
+     ]
+    },
+    "q": "On Motion to Suspend the Rules and Pass",
+    "result": "Passed",
+    "title": "Officer John Barnes and Chief Michael Ansbro Public Safety Officers’ Benefit Program Expansion Act",
+    "type": "2/3 Yea-And-Nay",
+    "u": "https://clerk.house.gov/Votes/2026340",
+    "y": "392"
+   },
+   {
+    "ch": "H",
+    "d": "2026-12-03",
+    "measure": "HR 3495",
+    "n": 339,
+    "n_": "180",
+    "p": {
+     "D": [
+      27,
+      180,
+      0,
+      6
+     ],
+     "I": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "R": [
+      209,
+      0,
+      0,
+      9
+     ]
+    },
+    "q": "On Passage",
+    "result": "Passed",
+    "title": "Direct Seller and Real Estate Agent Harmonization Act",
+    "type": "Yea-And-Nay",
+    "u": "https://clerk.house.gov/Votes/2026339",
+    "y": "237"
+   },
+   {
+    "ch": "H",
+    "d": "2026-12-02",
+    "measure": "HR 4382",
+    "n": 338,
+    "n_": "0",
+    "p": {
+     "D": [
+      207,
+      0,
+      0,
+      7
+     ],
+     "I": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "R": [
+      202,
+      0,
+      0,
+      16
+     ]
+    },
+    "q": "On Motion to Suspend the Rules and Pass",
+    "result": "Passed",
+    "title": "America’s Olympic and Paralympic Games Commemorative Coins Act",
+    "type": "2/3 Yea-And-Nay",
+    "u": "https://clerk.house.gov/Votes/2026338",
+    "y": "410"
+   },
+   {
+    "ch": "H",
+    "d": "2026-12-02",
+    "measure": "HR 5267",
+    "n": 337,
+    "n_": "187",
+    "p": {
+     "D": [
+      20,
+      187,
+      0,
+      7
+     ],
+     "I": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "R": [
+      210,
+      0,
+      0,
+      8
+     ]
+    },
+    "q": "On Passage",
+    "result": "Passed",
+    "title": "American Franchise Act",
+    "type": "Yea-And-Nay",
+    "u": "https://clerk.house.gov/Votes/2026337",
+    "y": "231"
+   },
+   {
+    "ch": "H",
+    "d": "2026-12-02",
+    "measure": "HRES 1679",
+    "n": 336,
+    "n_": "206",
+    "p": {
+     "D": [
+      0,
+      206,
+      0,
+      8
+     ],
+     "I": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "R": [
+      211,
+      0,
+      0,
+      7
+     ]
+    },
+    "q": "On Agreeing to the Resolution",
+    "result": "Passed",
+    "title": "Providing for consideration of the bill (H.R. 11142) Stop Insider Trading Act; providing for consideration of the bill (H.R. 3495) Direct Seller and Real Estate Agent Harmonization Act; and providing for consideration of the bill (H.R. 5267) American Franchise Act",
+    "type": "Recorded Vote",
+    "u": "https://clerk.house.gov/Votes/2026336",
+    "y": "212"
+   },
+   {
+    "ch": "H",
+    "d": "2026-12-02",
+    "measure": "HRES 1679",
+    "n": 335,
+    "n_": "207",
+    "p": {
+     "D": [
+      0,
+      207,
+      0,
+      7
+     ],
+     "I": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "R": [
+      209,
+      0,
+      0,
+      9
+     ]
+    },
+    "q": "On Ordering the Previous Question",
+    "result": "Passed",
+    "title": "Providing for consideration of the bill (H.R. 11142) Stop Insider Trading Act; providing for consideration of the bill (H.R. 3495) Direct Seller and Real Estate Agent Harmonization Act; and providing for consideration of the bill (H.R. 5267) American Franchise Act",
+    "type": "Yea-And-Nay",
+    "u": "https://clerk.house.gov/Votes/2026335",
+    "y": "210"
+   },
+   {
+    "ch": "H",
+    "d": "2026-12-02",
+    "measure": "S 162",
+    "n": 334,
+    "n_": "42",
+    "p": {
+     "D": [
+      209,
+      0,
+      0,
+      5
+     ],
+     "I": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "R": [
+      172,
+      42,
+      0,
+      4
+     ]
+    },
+    "q": "On Motion to Suspend the Rules and Pass",
+    "result": "Passed",
+    "title": "Recruiting Families Using Data Act",
+    "type": "2/3 Yea-And-Nay",
+    "u": "https://clerk.house.gov/Votes/2026334",
+    "y": "382"
+   },
+   {
+    "ch": "H",
+    "d": "2026-12-01",
+    "measure": "HR 185",
+    "n": 333,
+    "n_": "4",
+    "p": {
+     "D": [
+      210,
+      0,
+      0,
+      4
+     ],
+     "I": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "R": [
+      208,
+      4,
+      0,
+      6
+     ]
+    },
+    "q": "On Motion to Suspend the Rules and Pass, as Amended",
+    "result": "Passed",
+    "title": "Epstein Files Transparency Act II",
+    "type": "2/3 Yea-And-Nay",
+    "u": "https://clerk.house.gov/Votes/2026333",
+    "y": "419"
+   },
+   {
+    "ch": "H",
+    "d": "2026-12-01",
+    "measure": "HR 2347",
+    "n": 332,
+    "n_": "176",
+    "p": {
+     "D": [
+      46,
+      165,
+      0,
+      3
+     ],
+     "I": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "R": [
+      202,
+      11,
+      0,
+      5
+     ]
+    },
+    "q": "On Motion to Concur in the Senate Amendment",
+    "result": "Passed",
+    "title": "Survivor Justice Tax Prevention Act",
+    "type": "Yea-And-Nay",
+    "u": "https://clerk.house.gov/Votes/2026332",
+    "y": "249"
+   },
+   {
+    "ch": "H",
+    "d": "2026-12-01",
+    "measure": "HRES 1678",
+    "n": 331,
+    "n_": "210",
+    "p": {
+     "D": [
+      1,
+      209,
+      0,
+      4
+     ],
+     "I": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "R": [
+      211,
+      1,
+      0,
+      6
+     ]
+    },
+    "q": "On Agreeing to the Resolution",
+    "result": "Passed",
+    "title": "Providing for consideration of the Senate amendment to the bill (H.R. 2347) to amend the Internal Revenue Code of 1986 to exclude from gross income any damages, other than punitive damages, received on account of any sexual acts or sexual contact",
+    "type": "Recorded Vote",
+    "u": "https://clerk.house.gov/Votes/2026331",
+    "y": "213"
+   },
+   {
+    "ch": "H",
+    "d": "2026-12-01",
+    "measure": "HRES 1678",
+    "n": 330,
+    "n_": "211",
+    "p": {
+     "D": [
+      0,
+      211,
+      0,
+      3
+     ],
+     "I": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "R": [
+      213,
+      0,
+      0,
+      5
+     ]
+    },
+    "q": "On Ordering the Previous Question",
+    "result": "Passed",
+    "title": "Providing for consideration of the Senate amendment to the bill (H.R. 2347) to amend the Internal Revenue Code of 1986 to exclude from gross income any damages, other than punitive damages, received on account of any sexual acts or sexual contact",
+    "type": "Yea-And-Nay",
+    "u": "https://clerk.house.gov/Votes/2026330",
+    "y": "214"
+   },
+   {
+    "ch": "H",
+    "d": "2026-11-30",
+    "measure": "HR 3100",
+    "n": 329,
+    "n_": "1",
+    "p": {
+     "D": [
+      193,
+      1,
+      0,
+      20
+     ],
+     "I": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "R": [
+      196,
+      0,
+      0,
+      22
+     ]
+    },
+    "q": "On Motion to Suspend the Rules and Pass, as Amended",
+    "result": "Passed",
+    "title": "CHILD Act",
+    "type": "2/3 Yea-And-Nay",
+    "u": "https://clerk.house.gov/Votes/2026329",
+    "y": "390"
+   },
+   {
+    "ch": "H",
+    "d": "2026-11-30",
+    "measure": "S 4394",
+    "n": 328,
+    "n_": "44",
+    "p": {
+     "D": [
+      197,
+      0,
+      0,
+      17
+     ],
+     "I": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "R": [
+      154,
+      44,
+      0,
+      20
+     ]
+    },
+    "q": "On Motion to Suspend the Rules and Pass",
+    "result": "Passed",
+    "title": "Promoting Police Leadership Act",
+    "type": "2/3 Yea-And-Nay",
+    "u": "https://clerk.house.gov/Votes/2026328",
+    "y": "352"
+   },
+   {
+    "ch": "H",
+    "d": "2026-11-19",
+    "measure": "HR 4464",
+    "n": 327,
+    "n_": "0",
+    "p": {
+     "D": [
+      204,
+      0,
+      0,
+      10
+     ],
+     "I": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "R": [
+      197,
+      0,
+      0,
+      21
+     ]
+    },
+    "q": "On Motion to Suspend the Rules and Pass",
+    "result": "Passed",
+    "title": "Preventive Health Savings Act",
+    "type": "2/3 Yea-And-Nay",
+    "u": "https://clerk.house.gov/Votes/2026327",
+    "y": "401"
+   },
+   {
+    "ch": "H",
+    "d": "2026-11-18",
+    "measure": "HR 9640",
+    "n": 326,
+    "n_": "14",
+    "p": {
+     "D": [
+      206,
+      0,
+      0,
+      8
+     ],
+     "I": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "R": [
+      190,
+      14,
+      0,
+      14
+     ]
+    },
+    "q": "On Motion to Suspend the Rules and Pass, as Amended",
+    "result": "Passed",
+    "title": "Earth MRI Reauthorization Act",
+    "type": "2/3 Yea-And-Nay",
+    "u": "https://clerk.house.gov/Votes/2026326",
+    "y": "396"
+   },
+   {
+    "ch": "H",
+    "d": "2026-11-17",
+    "measure": "HR 9600",
+    "n": 325,
+    "n_": "36",
+    "p": {
+     "D": [
+      202,
+      0,
+      0,
+      12
+     ],
+     "I": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "R": [
+      163,
+      36,
+      0,
+      19
+     ]
+    },
+    "q": "On Motion to Suspend the Rules and Pass",
+    "result": "Passed",
+    "title": "Common Sense 250 Act",
+    "type": "2/3 Yea-And-Nay",
+    "u": "https://clerk.house.gov/Votes/2026325",
+    "y": "365"
+   },
+   {
+    "ch": "H",
+    "d": "2026-11-17",
+    "measure": "HR 8483",
+    "n": 324,
+    "n_": "0",
+    "p": {
+     "D": [
+      199,
+      0,
+      0,
+      15
+     ],
+     "I": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "R": [
+      199,
+      0,
+      0,
+      19
+     ]
+    },
+    "q": "On Motion to Suspend the Rules and Pass, as Amended",
+    "result": "Passed",
+    "title": "Barona Group of Capitan Grande Band of Mission Indians Land Transfer Act",
+    "type": "2/3 Yea-And-Nay",
+    "u": "https://clerk.house.gov/Votes/2026324",
+    "y": "398"
    }
   ],
   "senate": [
