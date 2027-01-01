@@ -168,7 +168,7 @@
   // recorded vote) that passed by voice vote or without objection, so there's no record of how
   // anyone voted. Routine "suspension" bills that pass by voice vote are not included.
   const RULE_FOR = /^Rules Committee Resolution H\. ?Res\. ?(\d+) Reported to House/i;
-  const UNRECORDED = /^(?:Passed\/agreed to in House: )?On passage Passed (by voice vote|without objection)/i;
+  const UNRECORDED = /^(?:Passed(?:\/agreed to in)? House: )?On passage Passed (by voice vote|without objection)/i;
   function unrecorded(bills) {
     const out = [];
     for (const b of bills || []) {
@@ -188,7 +188,7 @@
     ["law", /^Became Public Law|^Signed by President/i],
     ["veto", /^Vetoed by President/i],
     ["failed", /^Failed of passage/i],
-    ["passed", /^Passed\/agreed to in (House|Senate)/i],
+    ["passed", /^Passed(?:\/agreed to in)? (House|Senate)\b(?! over veto)/i],
     ["cloture", /^Cloture on .*?\b(not invoked|invoked)\b in Senate/i],
     ["proceed", /^Motion to proceed to consideration of measure (agreed to|not agreed to|rejected) in Senate/i],
     ["sent", /^Presented to President/i],
@@ -200,7 +200,7 @@
     const hit = MOVES.find(([, re]) => re.test(e));
     if (!hit) return null;
     const kind = hit[0];
-    const ch = /\bin Senate\b|Passed Senate/i.test(e) || kind === "cloture" || kind === "proceed" ? "S" : /\bin House\b/i.test(e) ? "H" : "";
+    const ch = /^Passed House\b/i.test(e) ? "H" : /\bin Senate\b|Passed Senate/i.test(e) || kind === "cloture" || kind === "proceed" ? "S" : /\bin House\b/i.test(e) ? "H" : "";
     const pl = /Public Law No:\s*([\d-]+)/i.exec(e);
     const t = /(?<![\d/])(\d{1,3})\s*-\s*(\d{1,3})(?![\d/])/.exec(e);
     const roll = /Roll no\.\s*(\d+)|Record Vote Number:\s*(\d+)/i.exec(e);
@@ -267,7 +267,8 @@
       return steps.map(([k, done]) => done ? { k, s: "done" } : !now ? (now = true, { k, s: "now" }) : { k, s: "todo" });
     }
     const origin = /^S/i.test(String(b.num || "").replace(/[^A-Za-z]/g, "")) ? "S" : "H";
-    const p = b.passed || {}, o = b.outcome || {}, law = b.status === "law", veto = b.status === "vetoed";
+    const o = b.outcome || {}, law = b.status === "law", veto = b.status === "vetoed";
+    const p = (b.reached || 0) >= 4 ? { H: 1, S: 1 } : b.passed || {};  // both chambers passed it, whatever the record lists
     const steps = [["Introduced", true], [CH[origin], !!p[origin]], [CH[origin === "H" ? "S" : "H"], !!p[origin === "H" ? "S" : "H"]],
       [veto ? "Vetoed" : "President", law || veto || !!o.pres], ["Law", law]];
     let now = false;
@@ -287,6 +288,7 @@
       : /over a veto/i.test(o.where || "") ? `Yes. Congress overrode the veto${when ? ` on ${when}` : ""}.` : `Yes. Signed${when ? ` ${when}` : ""} by ${who}.`;
     if (b.status === "vetoed") return `No. Vetoed${when ? ` ${when}` : ""} by ${who}.`;
     if (b.status === "killed") return "No. It failed on the floor.";
+    if ((b.reached || 0) >= 5) return "Not yet. Both chambers passed it and it's with the President.";
     const vr = vehicleRoute(b);
     if (vr) {
       const mo = vr.when ? new Date(vr.when + "T12:00:00").toLocaleDateString("en-US", { month: "long", year: "numeric" }) : "";
@@ -295,7 +297,7 @@
       return `Not yet. The ${CH[vr.first]} passed this bill number with its old text${mo ? ` in ${mo}` : ""}. If the ${CH[vr.other]} passes the new text, it goes back to the ${CH[vr.first]}.`;
     }
     const origin = /^S/i.test(String(b.num || "").replace(/[^A-Za-z]/g, "")) ? "S" : "H", other = origin === "H" ? "S" : "H";
-    if (p[origin] && p[other]) return "Not yet. Both chambers passed it; the President is next.";
+    if (b.reached === 4 || (p[origin] && p[other])) return "Not yet. Both chambers passed it, but it hasn't been sent to the President.";
     if (p[origin]) return `Not yet. It passed the ${CH[origin]}; the ${CH[other]} is next.`;
     if (p[other]) return `Not yet. It passed the ${CH[other]}; the ${CH[origin]} is next.`;
     return "Not yet. It hasn't passed either chamber.";

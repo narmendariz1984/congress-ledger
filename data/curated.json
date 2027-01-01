@@ -2,26 +2,146 @@
   "_readme": "Hand-curated layer. Fields here override what fetch.py pulls from Congress.gov. Bill keys are <congress>-<type><number>. Add a bill by giving it congress, type and number; everything else is optional.",
   "meta": {
     "calendar": {
-      "after": "2027 schedule not posted",
+      "after": "2028 schedule not posted",
       "funding": {
-        "through": "2026-12-11"
+        "through": "2027-03-19"
       },
       "house": [
         {
-          "f": "2026-11-09",
-          "t": "2026-11-12"
+          "f": "2027-01-03",
+          "t": "2027-01-03"
         },
         {
-          "f": "2026-11-17",
-          "t": "2026-11-20"
+          "f": "2027-01-04",
+          "t": "2027-01-07"
         },
         {
-          "f": "2026-11-30",
-          "t": "2026-12-03"
+          "f": "2027-01-11",
+          "t": "2027-01-14"
         },
         {
-          "f": "2026-12-08",
-          "t": "2026-12-17"
+          "f": "2027-01-25",
+          "t": "2027-01-28"
+        },
+        {
+          "f": "2027-02-02",
+          "t": "2027-02-05"
+        },
+        {
+          "f": "2027-02-08",
+          "t": "2027-02-11"
+        },
+        {
+          "f": "2027-02-22",
+          "t": "2027-02-25"
+        },
+        {
+          "f": "2027-03-01",
+          "t": "2027-03-04"
+        },
+        {
+          "f": "2027-03-09",
+          "t": "2027-03-12"
+        },
+        {
+          "f": "2027-03-16",
+          "t": "2027-03-19"
+        },
+        {
+          "f": "2027-04-06",
+          "t": "2027-04-09"
+        },
+        {
+          "f": "2027-04-12",
+          "t": "2027-04-15"
+        },
+        {
+          "f": "2027-04-26",
+          "t": "2027-04-29"
+        },
+        {
+          "f": "2027-05-03",
+          "t": "2027-05-06"
+        },
+        {
+          "f": "2027-05-17",
+          "t": "2027-05-20"
+        },
+        {
+          "f": "2027-05-24",
+          "t": "2027-05-27"
+        },
+        {
+          "f": "2027-06-08",
+          "t": "2027-06-11"
+        },
+        {
+          "f": "2027-06-14",
+          "t": "2027-06-17"
+        },
+        {
+          "f": "2027-06-22",
+          "t": "2027-06-25"
+        },
+        {
+          "f": "2027-07-13",
+          "t": "2027-07-16"
+        },
+        {
+          "f": "2027-07-19",
+          "t": "2027-07-22"
+        },
+        {
+          "f": "2027-07-26",
+          "t": "2027-07-29"
+        },
+        {
+          "f": "2027-09-07",
+          "t": "2027-09-10"
+        },
+        {
+          "f": "2027-09-13",
+          "t": "2027-09-16"
+        },
+        {
+          "f": "2027-09-21",
+          "t": "2027-09-24"
+        },
+        {
+          "f": "2027-09-27",
+          "t": "2027-09-30"
+        },
+        {
+          "f": "2027-10-12",
+          "t": "2027-10-14"
+        },
+        {
+          "f": "2027-10-19",
+          "t": "2027-10-22"
+        },
+        {
+          "f": "2027-10-25",
+          "t": "2027-10-28"
+        },
+        {
+          "f": "2027-11-08",
+          "t": "2027-11-10"
+        },
+        {
+          "f": "2027-11-15",
+          "t": "2027-11-19"
+        },
+        {
+          "f": "2027-11-30",
+          "t": "2027-12-03"
+        },
+        {
+          "f": "2027-12-06",
+          "t": "2027-12-09"
+        },
+        {
+          "f": "2027-12-13",
+          "t": "2027-12-16"
         }
       ],
       "phases": [
@@ -35,53 +155,91 @@
           "f": "2027-01-03",
           "l": "120th Congress",
           "s": "Democratic majorities",
-          "t": "2028-12-31"
+          "t": "2029-01-02"
         }
       ],
       "senate": [
         {
-          "f": "2026-11-09",
-          "t": "2026-11-10"
+          "f": "2027-01-03",
+          "t": "2027-01-03"
         },
         {
-          "f": "2026-11-16",
-          "t": "2026-11-20"
+          "f": "2027-01-04",
+          "t": "2027-01-15"
         },
         {
-          "f": "2026-11-30",
-          "t": "2026-12-18"
+          "f": "2027-01-25",
+          "t": "2027-02-12"
+        },
+        {
+          "f": "2027-02-22",
+          "t": "2027-03-19"
+        },
+        {
+          "f": "2027-04-05",
+          "t": "2027-04-16"
+        },
+        {
+          "f": "2027-04-26",
+          "t": "2027-05-07"
+        },
+        {
+          "f": "2027-05-17",
+          "t": "2027-05-28"
+        },
+        {
+          "f": "2027-06-07",
+          "t": "2027-06-17"
+        },
+        {
+          "f": "2027-06-21",
+          "t": "2027-06-25"
+        },
+        {
+          "f": "2027-07-12",
+          "t": "2027-07-30"
+        },
+        {
+          "f": "2027-09-13",
+          "t": "2027-09-30"
+        },
+        {
+          "f": "2027-10-04",
+          "t": "2027-10-08"
+        },
+        {
+          "f": "2027-10-18",
+          "t": "2027-11-10"
+        },
+        {
+          "f": "2027-11-15",
+          "t": "2027-11-19"
+        },
+        {
+          "f": "2027-11-29",
+          "t": "2027-12-17"
         }
       ],
       "src": {
         "house": "https://www.congresscountdown.com/info/congressional-calendar",
-        "senate": "https://www.senate.gov/legislative/2026_schedule.htm"
+        "senate": "https://www.senate.gov/legislative/2027_schedule.htm"
       }
     },
     "house": {
-      "d": "~258",
-      "note": "NBC est. · AP called 229–139",
-      "r": "~177"
+      "d": "260",
+      "r": "175",
+      "note": "218 is a majority"
     },
     "next": [
       {
-        "d": "2026-12-11",
-        "e": "Federal funding runs out · Republican lame-duck Congress",
-        "u": "https://www.statnews.com/2026/11/04/lame-duck-session-congress-health-policy-aca-subsidies-medicaid-funding/"
-      },
-      {
-        "d": "2026-12",
-        "e": "Watch: GOP may try a lame-duck debt limit hike via reconciliation, removing Democrats' leverage",
-        "u": "https://www.cnbc.com/2026/11/04/democrats-trump-debt-ceiling-fight.html"
-      },
-      {
         "d": "2027-01-03",
         "e": "120th Congress convenes · Speaker vote",
-        "u": "https://time.com/article/2026/11/04/democrats-power-midterms/"
+        "u": "https://rollcall.com/2026/11/20/house-unveils-2027-calendar"
       },
       {
         "d": "2027-01",
-        "e": "House first 100 hours: ACA credits, reverse Medicaid cuts, tariffs, Iran war",
-        "u": "https://www.cnbc.com/2026/11/04/trump-midterm-election-results-congress.html"
+        "e": "House first 100 hours: Medicaid cuts, tariffs, Iran war",
+        "u": "https://www.pbs.org/newshour/politics/house-democratic-leader-jeffries-unveils-agenda-for-first-100-hours-of-the-new-congress"
       },
       {
         "d": "2027-02",
@@ -89,22 +247,27 @@
         "u": "https://lufkindailynews.com/news_reuters/national/what-a-democratic-congress-would-mean-in-spite-of-trumps-veto-pen/article_3bf30203-1c10-52cb-9aab-1957e09fe856.html"
       },
       {
-        "d": "2027-07",
-        "e": "Treasury hits $41.1T debt limit (Bipartisan Policy Center est.)",
-        "u": "https://www.cnbc.com/2026/11/04/democrats-trump-debt-ceiling-fight.html"
+        "d": "2027-02",
+        "e": "Debt limit of $41.1T reached in Feb or Mar (Bipartisan Policy Center est.)",
+        "u": "https://bipartisanpolicy.org/report/deficit-tracker/"
       },
       {
-        "d": "2027-10",
-        "e": "Debt limit X-date, est. Q4 2027",
-        "u": "https://www.cnbc.com/2026/11/04/democrats-trump-debt-ceiling-fight.html"
+        "d": "2027-03-19",
+        "e": "Funding runs out for most federal agencies",
+        "u": "https://ffis.org/budget-brief/second-fy-2027-cr-enacted-through-march-19/"
+      },
+      {
+        "d": "2027-08",
+        "e": "Debt limit X-date could come from Aug on, six to nine months after the limit (BPC est.)",
+        "u": "https://bipartisanpolicy.org/report/deficit-tracker/"
       }
     ],
     "senate": {
-      "d": "54",
-      "note": "AK, MS uncalled",
-      "r": "44"
+      "d": "56",
+      "r": "44",
+      "note": "D includes 2 independents"
     },
-    "watchUpdated": "2026-11-05",
+    "watchUpdated": "2027-01-01",
     "watch": [
       {
         "id": "lame-duck",
@@ -171,11 +334,20 @@
           ]
         ],
         "who": "House Democrats, including newly elected members",
-        "contact": "house"
+        "contact": "house",
+        "outcome": {
+          "h": "House Democrats nominate Jeffries for Speaker, 251–11",
+          "t": "They voted by secret ballot on Nov 18. The full House elects the Speaker on Jan 3.",
+          "src": [
+            [
+              "Drop Site News",
+              "https://whipcount.dropsitenews.com/"
+            ]
+          ]
+        }
       },
       {
         "id": "senate-dem-leader",
-        "when": "Early December",
         "title": "Senate Democratic leadership election",
         "what": "A secret ballot that includes the newly elected senators. Chuck Schumer says he has the votes; several incoming Democrats have said they'll back someone else.",
         "src": [
@@ -185,7 +357,22 @@
           ]
         ],
         "who": "Senate Democrats, including newly elected senators",
-        "contact": "senate"
+        "contact": "senate",
+        "date": "2026-12-01",
+        "outcome": {
+          "h": "Senate Democrats keep Schumer over Van Hollen, 38–12",
+          "t": "They voted by secret ballot. Schumer becomes majority leader in the new Senate.",
+          "src": [
+            [
+              "NBC News",
+              "https://www.nbcnews.com/politics/congress/schumer-van-hollen-democrats-get-ready-pick-senate-majority-leader-rcna610891"
+            ],
+            [
+              "Washington Post",
+              "https://www.washingtonpost.com/politics/2026/12/01/schumer-van-hollen-face-off-today-senate-majority-leader/"
+            ]
+          ]
+        }
       },
       {
         "id": "funding",
@@ -203,7 +390,24 @@
           ]
         ],
         "who": "The House and Senate, then the President",
-        "contact": "both"
+        "contact": "both",
+        "outcome": {
+          "h": "Stopgap signed: most agencies are funded through Mar 19",
+          "t": "H.R. 1520 passed the Senate 82–14 on Dec 11 and was signed the next day. Military construction, veterans affairs and the legislative branch got full-year funding.",
+          "bills": [
+            "119-hr1520"
+          ],
+          "src": [
+            [
+              "FFIS",
+              "https://ffis.org/budget-brief/second-fy-2027-cr-enacted-through-march-19/"
+            ],
+            [
+              "Senate roll call 305",
+              "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00305.htm"
+            ]
+          ]
+        }
       },
       {
         "id": "last-day",
@@ -219,12 +423,64 @@
             "Roll Call",
             "https://rollcall.com/2025/11/19/senate-calendar-2026-midterm-election/"
           ]
-        ]
+        ],
+        "outcome": {
+          "h": "Both chambers ran past their schedules",
+          "t": "The Senate's last vote came on Sunday, Dec 20 and the House's on Dec 21.",
+          "src": [
+            [
+              "Senate roll call 340",
+              "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00340.htm"
+            ],
+            [
+              "House roll call 383",
+              "https://clerk.house.gov/Votes/2026383"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "ndaa",
+        "title": "Defense policy bill (NDAA)",
+        "bills": [
+          "119-s4784"
+        ],
+        "what": "The 2027 defense bill stalled in the Senate in July. Leaders expect a deal after the election.",
+        "src": [
+          [
+            "No Labels lame-duck guide",
+            "https://nolabels.org/the-latest/the-2026-lame-duck-session-what-congress-still-has-to-pass-after-the-midterms/"
+          ]
+        ],
+        "who": "The House and Senate",
+        "contact": "both",
+        "date": "2026-12-20",
+        "outcome": {
+          "h": "Defense bill dies, four votes short in the Senate",
+          "t": "The Senate voted 56–42 to take up S. 4784 and needed 60. The House had rejected its own version, H.R. 11244, 205–216 on Dec 16. The new Congress has to start over.",
+          "bills": [
+            "119-s4784"
+          ],
+          "src": [
+            [
+              "Senate roll call 340",
+              "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00340.htm"
+            ],
+            [
+              "House roll call 366",
+              "https://clerk.house.gov/Votes/2026366"
+            ],
+            [
+              "C-SPAN",
+              "https://www.c-span.org/clip/us-senate/senate-fails-to-advance-national-defense-authorization-bill-for-first-time-in-65-years/5213064"
+            ]
+          ]
+        }
       },
       {
         "id": "farm-cliff",
         "date": "2026-12-31",
-        "title": "Farm programs fall back to permanent law",
+        "title": "Farm programs could fall back to permanent law",
         "what": "The farm bill expired Sept 30. The House passed a new one in April, and the Senate hasn't acted. Without action by Dec 31, farm programs revert to decades-old permanent law.",
         "src": [
           [
@@ -240,61 +496,83 @@
           "119-hr7567"
         ],
         "who": "The Senate first, then both chambers on a final version",
-        "contact": "both"
+        "contact": "both",
+        "outcome": {
+          "h": "It didn't happen: a new farm bill became law",
+          "t": "The Dec 12 stopgap kept the old law from applying to milk through 2027. Then the farm bill itself, H.R. 11270, was signed on Dec 23.",
+          "bills": [
+            "119-hr11270"
+          ],
+          "src": [
+            [
+              "H.R. 1520 as enacted",
+              "https://www.govinfo.gov/content/pkg/BILLS-119hr1520enr/pdf/BILLS-119hr1520enr.pdf"
+            ],
+            [
+              "H.R. 11270 on Congress.gov",
+              "https://www.congress.gov/bill/119th-congress/house-bill/11270/all-actions"
+            ]
+          ]
+        }
       },
       {
         "id": "convenes",
         "date": "2027-01-03",
         "time": "12:00",
         "title": "120th Congress convenes",
-        "what": "Noon Eastern, as the Constitution sets unless Congress passes a law moving the day (Jan 3 is a Sunday). The House elects a Speaker before members are sworn in. Democrats hold majorities in both chambers.",
+        "what": "Noon Eastern on a Sunday. The House elects a Speaker, then members are sworn in and a vote on the House rules is expected that evening. Democrats hold majorities in both chambers.",
         "src": [
           [
-            "Bipartisan Policy Center",
-            "https://bipartisanpolicy.org/article/the-2026-midterms-key-dates-and-events/"
+            "Roll Call",
+            "https://rollcall.com/2026/11/20/house-unveils-2027-calendar"
+          ],
+          [
+            "Politico via Yahoo",
+            "https://www.yahoo.com/news/politics/articles/democratic-takeover-congress-begin-120000500.html"
           ]
         ]
       },
       {
-        "id": "first-bills",
-        "when": "First week of January",
-        "title": "House Democrats' first bills",
-        "what": "House Democrats say they'll bring up bills to rescind tariffs, restore expired ACA premium subsidies and reverse Medicaid cuts, plus a war powers resolution on Iran.",
+        "id": "funding-mar",
+        "date": "2027-03-19",
+        "title": "Government funding runs out again",
+        "what": "The December stopgap ends for most agencies. Congress has to pass full-year spending bills or another stopgap, or a partial shutdown starts.",
         "src": [
           [
-            "TIME",
-            "https://time.com/article/2026/11/04/democrats-power-midterms/"
+            "FFIS",
+            "https://ffis.org/budget-brief/second-fy-2027-cr-enacted-through-march-19/"
+          ]
+        ],
+        "who": "The House and Senate, then the President",
+        "contact": "both"
+      },
+      {
+        "id": "first-bills",
+        "when": "First week of January",
+        "title": "House Democrats' first votes",
+        "what": "Reversing the Medicaid cuts, ending the war in Iran and repealing the tariffs are on Hakeem Jeffries' list for the first 100 hours. A war powers vote on Cuba is expected early in the week.",
+        "src": [
+          [
+            "PBS NewsHour",
+            "https://www.pbs.org/newshour/politics/house-democratic-leader-jeffries-unveils-agenda-for-first-100-hours-of-the-new-congress"
+          ],
+          [
+            "Politico via Yahoo",
+            "https://www.yahoo.com/news/politics/articles/democratic-takeover-congress-begin-120000500.html"
           ]
         ],
         "who": "The House",
         "contact": "house"
       },
       {
-        "id": "ndaa",
-        "when": "No date set",
-        "title": "Defense policy bill (NDAA)",
-        "bills": [
-          "119-s4784"
-        ],
-        "what": "The 2027 defense bill stalled in the Senate in July. Leaders expect a deal after the election.",
-        "src": [
-          [
-            "No Labels lame-duck guide",
-            "https://nolabels.org/the-latest/the-2026-lame-duck-session-what-congress-still-has-to-pass-after-the-midterms/"
-          ]
-        ],
-        "who": "The House and Senate",
-        "contact": "both"
-      },
-      {
         "id": "debt-limit",
-        "when": "As soon as February 2027",
+        "when": "February or March 2027",
         "title": "Debt limit could be reached",
-        "what": "The government could hit its borrowing limit as soon as February, leaving the new Congress to raise or suspend it.",
+        "what": "The Bipartisan Policy Center expects borrowing to hit the $41.1 trillion limit in February or March. The Treasury can keep paying bills for about six to nine months after that, so Congress has until then to raise or suspend it.",
         "src": [
           [
-            "No Labels lame-duck guide",
-            "https://nolabels.org/the-latest/the-2026-lame-duck-session-what-congress-still-has-to-pass-after-the-midterms/"
+            "Bipartisan Policy Center",
+            "https://bipartisanpolicy.org/report/deficit-tracker/"
           ]
         ],
         "who": "The House and Senate, then the President",

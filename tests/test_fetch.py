@@ -185,6 +185,17 @@ class Outcomes(unittest.TestCase):
         o, _ = F.outcome_from(actions, [{"number": "119-40"}], "law", self.URL)
         self.assertEqual(o["d"], "2025-08-01")
 
+    def test_signed_but_no_law_number_yet(self):
+        # the 2026 farm bill, signed Dec 23, 2026: Congress.gov lists the signing first and the number later
+        actions = [act("2026-12-23", "Signed by President."), act("2026-12-18", "Presented to President.")]
+        o, _ = F.outcome_from(actions, [], "law", self.URL)
+        self.assertEqual((o["where"], o["d"], o["how"]), ("Signed into law", "2026-12-23", "signed"))
+        self.assertEqual([(e["d"], e.get("k")) for e in F.timeline_from(actions)], [("2026-12-18", None), ("2026-12-23", "win")])
+
+    def test_signing_and_law_number_on_one_day_is_one_timeline_entry(self):
+        tl = F.timeline_from([act("2026-12-12", "Became Public Law No: 119-163."), act("2026-12-12", "Signed by President.")])
+        self.assertEqual([e["e"] for e in tl], ["Became Public Law No: 119-163."])
+
     def test_law_without_signature(self):
         o, _ = F.outcome_from([act("2025-05-01", "Became Public Law No: 119-9 without the President's signature.")], [{"number": "119-9"}], "law", self.URL)
         self.assertEqual((o["where"], o["how"], o["pres"]), ("Became law without signature", "unsigned", "Donald Trump"))
@@ -373,10 +384,21 @@ class Schedule(unittest.TestCase):
         self.assertTrue(F.plan("auto", self.at(8, 7), {}, None)[0])
         self.assertTrue(F.plan("auto", self.at(8, 7), {}, "garbage")[0])
 
-    def test_votes_only_on_session_days_from_8_am(self):
-        self.assertFalse(F.plan("auto", self.at(9, 7), self.CAL, None)[1])
-        self.assertTrue(F.plan("auto", self.at(9, 8), self.CAL, None)[1])
-        self.assertFalse(F.plan("auto", self.at(8, 12), self.CAL, None)[1])
+    def test_votes_every_run_on_session_days_from_8_am(self):
+        just = self.iso(self.at(9, 7))
+        self.assertFalse(F.plan("auto", self.at(9, 7), self.CAL, None, None)[1])
+        self.assertTrue(F.plan("auto", self.at(9, 8), self.CAL, None, just)[1])
+
+    def test_votes_off_the_calendar_a_few_times_a_day(self):
+        # the Senate voted on Dec 20, 2026, a Sunday past its last scheduled day
+        last = self.iso(self.at(8, 9))
+        self.assertFalse(F.plan("auto", self.at(8, 12), self.CAL, None, last)[1])
+        self.assertTrue(F.plan("auto", self.at(8, 15, 30), self.CAL, None, last)[1])
+        self.assertFalse(F.plan("auto", self.at(8, 3), self.CAL, None, None)[1])  # never overnight
+
+    def test_a_single_listed_weekend_day_counts(self):
+        self.assertIn("2027-01-03", F.session_days([{"f": "2027-01-03", "t": "2027-01-03"}]))
+        self.assertEqual(F.session_days([{"f": "2027-01-08", "t": "2027-01-11"}]), {"2027-01-08", "2027-01-11"})
 
     def test_modes_still_override(self):
         self.assertEqual(F.plan("full", self.at(9, 3), {}, None), (True, True))
@@ -524,6 +546,94 @@ def clerk_xml(n, day="10-Nov-2026", legis="H RES 1601", q="On Motion to Table", 
 </vote-totals></vote-metadata><vote-data></vote-data></rollcall-vote>""".encode()
 
 
+class NewCongress(unittest.TestCase):
+    """Jan 3, 2027: bill and roll call numbers start over."""
+    import datetime as _dt
+
+    def utc(self, *a):
+        return self._dt.datetime(*a, tzinfo=self._dt.timezone.utc)
+
+    def test_starts_at_noon_eastern_on_jan_3(self):
+        self.assertEqual(F.congress_now(self.utc(2027, 1, 3, 16, 59)), (119, 2))
+        self.assertEqual(F.congress_now(self.utc(2027, 1, 3, 17, 0)), (120, 1))
+        self.assertEqual(F.congress_now(self.utc(2028, 1, 4, 0, 0)), (120, 2))
+
+    def test_last_congress_votes_never_become_this_congress_bills(self):
+        votes = {"house": [{"n": 380, "d": "2026-12-17", "measure": "HR 8730"}, {"n": 3, "d": "2027-01-06", "measure": "HR 1"}]}
+        self.assertEqual(F.fresh_rollcall_bills(votes, 120, {"bills": []}, []), ["120-hr1"])
+
+    def test_jan_1_and_2_keep_last_years_roll_calls(self):
+        calls = []
+        def none_yet(u):
+            calls.append(u)
+            raise F.urllib.error.HTTPError(u, 404, "Not Found", {}, None)
+        out = F.clerk_house_votes(self.utc(2027, 1, 2, 18, 0), {}, [{"n": 383, "d": "2026-12-21"}], none_yet)
+        self.assertEqual([v["n"] for v in out], [383])
+        self.assertTrue(calls[0].endswith("/2026/roll384.xml"))
+
+    def test_reads_a_speaker_election(self):
+        v = F.parse_clerk_vote(b"""<rollcall-vote><vote-metadata><rollcall-num>2</rollcall-num><vote-question>Election of the Speaker</vote-question>
+          <vote-type>YEA-AND-NAY</vote-type><vote-result>Johnson (LA)</vote-result><action-date>3-Jan-2025</action-date><vote-desc></vote-desc><vote-totals>
+          <totals-by-candidate><candidate>Jeffries</candidate><candidate-total>215</candidate-total></totals-by-candidate>
+          <totals-by-candidate><candidate>Johnson (LA)</candidate><candidate-total>218</candidate-total></totals-by-candidate>
+          <totals-by-candidate><candidate>Present</candidate><candidate-total>0</candidate-total></totals-by-candidate>
+          <totals-by-candidate><candidate>Not Voting</candidate><candidate-total>1</candidate-total></totals-by-candidate>
+          </vote-totals></vote-metadata></rollcall-vote>""")
+        self.assertEqual((v["n"], v["result"], v["c"], v["y"]), (2, "Johnson (LA)", [["Johnson (LA)", 218], ["Jeffries", 215]], ""))
+
+
+class PassedHouseWording(unittest.TestCase):
+    """Congress.gov went from "Passed/agreed to in House: ..." to "Passed House: ..." in mid-December 2026."""
+    NEW = [act("2026-12-22", "Presented to President."),
+           act("2026-12-18", "Passed Senate: Passed Senate without amendment by Unanimous Consent."),
+           act("2026-12-16", "Passed House: On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 413 - 10 (Roll no. 377). (text: CR H7407-7433)")]
+
+    def test_both_passages_are_read(self):
+        self.assertEqual(F.passages(self.NEW), {"H": {"d": "2026-12-16", "how": "roll", "v": "413–10", "roll": 377}, "S": {"d": "2026-12-18", "how": "uc"}})
+
+    def test_both_chambers_is_its_own_status(self):
+        self.assertEqual([(d["status"], d["reached"]) for d in (F.derive(self.NEW, []), F.derive(self.NEW[1:], []), F.derive(self.NEW[2:], []))],
+                         [("passed2", 5), ("passed2", 4), ("passed1", 3)])
+
+    def test_a_rule_passing_the_house_is_not_the_bill_passing(self):
+        self.assertEqual(F.derive([act("2026-01-05", "Rule H. Res. 5 passed House.")], [])["status"], "moving")
+
+    def test_failing_to_accept_the_senate_version_kills_it(self):
+        fail = act("2026-12-21", "On motion that the House suspend the rules and agree to the Senate amendments Failed by the Yeas and Nays: (2/3 required): 182 - 150 (Roll no. 383).")
+        self.assertEqual(F.derive([fail] + self.NEW[1:], [])["status"], "killed")
+        amend = act("2026-12-21", "On agreeing to the Smith amendment (A001) Failed by recorded vote: 182 - 250 (Roll no. 383).")
+        self.assertEqual(F.derive([amend] + self.NEW[1:], [])["status"], "passed2")
+
+    def test_saved_bills_that_need_another_read(self):
+        ev = lambda *e: [{"d": "2026-12-16", "e": x} for x in e]
+        self.assertTrue(F.needs_pass_reread({"reached": 5, "passed": {"S": {}}, "timeline": ev("Passed House: On passage Passed")}))
+        self.assertTrue(F.needs_pass_reread({"reached": 3, "passed": {}, "timeline": ev("Passed House: On passage Passed")}))
+        self.assertFalse(F.needs_pass_reread({"reached": 5, "passed": {"S": {}, "H": {}}, "timeline": ev("Passed House: On passage Passed")}))
+        self.assertFalse(F.needs_pass_reread({"reached": 3, "passed": {"H": {}}, "timeline": ev("Passed/agreed to in House: On passage Passed")}))
+
+
+class NoSuchBill(unittest.TestCase):
+    def test_a_404_is_an_answer_not_an_outage(self):
+        import datetime as dt, shutil, tempfile
+        d = Path(tempfile.mkdtemp())
+        def gone(c, t, n, swap=None):
+            raise RuntimeError(f"Congress.gov API 404 on /bill/{c}/{t}/{n}")
+        try:
+            (d / "ledger.json").write_text(json.dumps({"bills": [], "votes": {}, "meta": {}}))
+            (d / "tracked.json").write_text(json.dumps({"bills": [f"119-hr{n}" for n in range(1, 8)], "lastDiscovery": "2026-12-12T00:00:00+00:00",
+                "rule": F.KEEP_RULE, "schema": 3, "statusRule": F.STATUS_RULE, "outcomeRule": F.OUTCOME_RULE, "passRule": F.PASS_RULE, "voteDiscovery": "2999-01-01T00:00:00+00:00"}))
+            os.environ["MODE"] = "full"
+            with Patch(OUT=d / "ledger.json", TRACKED=d / "tracked.json", ROOT=d, SUMMARIES=d / "summaries.json", COSPONSORS=d / "cosponsors.json",
+                       CURATED=d / "none.json", VEHICLES=d / "none.json", list_updated=lambda *a, **k: [], rollcall_bills=lambda *a: set(), fetch_bill=gone,
+                       senate_with_backoff=lambda *a: [], house_with_fallback=lambda *a: [], house_floor=lambda *a, **k: None):
+                F.main()
+            t = json.loads((d / "tracked.json").read_text())
+            self.assertEqual((t["bills"], (t.get("backfill") or {}).get("queue") or [], t.get("down")), ([], [], None))
+        finally:
+            os.environ.pop("MODE", None)
+            shutil.rmtree(d, ignore_errors=True)
+
+
 class ClerkHouseVotes(unittest.TestCase):
     """House roll calls from the Clerk's XML, since Congress.gov's feed stopped at roll 306."""
     import datetime as _dt
@@ -647,6 +757,16 @@ class HouseFloor(unittest.TestCase):
             raise F.urllib.error.HTTPError(u, 404, "Not Found", {}, None)
         F.DOWN.clear()
         self.assertIsNone(F.house_floor(self.TUE, 119, None, missing))
+        self.assertFalse(F.DOWN["hfloor"])
+
+    def test_no_schedule_while_the_house_is_out_is_not_an_outage(self):
+        # Dec 26, 2026 to Jan 1, 2027: the site showed an outage note while docs.house.gov said "No schedule is available"
+        F.DOWN.clear()
+        self.assertIsNone(F.house_floor(self.TUE, 119, None, lambda u: b"<html>oops</html>", house_days={"2026-11-17"}))
+        self.assertFalse(F.DOWN["hfloor"])
+        F.DOWN.clear()
+        page = lambda u: b"<p>No schedule is available for this day.</p>" if "Default.aspx" in u else b""
+        self.assertIsNone(F.house_floor(self.TUE, 119, None, page, house_days={"2026-11-10"}))
         self.assertFalse(F.DOWN["hfloor"])
 
     def test_unreadable_file_keeps_the_last_copy(self):

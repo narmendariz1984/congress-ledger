@@ -158,6 +158,21 @@ def current_congress(today: dt.date) -> tuple[int, int]:
     return congress, session
 
 
+# The Congress this site is set up to show. When a newer one starts, the refresh keeps
+# finishing this one's records (bills waiting on the President, law numbers) and leaves the
+# new one alone, instead of mixing two Congresses' bills under the same numbers.
+READY_FOR = 119
+
+
+def congress_now(now: dt.datetime) -> tuple[int, int]:
+    """(congress, session) at a moment: a new one starts Jan 3 at noon Eastern, not midnight."""
+    return current_congress((now.astimezone(dt.timezone.utc) - dt.timedelta(hours=17)).date())
+
+
+def first_day_of(congress: int) -> str:
+    return f"{1789 + 2 * (congress - 1)}-01-03"
+
+
 def bill_id(congress: int, btype: str, number: int) -> str:
     return f"{congress}-{btype.lower()}{int(number)}"
 
@@ -168,7 +183,9 @@ STAGE_RULES = [
     (6, re.compile(r"became public law|signed by president", re.I)),
     (5, re.compile(r"presented to president", re.I)),
 ]
-PASSED_H = re.compile(r"passed/agreed to in house|on passage passed|on motion to suspend the rules and pass the bill.*agreed", re.I)
+# Congress.gov has two wordings for a passage: "Passed/agreed to in House: ..." and, since
+# mid-December 2026, "Passed House: ...". Both are read everywhere below.
+PASSED_H = re.compile(r"passed/agreed to in house|(?:^|\n)\s*passed house\b|on passage passed|on motion to suspend the rules and pass the bill.*agreed", re.I)
 PASSED_S = re.compile(r"passed/agreed to in senate|passed senate", re.I)
 FLOOR = re.compile(r"cloture|motion to proceed|considered under|considered by senate|rule h\. ?res|discharge|failed of passage|on passage", re.I)
 COMMITTEE = re.compile(r"reported|ordered to be reported|markup|committee consideration|placed on (the )?(union|house|senate legislative) calendar", re.I)
@@ -179,7 +196,7 @@ KILL = re.compile(
     r"cloture\b.{0,120}\bnot invoked|failed of passage|"
     r"motion to proceed\b.{0,120}\b(rejected|not agreed to)|"
     r"motion to discharge\b.{0,80}\brejected|table motion to discharge agreed to|motion to table the motion to discharge\b.{0,40}agreed to|"
-    r"(on passage|suspend the rules and (pass|agree))\b.{0,80}\bfailed\b|"
+    r"(on passage|suspend the rules and (pass|agree|concur)|that the (house|senate) (agree|concur))\b.{0,80}\bfailed\b|"
     r"rule h\. ?res\.? \d+ failed", re.I)
 NOT_KILL = re.compile(r"^\s*motion (by senator \w+ )?to reconsider|the motion to reconsider|motion to (re)?commit|instruct conferees|amendment", re.I)
 # Anything that moves a bill forward after a failed vote revives it, including the
@@ -196,6 +213,8 @@ def killed(actions: list[dict]) -> bool:
     moved it forward afterwards. Congress.gov lists actions newest first."""
     for a in actions:
         t = a.get("text") or ""
+        # failing to accept the other chamber's changes is a failed final vote, not a failed amendment
+        t = re.sub(r"\b(agree to|concur in) the (house|senate) amendments?\b", r"\1 the \2 version", t, flags=re.I)
         if NOT_KILL.search(t):
             continue
         if re.search(r"not invoked", t, re.I) and not KILL.search(t):
@@ -259,6 +278,8 @@ def derive(actions: list[dict], laws: list) -> dict:
         status = "vetoed"
     elif killed(actions):
         status = "killed"
+    elif stage >= 4:
+        status = "passed2"  # both chambers; stage 5 means it's with the President
     elif stage >= 3:
         status = "passed1"
     else:
@@ -278,6 +299,7 @@ PRESIDENTS = [  # (first full day in office, name, party)
     ("2009-01-21", "Barack Obama", "D"), ("2017-01-21", "Donald Trump", "R"),
     ("2021-01-21", "Joe Biden", "D"), ("2025-01-21", "Donald Trump", "R"),
 ]
+PASS_RULE = "passed-v2"  # v2: reads "Passed House: ..." too; "passed both chambers" status; signing details before the law number
 OUTCOME_RULE = "outcome-v2"  # v2: veto message as "House Document (119-119)", override tally from either action  # v1: president, signing date, veto, how each chamber passed it
 
 SIGNED = re.compile(r"^\s*signed by president", re.I)
@@ -285,7 +307,7 @@ BECAME = re.compile(r"became public law", re.I)
 OVERRIDE_WON = re.compile(r"passed (house|senate) over veto|over (the )?(president's )?veto.*\b(passed|agreed to)\b|became public law.*over veto", re.I)
 HDOC = re.compile(r"\b(?:H\.\s*Doc\.?|House Document)\s*(?:No\.?\s*)?\(?(\d{2,3})\s*[-\u2013]\s*(\d{1,4})\)?", re.I)  # "H. Doc. 119-119" or "printed as a House Document (119-119)"
 PASS_ACT = re.compile(
-    r"passed/agreed to in (house|senate)|^\s*passed senate|"
+    r"passed/agreed to in (house|senate)|^\s*passed (house|senate)\b|"
     r"resolving differences -- (house|senate) actions:.*\b(agree|agreed|concur|concurred)\b|"
     r"(house|senate) agreed to (the )?(senate|house) amendment|"
     r"(house|senate) agreed to (the )?conference report|conference report agreed to", re.I)
@@ -312,7 +334,7 @@ def passages(actions: list[dict]) -> dict:
         text = (a.get("text") or "").strip()
         if not PASS_ACT.search(text) or NOT_PASS.search(text):
             continue
-        m = re.search(r"in (house|senate)|^\s*passed (senate)|-- (house|senate) actions|(house|senate) agreed", text, re.I)
+        m = re.search(r"^\s*passed (house|senate)\b|in (house|senate)|-- (house|senate) actions|(house|senate) agreed", text, re.I)
         word = next((g for g in (m.groups() if m else ()) if g), "")
         ch = "H" if word.lower() == "house" else "S" if word.lower() == "senate" else chamber_of(text, a)
         if ch not in ("H", "S"):
@@ -338,15 +360,27 @@ def passages(actions: list[dict]) -> dict:
     return out
 
 
+def needs_pass_reread(b: dict) -> bool:
+    """A bill whose saved record predates PASS_RULE: a chamber passed it but the passage is missing,
+    or a failed vote on the other chamber's version was read as a failed amendment."""
+    tl = [str(t.get("e") or "") for t in b.get("timeline") or []]
+    got = b.get("passed") or {}
+    if b.get("status") == "law" and not (b.get("outcome") or {}).get("d"):
+        return True  # signed, but saved without who and when
+    return ((b.get("reached") or 0) >= 4 and not {"H", "S"} <= set(got)) \
+        or ("H" not in got and any(re.match(r"\s*passed house\b", e, re.I) for e in tl)) \
+        or any(re.search(r"(agree to|concur in) the (house|senate) amendments?\b.*\bfailed\b", e, re.I) for e in tl)
+
+
 def outcome_from(actions: list[dict], laws: list, status: str, url: str) -> tuple[dict | None, dict]:
     """The outcome block for a law or a vetoed bill, plus the footnotes it cites."""
     acts = sorted(actions, key=lambda a: a.get("actionDate") or "")
     fns: dict[str, dict] = {}
-    if laws:
+    if laws or status == "law":  # a signed bill waits days or weeks for its law number
         signed = next((a for a in reversed(acts) if SIGNED.search(a.get("text") or "")), None)
         became = next((a for a in reversed(acts) if BECAME.search(a.get("text") or "")), None)
         vetoed = next((a for a in reversed(acts) if VETO.search(a.get("text") or "")), None)
-        ln = laws[0].get("number")
+        ln = laws[0].get("number") if laws else None
         if vetoed and not signed:
             d = vetoed.get("actionDate")
             pres = president_on(d)
@@ -392,7 +426,7 @@ def outcome_from(actions: list[dict], laws: list, status: str, url: str) -> tupl
 
 
 MILESTONE = re.compile(
-    r"^introduced in|reported|passed|agreed to|cloture|presented to president|became public law|vetoed|"
+    r"^introduced in|reported|passed|agreed to|cloture|presented to president|signed by president|became public law|vetoed|"
     r"discharge|failed|not invoked|motion to proceed", re.I)
 
 
@@ -414,10 +448,13 @@ TALLY = re.compile(r"(?<![A-Z\d])(\d{1,3})\s*-\s*(\d{1,3})(?!\d)")  # not "CR S4
 
 def timeline_from(actions: list[dict]) -> list[dict]:
     seen, out = set(), []
+    numbered = {a.get("actionDate") for a in actions if BECAME.search(a.get("text") or "")}
     for a in sorted(actions, key=lambda a: a.get("actionDate") or ""):
         text = (a.get("text") or "").strip()
         if not text or not MILESTONE.search(text):
             continue
+        if SIGNED.search(text) and a.get("actionDate") in numbered:
+            continue  # the same day's "Became Public Law" entry says it
         key = (a.get("actionDate"), text[:80])
         if key in seen:
             continue
@@ -426,7 +463,7 @@ def timeline_from(actions: list[dict]) -> list[dict]:
         ev = {"d": a.get("actionDate"), "ch": chamber_of(text, a), "e": text[:160], "fn": "cg"}
         if m:
             ev["v"] = f"{m.group(1)}–{m.group(2)}"
-        if re.search(r"became public law", text, re.I):
+        if re.search(r"became public law|^signed by president", text, re.I):
             ev["k"] = "win"
         elif re.search(r"vetoed by president", text, re.I) or (KILL.search(text) and not NOT_KILL.search(text)):
             ev["k"] = "kill"
@@ -544,6 +581,8 @@ def fresh_rollcall_bills(votes: dict, congress: int, tracked: dict, queue: list)
         d = str((v or {}).get("d") or "")[:10]
         if not m or not d or m.group(1).lower() not in LAW_TYPES:
             continue
+        if d < first_day_of(congress):
+            continue  # last Congress's vote: the same number is a different bill now
         bid = bill_id(congress, m.group(1), int(m.group(2)))
         if bid in tracked["bills"] or bid in queue or seen.get(bid, "") >= d:
             continue
@@ -692,17 +731,25 @@ def parse_clerk_vote(xml: bytes) -> dict | None:
                 party[k] = [int(tp.findtext(f) or 0) for f in ("yea-total", "nay-total", "present-total", "not-voting-total")]
         except ValueError:
             pass
-    return {"ch": "H", "n": num, "p": party, "d": day.isoformat(), "type": t("vote-type").title(),
+    # a Speaker election has names instead of yeas and nays
+    cands = []
+    for c in md.findall("vote-totals/totals-by-candidate"):
+        name, n = (c.findtext("candidate") or "").strip(), (c.findtext("candidate-total") or "").strip()
+        if name and n.isdigit() and int(n) and name.lower() not in ("present", "not voting"):
+            cands.append([name, int(n)])
+    extra = {"c": sorted(cands, key=lambda x: -x[1])} if cands else {}
+    return {"ch": "H", "n": num, **extra, "p": party, "d": day.isoformat(), "type": t("vote-type").title(),
             "q": t("vote-question"), "measure": clerk_measure(t("legis-num")), "title": t("vote-desc"),
             "result": t("vote-result"), "y": tv("yea-total"), "n_": tv("nay-total"),
             "u": f"https://clerk.house.gov/Votes/{day.year}{num}"}
 
 
 def clerk_house_votes(now: dt.datetime, state: dict, prev: list[dict], fetch=None) -> list[dict]:
-    """The 60 newest House roll calls of this year. Keeps what's already known (from earlier
+    """The 60 newest House roll calls of this session. Keeps what's already known (from earlier
     runs or the previous site data) and asks the Clerk only for roll numbers after the newest."""
     fetch = fetch or (lambda u: _get(u, timeout=30))
-    year = now.astimezone(CT).year
+    congress, session = congress_now(now)
+    year = int(first_day_of(congress)[:4]) + session - 1  # Jan 1-2 still belong to last year's roll calls
     cache = state.setdefault("clerkVotes", {})
     for k in [k for k in cache if not k.startswith(f"{year}-")]:
         del cache[k]  # last year's roll numbers start over
@@ -928,6 +975,7 @@ def refresh_summaries(bills: list[dict], store: dict, today: str, fetch=None, cl
 # Senate: cloture filings on legislation in tracked bills' actions; the vote comes the second
 # day after filing, or the Senate's next session day after that.
 HFLOOR = "https://docs.house.gov/floor/Download.aspx?file=/billsthisweek/{d}/{d}.xml"
+HFLOOR_PAGE = "https://docs.house.gov/floor/Default.aspx?date={d}"
 
 
 def floor_week(now: dt.datetime) -> dt.date:
@@ -967,8 +1015,21 @@ def parse_house_floor(xml: bytes, congress: int) -> dict | None:
     return {"week": week, "items": items, "u": f"https://docs.house.gov/floor/Default.aspx?date={week}"}
 
 
-def house_floor(now: dt.datetime, congress: int, prev: dict | None, fetch=None) -> dict | None:
-    """This week's House floor schedule. Never last week's; the last good copy if the site fails."""
+def nothing_scheduled(week: str, fetch, house_days: set[str] | None) -> bool:
+    """The House is out that week, or its own page says no schedule is posted."""
+    monday = dt.date.fromisoformat(week)
+    if house_days is not None and not any((monday + dt.timedelta(days=i)).isoformat() in house_days for i in range(7)):
+        return True
+    try:
+        return b"no schedule is available" in fetch(HFLOOR_PAGE.format(d=week)).lower()
+    except Exception:  # noqa: BLE001
+        return False
+
+
+def house_floor(now: dt.datetime, congress: int, prev: dict | None, fetch=None, house_days: set[str] | None = None) -> dict | None:
+    """This week's House floor schedule. Never last week's; the last good copy if the site fails.
+    With nothing posted the file isn't always a plain 404, so an unreadable answer only counts as
+    an outage when something should be there."""
     fetch = fetch or (lambda u: _get(u, timeout=30))
     week = floor_week(now).isoformat()
     prev = prev if (prev or {}).get("week") == week else None
@@ -978,12 +1039,14 @@ def house_floor(now: dt.datetime, congress: int, prev: dict | None, fetch=None) 
         if e.code == 404:
             DOWN["hfloor"] = False
             return None  # nothing posted for that week (the House is out)
-        DOWN["hfloor"] = True
-        return prev
+        got = None
     except Exception:  # noqa: BLE001
-        DOWN["hfloor"] = True
+        got = None
+    else:
+        got = parse_house_floor(body, congress)
+    if got is None and nothing_scheduled(week, fetch, house_days):
+        DOWN["hfloor"] = False
         return prev
-    got = parse_house_floor(body, congress)
     DOWN["hfloor"] = got is None
     return got if got is not None else prev
 
@@ -1029,20 +1092,21 @@ def session_days(ranges: list[dict]) -> set[str]:
         except (KeyError, ValueError):
             continue
         while d <= end:
-            if d.weekday() < 5:
+            if d.weekday() < 5 or r["f"] == r["t"]:  # a single listed day counts even on a weekend
                 days.add(d.isoformat())
             d += dt.timedelta(days=1)
     return days
 
 
 BILLS_EVERY_H = {True: 5, False: 20}  # in session about four times a day, in recess about once
+VOTES_OFF_H = 6  # off the calendar, votes are still checked this often: chambers stay late and meet on weekends
 
 
-def plan(mode: str, now: dt.datetime, cal: dict, last_bills: str | None = None) -> tuple[bool, bool]:
+def plan(mode: str, now: dt.datetime, cal: dict, last_bills: str | None = None, last_votes: str | None = None) -> tuple[bool, bool]:
     """(refresh_bills, refresh_votes). GitHub drops many scheduled runs (often only a pair
     every 4-6 hours), so bills are due by time since the last good check rather than only in
     set hours, which a dropped run would skip entirely. Votes are checked on every run that
-    happens between 8 AM and 11 PM on session days."""
+    happens between 8 AM and 11 PM on session days, and a few times a day otherwise."""
     if mode == "full":
         return True, True
     if mode == "votes":
@@ -1053,11 +1117,13 @@ def plan(mode: str, now: dt.datetime, cal: dict, last_bills: str | None = None) 
     today = local.date().isoformat()
     in_session = today in session_days(cal.get("house")) | session_days(cal.get("senate"))
     hour = local.hour
-    votes = in_session and 8 <= hour <= 23
-    try:
-        age = (now - dt.datetime.fromisoformat(last_bills)).total_seconds() / 3600 if last_bills else float("inf")
-    except ValueError:
-        age = float("inf")
+    def hours_since(last: str | None) -> float:
+        try:
+            return (now - dt.datetime.fromisoformat(last)).total_seconds() / 3600 if last else float("inf")
+        except ValueError:
+            return float("inf")
+    age = hours_since(last_bills)
+    votes = 8 <= hour <= 23 and (in_session or hours_since(last_votes) >= VOTES_OFF_H)
     bills = 6 <= hour <= 23 and age >= BILLS_EVERY_H[in_session]
     return bills, votes
 
@@ -1275,8 +1341,12 @@ def main() -> int:
     prev = load_json(OUT, {})
     tracked = load_json(TRACKED, {"bills": [], "lastDiscovery": None})
 
-    congress, session = current_congress(now.astimezone(CT).date())
-    first_day = dt.datetime(1789 + 2 * (congress - 1), 1, 3, tzinfo=dt.timezone.utc)
+    congress, session = congress_now(now)
+    held = congress > READY_FOR
+    if held:
+        print(f"the {ordinal(congress)} Congress has started; still finishing the {ordinal(READY_FOR)} (READY_FOR)")
+        congress, session = READY_FOR, 2
+    first_day = dt.datetime.fromisoformat(first_day_of(congress)).replace(tzinfo=dt.timezone.utc)
 
     if mode in ("backfill", "backfill-dry"):
         raw = os.environ.get("BACKFILL_SINCE", "").strip()
@@ -1331,6 +1401,14 @@ def main() -> int:
         q.pop("finished", None)
         tracked["outcomeRule"] = OUTCOME_RULE
         print(f"outcome rule changed to {OUTCOME_RULE}: queued {len(done)} laws and vetoed bills to re-read")
+    if tracked.get("passRule") != PASS_RULE:
+        redo = [b["id"] for b in (prev.get("bills") or []) if needs_pass_reread(b)]
+        if redo:
+            q = tracked.setdefault("backfill", {"queue": []})
+            q["queue"] = sorted(set(q.get("queue") or []) | set(redo))
+            q.pop("finished", None)
+        tracked["passRule"] = PASS_RULE
+        print(f"passage rule changed to {PASS_RULE}: queued {len(redo)} bills to re-read")
     if tracked.get("statusRule") != STATUS_RULE:
         q = tracked.setdefault("backfill", {"queue": []})
         q["queue"] = sorted(set(q.get("queue") or []) | set(tracked["bills"]))
@@ -1338,11 +1416,15 @@ def main() -> int:
         tracked["statusRule"] = STATUS_RULE
         print(f"status rule changed to {STATUS_RULE}: queued {len(q['queue'])} bills to re-check")
 
-    do_bills, do_votes = plan(mode, now, meta.get("calendar") or {}, tracked.get("lastDiscovery"))
+    do_bills, do_votes = plan(mode, now, meta.get("calendar") or {}, tracked.get("lastDiscovery"), tracked.get("lastVotes"))
+    if held:
+        do_votes = False
     queue = (tracked.get("backfill") or {}).get("queue") or []
     if queue:
         do_bills = True
     DOWN.clear()
+    if held:  # not asked until the site moves on, so an open outage note mustn't linger
+        DOWN.update(clerk=False, voteview=False, hfloor=False)
     if tracked.get("congressDown"):  # older single-source state
         tracked.setdefault("down", {})["congress"] = tracked.pop("congressDown")
     if (tracked.get("down") or {}).get("congress") and mode == "auto":
@@ -1479,6 +1561,11 @@ def main() -> int:
                     fresh = fetch_bill(c, t, n)
             except Exception as e:  # noqa: BLE001
                 warn(f"{bid}: {e}")
+                if " API 404 " in str(e):  # Congress.gov answered: there's no such bill. Not an outage, and no retry
+                    breaker.ok()
+                    if bid not in auto_by_id and bid in tracked["bills"]:
+                        tracked["bills"].remove(bid)
+                    continue
                 breaker.fail(bid)
                 if breaker.tripped:
                     warn(f"Congress.gov isn't responding ({BREAKER_LIMIT} bills in a row failed); stopping bill downloads this run")
@@ -1532,6 +1619,8 @@ def main() -> int:
             auto.pop("recorded", None)
         b = merge(auto, cur)
         b["id"] = bid
+        if b.get("status") == "passed1" and (b.get("reached") or 0) >= 4:
+            b["status"] = "passed2"  # saved before this status existed
         if bid in vehicles:
             v, b.setdefault("fns", {})["veh"] = vehicle_note(vehicles[bid])
             b["vehicle"] = keep_vehicle(v, b.get("vehicle"))
@@ -1543,6 +1632,7 @@ def main() -> int:
     if do_votes:
         votes = {"senate": senate_with_backoff(congress, session, now, tracked, votes.get("senate") or []),
                  "house": house_with_fallback(congress, session, now, tracked, votes.get("house") or [])}
+        tracked["lastVotes"] = now.isoformat(timespec="seconds")
 
     # what each bill does (CRS); runs only alongside a bill check, never when Congress.gov is down
     summaries = load_json(SUMMARIES, {})
@@ -1568,9 +1658,11 @@ def main() -> int:
 
     # what's coming to the floor; each part keeps its last good copy if anything goes wrong
     floor = dict(prev.get("floor") or {})
-    if do_bills or do_votes:
+    if held:
+        floor.pop("house", None)
+    elif do_bills or do_votes:
         try:
-            floor["house"] = house_floor(now, congress, floor.get("house"))
+            floor["house"] = house_floor(now, congress, floor.get("house"), house_days=session_days((meta.get("calendar") or {}).get("house")))
         except Exception as e:  # noqa: BLE001
             warn(f"House floor schedule skipped ({e.__class__.__name__})")
     try:

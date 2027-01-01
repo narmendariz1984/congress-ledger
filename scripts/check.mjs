@@ -45,9 +45,15 @@ if (L) {
   }
   for (const v of house) {
     const quorum = /quorum|call of the house/i.test(`${v.q} ${v.type || ""}`);
-    if (!quorum && !(+v.y || +v.n_)) noTally.push(`roll ${v.n}`);
+    const named = (v.c || []).length || /election of (the )?speaker/i.test(v.q || "");  // names, not yeas and nays
+    if (!quorum && !named && !(+v.y || +v.n_)) noTally.push(`roll ${v.n}`);
     if (/^(2\/3 )?yea-and-nay$|^recorded vote$/i.test(v.q || "")) bareType.push(`roll ${v.n}`);
   }
+
+  // Congress.gov rewords its actions now and then ("Passed/agreed to in House" became "Passed House"
+  // in December 2026), and a wording the parser doesn't know loses votes without any error
+  const both = bills.filter(b => (b.reached || 0) >= 4 && b.status !== "vetoed"), lost = both.filter(b => !(b.passed?.H && b.passed?.S));
+  if (both.length >= 10 && lost.length > both.length / 5) warn.push(`${lost.length} of ${both.length} bills that passed both chambers are missing a chamber's passage; Congress.gov may have changed its wording (PASS_ACT in fetch.py): ${lost.slice(0, 5).map(b => b.num).join(", ")}`);
 
   if (badNames.length) (badNames.length > 10 ? err : warn).push(`${badNames.length} names still read like raw official titles: ${badNames.slice(0, 8).join("; ")}`);
   if (unreadable.length) warn.push(`${unreadable.length} vote codes the site can't read: ${unreadable.slice(0, 8).join(", ")}`);
@@ -98,7 +104,7 @@ if (L) {
 
   const age = (Date.now() - Date.parse(L.generatedAt || 0)) / 36e5;
   if (age > 72) warn.push(`data last written ${Math.round(age)} hours ago`);
-  if (L.outage?.since) warn.push(`the site is showing an outage note: Congress.gov hasn't responded since ${L.outage.since}`);
+  if (L.outage?.since) warn.push(`the site is showing an outage note for ${Object.keys(L.outage.sources || { congress: 1 }).join(", ")}, down since ${L.outage.since}`);
   for (const w of L.warnings || []) warn.push(`from the refresh: ${w}`);
 }
 

@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:lame-duck@floorvotes.org
-DTSTAMP:20261105T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20261109
 DTEND;VALUE=DATE:20261110
 TRANSP:TRANSPARENT
@@ -29,7 +29,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:gop-leaders@floorvotes.org
-DTSTAMP:20261105T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20261110
 DTEND;VALUE=DATE:20261111
 TRANSP:TRANSPARENT
@@ -45,7 +45,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:house-dem-leaders@floorvotes.org
-DTSTAMP:20261105T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20261120
 TRANSP:TRANSPARENT
@@ -61,8 +61,24 @@ SEQUENCE:0
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:senate-dem-leader@floorvotes.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+TRANSP:TRANSPARENT
+SUMMARY:Senate Democratic leadership election
+DESCRIPTION:A secret ballot that includes the newly elected senators. Chuck
+  Schumer says he has the votes\; several incoming Democrats have said they
+ 'll back someone else.\n\nSources:\nRoll Call: https://rollcall.com/2026/1
+ 1/04/will-be-reelected-as-majority-leader-schumer-says/\n\nMore: https://f
+ loorvotes.org/#w-senate-dem-leader
+URL:https://floorvotes.org/#w-senate-dem-leader
+SEQUENCE:0
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:funding@floorvotes.org
-DTSTAMP:20261105T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 TRANSP:TRANSPARENT
@@ -80,7 +96,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:last-day@floorvotes.org
-DTSTAMP:20261105T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 TRANSP:TRANSPARENT
@@ -95,12 +111,27 @@ SEQUENCE:0
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:ndaa@floorvotes.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+TRANSP:TRANSPARENT
+SUMMARY:Defense policy bill (NDAA)
+DESCRIPTION:The 2027 defense bill stalled in the Senate in July. Leaders ex
+ pect a deal after the election.\n\nSources:\nNo Labels lame-duck guide: ht
+ tps://nolabels.org/the-latest/the-2026-lame-duck-session-what-congress-sti
+ ll-has-to-pass-after-the-midterms/\n\nMore: https://floorvotes.org/#w-ndaa
+URL:https://floorvotes.org/#w-ndaa
+SEQUENCE:0
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:farm-cliff@floorvotes.org
-DTSTAMP:20261105T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 TRANSP:TRANSPARENT
-SUMMARY:Farm programs fall back to permanent law
+SUMMARY:Farm programs could fall back to permanent law
 DESCRIPTION:The farm bill expired Sept 30. The House passed a new one in Ap
  ril\, and the Senate hasn't acted. Without action by Dec 31\, farm program
  s revert to decades-old permanent law.\n\nSources:\nNo Labels lame-duck gu
@@ -114,17 +145,32 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:convenes@floorvotes.org
-DTSTAMP:20261105T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART:20270103T170000Z
 DTEND:20270103T180000Z
 SUMMARY:120th Congress convenes
-DESCRIPTION:Noon Eastern\, as the Constitution sets unless Congress passes 
- a law moving the day (Jan 3 is a Sunday). The House elects a Speaker befor
- e members are sworn in. Democrats hold majorities in both chambers.\n\nSou
- rces:\nBipartisan Policy Center: https://bipartisanpolicy.org/article/the-
- 2026-midterms-key-dates-and-events/\n\nMore: https://floorvotes.org/#w-con
- venes
+DESCRIPTION:Noon Eastern on a Sunday. The House elects a Speaker\, then mem
+ bers are sworn in and a vote on the House rules is expected that evening. 
+ Democrats hold majorities in both chambers.\n\nSources:\nRoll Call: https:
+ //rollcall.com/2026/11/20/house-unveils-2027-calendar\nPolitico via Yahoo:
+  https://www.yahoo.com/news/politics/articles/democratic-takeover-congress
+ -begin-120000500.html\n\nMore: https://floorvotes.org/#w-convenes
 URL:https://floorvotes.org/#w-convenes
+SEQUENCE:0
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:funding-mar@floorvotes.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+TRANSP:TRANSPARENT
+SUMMARY:Government funding runs out again
+DESCRIPTION:The December stopgap ends for most agencies. Congress has to pa
+ ss full-year spending bills or another stopgap\, or a partial shutdown sta
+ rts.\n\nSources:\nFFIS: https://ffis.org/budget-brief/second-fy-2027-cr-en
+ acted-through-march-19/\n\nMore: https://floorvotes.org/#w-funding-mar
+URL:https://floorvotes.org/#w-funding-mar
 SEQUENCE:0
 STATUS:CONFIRMED
 END:VEVENT

@@ -8,14 +8,15 @@ A GitHub Actions schedule (`.github/workflows/refresh.yml`) asks to run `scripts
 
 | | Session days | Recess days |
 |---|---|---|
-| Floor votes | Every run, 8am–11pm CT | Skipped |
+| Floor votes | Every run, 8am–11pm CT | About every 6 hours |
 | Bills | About every 5 hours, 6am–11pm CT | Once a day |
 
 It writes `site/data/ledger.json` and commits only when the data changed. Cloudflare Pages redeploys the `site/` folder on each commit.
 
 ## Where data comes from
 
-- [Congress.gov API](https://api.congress.gov/): bill details, actions, cosponsors, House roll calls (beta)
+- [Congress.gov API](https://api.congress.gov/): bill details, actions, cosponsors, House roll calls (beta, fallback only)
+- [House Clerk](https://clerk.house.gov/Votes): House roll calls (XML)
 - [Voteview](https://voteview.com/data): Senate roll call list (CSV). senate.gov refuses automated clients, so the script doesn't fetch it; vote rows still link to the official senate.gov pages.
 - `data/curated.json`: hand-checked fields (blockers, attribution, footnotes). These always override fetched data.
 

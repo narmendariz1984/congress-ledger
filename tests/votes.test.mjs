@@ -197,6 +197,9 @@ test("today: reads each kind of move from Congress.gov action text", () => {
   const m = e => RC.moveOf(e);
   assert.deepEqual([m("Passed/agreed to in House: On passage Passed by the Yeas and Nays: 392 - 18 (Roll no. 323).")].map(x => [x.kind, x.ch, x.y, x.n, x.roll]), [["passed", "H", 392, 18, 323]]);
   assert.equal(RC.moveText(m("Passed/agreed to in Senate: Passed Senate without amendment by Voice Vote.")), "Passed the Senate by voice vote");
+  // Congress.gov's wording since mid-December 2026
+  assert.deepEqual([m("Passed House: On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 413 - 10 (Roll no. 377).")].map(x => [x.kind, x.ch, x.y, x.n, x.roll]), [["passed", "H", 413, 10, 377]]);
+  assert.equal(RC.moveText(m("Passed Senate: Passed Senate without amendment by Unanimous Consent.")), "Passed the Senate by unanimous consent");
   assert.equal(RC.moveText(m("Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous Consent.")), "Passed the Senate by unanimous consent");
   assert.equal(RC.moveText(m("Became Public Law No: 119-139.")), "Became law (Public Law 119-139)");
   assert.equal(RC.moveText(m("Presented to President.")), "Sent to the President");
@@ -238,7 +241,11 @@ test("today: where a bill stands and whether it's law", () => {
   assert.deepEqual(RC.track(house).map(s => `${s.k}:${s.s}`), ["Introduced:done", "House:done", "Senate:now", "President:todo", "Law:todo"]);
   const senateBill = { num: "S. 5", status: "passed2", passed: { S: {}, H: {} } };
   assert.deepEqual(RC.track(senateBill).map(s => s.k), ["Introduced", "Senate", "House", "President", "Law"]);
-  assert.equal(RC.lawLine(senateBill), "Not yet. Both chambers passed it; the President is next.");
+  assert.equal(RC.lawLine(senateBill), "Not yet. Both chambers passed it, but it hasn't been sent to the President.");
+  // on the President's desk, with one passage missing from the record
+  const desk = { num: "H.R. 1045", status: "passed2", reached: 5, passed: { S: {} } };
+  assert.equal(RC.lawLine(desk), "Not yet. Both chambers passed it and it's with the President.");
+  assert.deepEqual(RC.track(desk).map(s => s.s), ["done", "done", "done", "now", "todo"]);
   const vetoed = { num: "H.J.Res. 1", status: "vetoed", passed: { H: {}, S: {} }, outcome: { d: "2026-10-01", pres: "Donald Trump" } };
   assert.match(RC.lawLine(vetoed), /^No\. Vetoed Oct 1, 2026 by President Trump\.$/);
   assert.deepEqual(RC.track(vetoed).map(s => s.s), ["done", "done", "done", "no", "todo"]);

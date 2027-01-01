@@ -17,7 +17,7 @@
   --paper:#FFFFFF; --card:#FFFFFF; --card2:#FFFFFF; --wash:#F5F5F5; --ink:#121212; --soft:#3A3A3A; --muted:#5E5E5E; --rule:#E0E0E0; --line:#C4C4C4;
   --accent:#121212; --accent-hover:#3A3A3A; --on-accent:#FFFFFF; --red:#D21F1A; --link-line:#E8A39F; --pressed:#EDEDED; --on-party:#FFFFFF;
   --dem:#1F5BB5; --rep:#C0362C; --ind:#6B5B95;
-  --law:#1E7A46; --passed1:#1F7385; --moving:#3866A8; --stalled:#8F5E00; --killed:#8A2439; --vetoed:#64398F;
+  --law:#1E7A46; --passed2:#55701A; --passed1:#1F7385; --moving:#3866A8; --stalled:#8F5E00; --killed:#8A2439; --vetoed:#64398F;
   --f-display:"Source Sans 3","Helvetica Neue",Arial,sans-serif;
   --f-body:"Source Sans 3","Helvetica Neue",Arial,sans-serif;
   --f-mono:"Source Sans 3","Helvetica Neue",Arial,sans-serif;
@@ -27,13 +27,13 @@
   --paper:#111111; --card:#1C1C1C; --card2:#161616; --wash:#222222; --ink:#F2F2F2; --soft:#C8C8C8; --muted:#9A9A9A; --rule:#333333; --line:#555555;
   --accent:#F2F2F2; --accent-hover:#FFFFFF; --on-accent:#111111; --red:#FF5A4F; --link-line:#FF5A4F; --pressed:#2A2A2A; --on-party:#111111;
   --dem:#8DB6F7; --rep:#FF907F; --ind:#C9B6F0;
-  --law:#7DD3A0; --passed1:#7CCBDA; --moving:#A3BDF0; --stalled:#EBC062; --killed:#F5A0B1; --vetoed:#CBADF3;
+  --law:#7DD3A0; --passed2:#C3D67C; --passed1:#7CCBDA; --moving:#A3BDF0; --stalled:#EBC062; --killed:#F5A0B1; --vetoed:#CBADF3;
   color-scheme:dark}}
 :root[data-theme="dark"]{
   --paper:#111111; --card:#1C1C1C; --card2:#161616; --wash:#222222; --ink:#F2F2F2; --soft:#C8C8C8; --muted:#9A9A9A; --rule:#333333; --line:#555555;
   --accent:#F2F2F2; --accent-hover:#FFFFFF; --on-accent:#111111; --red:#FF5A4F; --link-line:#FF5A4F; --pressed:#2A2A2A; --on-party:#111111;
   --dem:#8DB6F7; --rep:#FF907F; --ind:#C9B6F0;
-  --law:#7DD3A0; --passed1:#7CCBDA; --moving:#A3BDF0; --stalled:#EBC062; --killed:#F5A0B1; --vetoed:#CBADF3;
+  --law:#7DD3A0; --passed2:#C3D67C; --passed1:#7CCBDA; --moving:#A3BDF0; --stalled:#EBC062; --killed:#F5A0B1; --vetoed:#CBADF3;
   color-scheme:dark}
 
 *{box-sizing:border-box}
@@ -539,7 +539,7 @@ details.wpast .wi.has-out .wd,details.wpast .wi.has-out .wb>p{opacity:.75}
     <p class="lede">Bills that reached the floor + who wrote them and who stopped them</p>
     </div>
     <div class="session" id="session">
-      <div><span class="k">Convenes</span><span class="v">Jan 3, 2027</span><span class="s"><span id="days-to"></span> · a Sunday, may shift</span></div>
+      <div><span class="k" id="conv-k">Convenes</span><span class="v">Jan 3, 2027</span><span class="s"><span id="days-to"></span></span></div>
       <div><span class="k">House</span><span class="v" id="house-v">—</span><span class="s" id="house-s">results counting</span></div>
       <div><span class="k">Senate</span><span class="v" id="senate-v">—</span><span class="s" id="senate-s">results counting</span></div>
       <div><span class="k">President</span><span class="v r">Trump (R)</span><span class="s">veto through Jan 20, 2029</span></div>
@@ -770,7 +770,7 @@ details.wpast .wi.has-out .wd,details.wpast .wi.has-out .wb>p{opacity:.75}
       <li><b>Hand-picked:</b> a few bills are added on purpose at any stage, with notes and sources.</li>
       <li><b>Found two ways:</b> by each bill's latest action, and once a day by checking every roll call this Congress, so a vote isn't missed when later paperwork follows it.</li>
     </ul>
-    <p><b>Statuses.</b> <b>Killed</b> means the bill's most recent decisive floor vote failed (cloture, a motion to proceed, passage, a fast-track vote, a discharge attempt or its rule) and nothing has moved it forward since. Routine failed motions, like a motion to recommit, don't count. A killed bill can still be revived until the Congress ends. <b>Vetoed</b> means the President vetoed it and no override succeeded.</p>
+    <p><b>Statuses.</b> <b>Killed</b> means the bill's most recent decisive floor vote failed (cloture, a motion to proceed, passage, a fast-track vote, a discharge attempt or its rule) and nothing has moved it forward since. Routine failed motions, like a motion to recommit, don't count. A killed bill can still be revived until the Congress ends. <b>Passed both chambers</b> covers bills waiting on the President and bills where the House and Senate still have to agree on one version. <b>Vetoed</b> means the President vetoed it and no override succeeded.</p>
     <p><span class="ref">AUTO</span> means a bill's facts come straight from Congress.gov and haven't been reviewed by hand yet. <span class="ref">119 REF</span> marks a bill from an earlier Congress kept for reference.</p>
   </div>
 </details>
@@ -793,9 +793,9 @@ details.wpast .wi.has-out .wd,details.wpast .wi.has-out .wb>p{opacity:.75}
   <div class="sec-body prose">
     <ul>
       <li><b>On days Congress meets:</b> floor votes on every update from 8 AM to 11 PM Central and bills about every five hours.</li>
-      <li><b>During recess:</b> bills about once a day.</li>
+      <li><b>During recess:</b> bills about once a day and votes a few times a day, in case a chamber meets when it wasn't scheduled to.</li>
       <li><b>Senate votes</b> come from Voteview, which usually posts a vote a few hours after it happens. senate.gov turns away automated requests, so this site links to its official vote pages instead of fetching them.</li>
-      <li><b>House votes and bill histories</b> come from the official Congress.gov API.</li>
+      <li><b>House votes</b> come from the House Clerk and <b>bill histories</b> from the official Congress.gov API.</li>
     </ul>
     <p>The header shows when the data last changed, so during recess that time can be a day or more old even though checks keep running. Updates run on GitHub's scheduler, which can run hours late or skip runs when GitHub is busy, so a check that's due happens on the next run that does start.</p>
     <p>If Congress.gov stops responding for more than one check, a note under the header says so and goes away on its own once it's back. Bills and votes already on the page stay as they were.</p>
@@ -865,12 +865,13 @@ details.wpast .wi.has-out .wd,details.wpast .wi.has-out .wb>p{opacity:.75}
 <button type="button" class="totop" id="totop" hidden>Back to top</button>
 
 <script src="names.js?v=76c87de1"></script>
-<script src="votes.js?v=14ca15bf"></script>
+<script src="votes.js?v=76aa0972"></script>
 <script>
 (function(){
 const STAGES=["Intro","Cmte","Floor","Ch. 1","Ch. 2","Pres.","Law"];
 const STATUS={
   law:{l:"Became law",c:"--law"},
+  passed2:{l:"Passed both chambers",c:"--passed2"},
   passed1:{l:"Passed one chamber",c:"--passed1"},
   moving:{l:"In motion",c:"--moving"},
   stalled:{l:"Stalled",c:"--stalled"},
@@ -918,7 +919,7 @@ const chip=s=>{const o=STATUS[s]||{l:s,c:"--muted"};return`<span class="chip ${e
 /* legend */
 
 /* days to convene */
-(function(){const t=new Date("2027-01-03T12:00:00-05:00"),n=new Date(),d=Math.ceil((t-n)/864e5);$("#days-to").textContent=d>0?`${d} days out`:"in session";})();
+(function(){const t=new Date("2027-01-03T12:00:00-05:00"),n=new Date(),d=Math.ceil((t-n)/864e5);$("#conv-k").textContent=d>0?"Convenes":"Convened";$("#days-to").textContent=d>0?`Sunday, noon ET · ${d} day${d===1?"":"s"} out`:"through Jan 3, 2029";})();
 
 /* footnotes: stable global numbering across the whole session */
 function sortedAll(){return bills.slice().sort((a,b)=>(b.congress||0)-(a.congress||0)||String(a.introduced||"").localeCompare(String(b.introduced||""))||String(a.id).localeCompare(String(b.id)))}
@@ -1194,7 +1195,7 @@ function lastAct(b){const t=lastEv(b)||(b.latest&&b.latest.text?{d:b.latest.acti
 function renderGlance(){
   const pool=bills.filter(b=>(F.cong==="all"||String(b.congress)===F.cong)&&counted(b));
   const n=k=>pool.filter(b=>b.status===k).length;
-  $("#g-score").innerHTML=["law","passed1","moving","stalled","killed","vetoed"].map(k=>{const c=n(k);const inner=`<span class="num mono" style="color:var(${STATUS[k].c})">${c}</span><span>${esc(STATUS[k].l)}</span>`;return c?`<button type="button" class="sc go" data-status="${k}" aria-label="Show ${c} ${esc(STATUS[k].l.toLowerCase())} bills">${inner}</button>`:`<div class="sc">${inner}</div>`}).join("");
+  $("#g-score").innerHTML=["law","passed2","passed1","moving","stalled","killed","vetoed"].map(k=>{const c=n(k);const inner=`<span class="num mono" style="color:var(${STATUS[k].c})">${c}</span><span>${esc(STATUS[k].l)}</span>`;return c?`<button type="button" class="sc go" data-status="${k}" aria-label="Show ${c} ${esc(STATUS[k].l.toLowerCase())} bills">${inner}</button>`:`<div class="sc">${inner}</div>`}).join("");
   const ev=[];pool.forEach(b=>(b.timeline||[]).forEach(t=>ev.push({b,t})));
   ev.sort((x,y)=>String(y.t.d||"").localeCompare(String(x.t.d||"")));
   $("#g-latest").innerHTML=ev.slice(0,6).map(({b,t})=>`<li class="${t.k||""}"><span class="dt mono">${fmtD(t.d)}</span><span>${billLink(b)} <span class="act">${esc(plain(t.e))}${t.v?` <span class="tally">${esc(t.v)}</span>`:""}</span></span></li>`).join("")||`<li class="muted">${loaded?"No actions yet":"Loading…"}</li>`;
@@ -1207,7 +1208,7 @@ function renderStatusChips(){
   const base=bills.filter(b=>{const s=F.status;F.status="all";const ok=matches(b);F.status=s;return ok});
   const n=k=>base.filter(b=>b.status===k).length;
   const one=(k,label,count,c)=>`<button type="button" class="fchip${count||k==="all"?"":" zero"}" data-v="${k}" aria-pressed="${F.status===k}">${c?`<span class="dot" style="--c:var(${c})"></span>`:""}${esc(label)} <span class="n">${count}</span></button>`;
-  $("#f-status").innerHTML=one("all","All",base.length,"")+["law","passed1","moving","killed","vetoed","stalled"].map(k=>one(k,STATUS[k].l,n(k),STATUS[k].c)).join("");
+  $("#f-status").innerHTML=one("all","All",base.length,"")+["law","passed2","passed1","moving","killed","vetoed","stalled"].map(k=>one(k,STATUS[k].l,n(k),STATUS[k].c)).join("");
 }
 function renderBills(){
   renderStatusChips();
@@ -1225,7 +1226,7 @@ function renderBills(){
 const AG_OPEN=new Set();
 /* one bar per area, split by how many of its bills are in each status */
 function mixBar(bs){
-  const order=["law","passed1","moving","stalled","killed","vetoed"];
+  const order=["law","passed2","passed1","moving","stalled","killed","vetoed"];
   const parts=order.map(k=>({k,n:bs.filter(b=>b.status===k).length})).filter(x=>x.n);
   const label=parts.map(x=>`${x.n} ${STATUS[x.k].l.toLowerCase()}`).join(", ");
   return`<span class="mix" role="img" aria-label="${esc(label)}" title="${esc(label)}">${parts.map(x=>`<i style="flex:${x.n};--c:var(${STATUS[x.k].c})"></i>`).join("")}</span>`;
@@ -1239,7 +1240,7 @@ function renderAgenda(){
     const bs=pool.filter(b=>b.area===a);
     if(!bs.length)return`<div class="ag empty" id="${agSlug(a)}"><span class="t">${esc(a)}</span><span class="s">No mature bill</span></div>`;
     const law=bs.filter(b=>b.status==="law").length, dead=bs.filter(b=>b.status==="killed"||b.status==="vetoed").length;
-    const RANK={law:0,vetoed:1,killed:2,passed1:3,moving:4,stalled:5};
+    const RANK={law:0,vetoed:1,killed:2,passed2:3,passed1:4,moving:5,stalled:6};
     const ord=bs.slice().sort((x,y)=>(RANK[x.status]??9)-(RANK[y.status]??9)||String((lastEv(y)||{}).d||"").localeCompare(String((lastEv(x)||{}).d||"")));
     const open=AG_OPEN.has(a), SHOW=3;
     return`<div class="ag" id="${agSlug(a)}"><button type="button" class="t ag-go" data-area="${esc(a)}" title="Show these ${bs.length} bills on the Bills tab">${esc(a)}</button>${mixBar(bs)}<span class="s mono">${bs.length} tracked · ${law} law · ${dead} killed</span><ul class="ag-list">${ord.map((b,i)=>`<li${i>=SHOW&&!open?" hidden":""}>${billLink(b)}<span class="ag-st"><span class="dot" style="--c:var(${(STATUS[b.status]||{}).c||"--muted"})"></span>${esc(STATUS[b.status]?STATUS[b.status].l:b.status)}</span></li>`).join("")}</ul>${ord.length>SHOW?`<button type="button" class="ag-more" data-area="${esc(a)}" aria-expanded="${open}">${open?"Show fewer":`Show all ${ord.length}`}</button>`:""}</div>`;
@@ -1351,7 +1352,7 @@ function renderMeta(){
 /* season line: computed from meta.calendar */
 const iso=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`;
 const wk=s=>{const [y,m,d]=s.split("-").map(Number);return new Date(y,m-1,d)};
-function sessionDays(ranges){const out=[];(ranges||[]).forEach(r=>{for(let d=wk(r.f);iso(d)<=r.t;d.setDate(d.getDate()+1)){const w=d.getDay();if(w!==0&&w!==6)out.push(iso(d))}});return out.sort()}
+function sessionDays(ranges){const out=[];(ranges||[]).forEach(r=>{for(let d=wk(r.f);iso(d)<=r.t;d.setDate(d.getDate()+1)){const w=d.getDay();if((w!==0&&w!==6)||r.f===r.t)out.push(iso(d))}});return out.sort()}
 const short=s=>{const d=wk(s);return d.toLocaleDateString("en-US",{weekday:"short",month:"short",day:"numeric"})};
 const daysBetween=(a,b)=>Math.round((wk(b)-wk(a))/864e5);
 function chamberStatus(ranges,today,last){
@@ -1719,14 +1720,17 @@ function renderVotes(){
   const sideChip=(q,res)=>{const ok=okRes(res);
     const m=/motion to (lay (it )?on the )?table/i.test(q)?["Tabled","Not tabled"]:/motion to refer/i.test(q)?["Sent to committee","Not sent to committee"]:/motion to postpone/i.test(q)?["Postponed","Not postponed"]:null;
     return m?`<span class="chip" style="--c:var(${ok?"--killed":"--law"})" title="${esc(plain(q))}: ${esc(res)}">${m[ok?0:1]}</span>`:resChip(res)};
-  const tally=v=>(+v.y||+v.n_)?`${esc(v.y)}–${esc(v.n_)}`:"";
+  // a Speaker election has names and counts instead of yeas and nays
+  const spk=v=>/election of (the )?speaker/i.test(v.q||"");
+  const nameChip=v=>`<span class="chip" style="--c:var(--ink)">${esc(v.result||"—")}</span>`;
+  const tally=v=>(v.c||[]).length?v.c.map(([n,t])=>`${esc(n)} ${esc(t)}`).join(", "):(+v.y||+v.n_)?`${esc(v.y)}–${esc(v.n_)}`:"";
   $("#vote-groups").innerHTML=pageG.map(g=>{
     const v0=g.votes[0], tb=BYNUM[numKey(g.measure)];
     const mi=measureInfo(g.measure,CONGRESS);
     const nmTxt=mi&&mi.type==="PN"?"Nomination: "+nomName(v0.title||""):v0.title?nameOf(plain(v0.title)):(mi?mi.label:(plain(v0.q)||"Vote without a measure"));
     const label=tb?billLink(tb):mi?`<a class="bl" href="${esc(mi.url)}" target="_blank" rel="noopener" title="${esc(decodeEnt(plain(v0.title||"")))}"><span class="bl-n">${esc(nmTxt)}</span> <span class="bl-num">${esc(mi.label)}</span></a>`:`<span class="vg-m">${esc(nmTxt)}</span>`;
-    const rows=g.votes.map(v=>`<tr><td class="n">${fmtD(v.d)}</td><td class="n">${v.u?`<a href="${esc(v.u)}" target="_blank" rel="noopener">Roll ${esc(v.n)}</a>`:esc(v.n)}</td><td>${esc(plain(v.q||""))}</td><td>${resChip(String(v.result||""))}</td><td class="n">${tally(v)}</td><td>${psplit(v)}${vnCell(v)}</td></tr>${v.v?`<tr class="vnames" hidden><td colspan="6"><div class="vn-box" id="vn-${esc(vnKey(v))}"></div></td></tr>`:""}`).join("");
-    return`<details class="vg"><summary><span class="vg-ch">${g.ch==="S"?"Senate":"House"}</span><span class="vg-name">${label}</span><span class="vg-meta"><span class="mono">${fmtD(v0.d)}</span>${g.votes.length>1?` <span class="vg-n">${g.votes.length} roll calls</span>`:""}</span><span class="vg-res">${sideChip(String(v0.q||""),String(v0.result||""))}</span></summary><div class="tbl"><table><thead><tr><th>Date</th><th>Roll</th><th>Question</th><th>Result</th><th>Tally</th><th>By party</th></tr></thead><tbody>${rows}</tbody></table></div></details>`;
+    const rows=g.votes.map(v=>`<tr><td class="n">${fmtD(v.d)}</td><td class="n">${v.u?`<a href="${esc(v.u)}" target="_blank" rel="noopener">Roll ${esc(v.n)}</a>`:esc(v.n)}</td><td>${esc(plain(v.q||""))}</td><td>${spk(v)?nameChip(v):resChip(String(v.result||""))}</td><td class="n">${tally(v)}</td><td>${psplit(v)}${vnCell(v)}</td></tr>${v.v?`<tr class="vnames" hidden><td colspan="6"><div class="vn-box" id="vn-${esc(vnKey(v))}"></div></td></tr>`:""}`).join("");
+    return`<details class="vg"><summary><span class="vg-ch">${g.ch==="S"?"Senate":"House"}</span><span class="vg-name">${label}</span><span class="vg-meta"><span class="mono">${fmtD(v0.d)}</span>${g.votes.length>1?` <span class="vg-n">${g.votes.length} roll calls</span>`:""}</span><span class="vg-res">${spk(v0)?nameChip(v0):sideChip(String(v0.q||""),String(v0.result||""))}</span></summary><div class="tbl"><table><thead><tr><th>Date</th><th>Roll</th><th>Question</th><th>Result</th><th>Tally</th><th>By party</th></tr></thead><tbody>${rows}</tbody></table></div></details>`;
   }).join("")||`<p class="muted">${!loaded?"Loading…":!all.length?"No recorded votes yet this session":V.kind==="nom"&&V.ch==="H"?"Only the Senate votes on nominations.":vq?`No votes match “${esc(V.q)}”.`:"No votes of this kind in this chamber."}</p>`;
 }
 
