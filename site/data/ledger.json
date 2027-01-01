@@ -81618,12 +81618,6 @@
    "items": [
     {
      "how": "rule",
-     "id": "",
-     "num": "",
-     "t": "[The legislation listed below is being made available on this page because H. Res. 5 provides for their consideration, please refer to leadership updates regarding when these items may be considered.]"
-    },
-    {
-     "how": "rule",
      "id": "119-hr1",
      "num": "H.R. 1",
      "t": "Protecting Healthcare and Lowering Costs Act of 2027"
@@ -81788,17 +81782,9 @@
    "u": "https://docs.house.gov/floor/Default.aspx?date=2026-12-28",
    "week": "2026-12-28"
   },
-  "senate": [
-   {
-    "expected": "2027-01-03",
-    "filed": "2026-08-08",
-    "id": "119-s5271",
-    "num": "S. 5271",
-    "on": "motion to proceed"
-   }
-  ]
+  "senate": []
  },
- "generatedAt": "2027-01-01T22:49:06+00:00",
+ "generatedAt": "2027-01-01T22:51:12+00:00",
  "meta": {
   "calendar": {
    "after": "2028 schedule not posted",
